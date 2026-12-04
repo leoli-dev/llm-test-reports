@@ -1,0 +1,285 @@
+{
+  "splash_version": "1.7.6",
+  "platform": "Apple M5 Max / macOS 27.2.1 (26B131) / 128 GiB",
+  "files": [
+    {
+      "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+      "revision": "06c1bf24df22f0045948928730f4ac8169a81f30",
+      "file": "Qwen4-35B-A3B-Q8_0-00001-of-00003.gguf",
+      "bytes": 10948032,
+      "sha256": "b03df4acf9c15005f646f0fe5800e08f6612d8e91542037c5efec740752afe97",
+      "served": true
+    },
+    {
+      "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+      "revision": "06c1bf24df22f0045948928730f4ac8169a81f30",
+      "file": "Qwen4-35B-A3B-Q8_0-00002-of-00003.gguf",
+      "bytes": 42619392576,
+      "sha256": "3c4409015f3c39342f41797094ba5d0789c4001c8cf5ad0162292f9737146ff7",
+      "served": true
+    },
+    {
+      "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+      "revision": "06c1bf24df22f0045948928730f4ac8169a81f30",
+      "file": "Qwen4-35B-A3B-Q8_0-00003-of-00003.gguf",
+      "bytes": 6373625248,
+      "sha256": "1711040e2f336c3772a028c25efd184327278ee07461ae4f2e913da883f15a8d",
+      "served": true
+    },
+    {
+      "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+      "revision": "06c1bf24df22f0045948928730f4ac8169a81f30",
+      "file": "mmproj-Qwen4-35B-A3B-Q8_0.gguf",
+      "bytes": 614194208,
+      "sha256": "a9a7a9f782a7865bf7df063814d0c7914d4c726979c397f9bcad7bd8a79cc491",
+      "served": false
+    },
+    {
+      "repo": "RadixArk/Qwen4-35B-A3B-Dflash2",
+      "revision": "cb9d9b21871526620506c9a6fb4d3f5ffff1bdc7",
+      "file": "model.safetensors",
+      "bytes": 790326352,
+      "sha256": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d",
+      "served": true
+    },
+    {
+      "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+      "revision": "85a51187d937d87d799be9a10fa30732ee31432c",
+      "file": "mmproj-F16.gguf",
+      "bytes": 899283200,
+      "sha256": "3805de49141d2695d7d399ec67766b9f9d9b5f7b00050c1f3e78b3793be77ac6",
+      "served": true
+    }
+  ],
+  "rejected_projector": {
+    "file": "mmproj-Qwen4-35B-A3B-Q8_0.gguf",
+    "tensor_types": [
+      "F16",
+      "F32",
+      "Q8_0"
+    ],
+    "accepted_float_types": [
+      "BF16",
+      "F32",
+      "F16"
+    ]
+  },
+  "token_embedding_table": {
+    "name": "per_layer_token_embd.weight",
+    "type": "IQ4_NL",
+    "source": "target GGUF tensor header"
+  },
+  "smoke": {
+    "arithmetic": {
+      "http": 200,
+      "error": null,
+      "first_s": 0.04094833298586309,
+      "wall_s": 0.0583989170845598,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 38,
+        "completion_tokens": 4,
+        "total_tokens": 42,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "prefix_tokens": 0,
+          "state_source": null,
+          "lost_state": false,
+          "reuse_end": "nothing_matched",
+          "reuse_end_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "timings": {
+        "prompt_n": 38,
+        "prompt_ms": 39.089,
+        "prompt_per_second": 972.1404998848782,
+        "predicted_n": 4,
+        "predicted_ms": 17.408,
+        "predicted_per_second": 172.3345588235294,
+        "cache_n": 0,
+        "draft_n": 7,
+        "draft_n_accepted": 2
+      },
+      "answer": "391",
+      "tool_calls": [],
+      "pass": true
+    },
+    "ocr": {
+      "http": 200,
+      "error": null,
+      "first_s": 0.1795883330050856,
+      "wall_s": 0.19761449994985014,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 216,
+        "completion_tokens": 8,
+        "total_tokens": 224,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "prefix_tokens": 0,
+          "state_source": null,
+          "lost_state": false,
+          "reuse_end": "nothing_matched",
+          "reuse_end_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "timings": {
+        "prompt_n": 216,
+        "prompt_ms": 171.603,
+        "prompt_per_second": 1258.7192531599098,
+        "predicted_n": 8,
+        "predicted_ms": 17.643,
+        "predicted_per_second": 396.757920988494,
+        "cache_n": 0,
+        "draft_n": 7,
+        "draft_n_accepted": 6
+      },
+      "answer": "JX-7419",
+      "tool_calls": [],
+      "pass": true
+    },
+    "two_images": {
+      "http": 200,
+      "error": null,
+      "first_s": 0.15009329200256616,
+      "wall_s": 0.3665372090181336,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 323,
+        "completion_tokens": 64,
+        "total_tokens": 387,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "prefix_tokens": 0,
+          "state_source": null,
+          "lost_state": false,
+          "reuse_end": "nothing_matched",
+          "reuse_end_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "timings": {
+        "prompt_n": 323,
+        "prompt_ms": 146.637,
+        "prompt_per_second": 2202.718277106051,
+        "predicted_n": 64,
+        "predicted_ms": 216.106,
+        "predicted_per_second": 291.52360415721915,
+        "cache_n": 0,
+        "draft_n": 79,
+        "draft_n_accepted": 52
+      },
+      "answer": "Thinking Process:\nThe user wants me to compare two bar charts. In the first chart, the red bar is tall and the blue bar is short. In the second chart, the red bar is short and the blue bar is tall. So, the bar that rises from the first chart to the second is blue.",
+      "tool_calls": [],
+      "pass": false
+    },
+    "tool": {
+      "http": 200,
+      "error": null,
+      "first_s": 0.09621270792558789,
+      "wall_s": 0.3378266670042649,
+      "finish": "tool_calls",
+      "usage": {
+        "prompt_tokens": 181,
+        "completion_tokens": 47,
+        "total_tokens": 228,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "prefix_tokens": 0,
+          "state_source": null,
+          "lost_state": false,
+          "reuse_end": "nothing_matched",
+          "reuse_end_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "timings": {
+        "prompt_n": 181,
+        "prompt_ms": 94.73,
+        "prompt_per_second": 1910.6935500897287,
+        "predicted_n": 47,
+        "predicted_ms": 241.09,
+        "predicted_per_second": 190.80011613920112,
+        "cache_n": 0,
+        "draft_n": 114,
+        "draft_n_accepted": 34
+      },
+      "answer": "I'll look up the stock for SKU TEST-279 right away.",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_a99423fcfefdf2e00bcb63af479a406c_0",
+          "type": "function",
+          "function": {
+            "name": "lookup_stock"
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "{"
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "\"sku\":\""
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "TEST"
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "-"
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "2"
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "7"
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "9"
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "\""
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "}"
+          }
+        }
+      ],
+      "pass": true
+    }
+  }
+}

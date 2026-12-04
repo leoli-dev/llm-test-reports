@@ -1,0 +1,4768 @@
+{
+  "os": "macOS 27.2.1 (26B131)",
+  "hub_revision": "e41f3637798568c4e0f7844bf14c217bbbe0f69e",
+  "smoke": {
+    "arithmetic": {
+      "http": 200,
+      "error": null,
+      "first_s": 0.20505541597958654,
+      "wall_s": 0.26448170794174075,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 38,
+        "completion_tokens": 4,
+        "total_tokens": 42,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 38,
+        "prompt_ms": 190.7,
+        "prompt_per_token_ms": 5.018,
+        "prompt_per_second": 199.3,
+        "predicted_n": 4,
+        "predicted_ms": 72.3,
+        "predicted_per_token_ms": 18.075,
+        "predicted_per_second": 55.3,
+        "draft_n": 2,
+        "draft_n_accepted": 1
+      },
+      "answer": "391",
+      "tool_calls": [],
+      "pass": true
+    },
+    "ocr": {
+      "http": 200,
+      "error": null,
+      "first_s": 11.885927499970421,
+      "wall_s": 11.948805833002552,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 216,
+        "completion_tokens": 8,
+        "total_tokens": 224,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 216,
+        "prompt_ms": 11821.5,
+        "prompt_per_token_ms": 54.729,
+        "prompt_per_second": 18.3,
+        "predicted_n": 8,
+        "predicted_ms": 75.5,
+        "predicted_per_token_ms": 9.438,
+        "predicted_per_second": 106.0,
+        "draft_n": 4,
+        "draft_n_accepted": 3
+      },
+      "answer": "JX-7419",
+      "tool_calls": [],
+      "pass": true
+    },
+    "two_images": {
+      "http": 200,
+      "error": null,
+      "first_s": 0.49283737502992153,
+      "wall_s": 0.508551292004995,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 323,
+        "completion_tokens": 2,
+        "total_tokens": 325,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 323,
+        "prompt_ms": 428.7,
+        "prompt_per_token_ms": 1.327,
+        "prompt_per_second": 753.4,
+        "predicted_n": 2,
+        "predicted_ms": 28.3,
+        "predicted_per_token_ms": 14.15,
+        "predicted_per_second": 70.7,
+        "draft_n": 1,
+        "draft_n_accepted": 0
+      },
+      "answer": "Blue",
+      "tool_calls": [],
+      "pass": true
+    },
+    "tool": {
+      "http": 200,
+      "error": null,
+      "first_s": 0.3357286669779569,
+      "wall_s": 0.49434912495780736,
+      "finish": "tool_calls",
+      "usage": {
+        "prompt_tokens": 181,
+        "completion_tokens": 31,
+        "total_tokens": 212,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 181,
+        "prompt_ms": 259.0,
+        "prompt_per_token_ms": 1.431,
+        "prompt_per_second": 698.8,
+        "predicted_n": 31,
+        "predicted_ms": 233.0,
+        "predicted_per_token_ms": 7.516,
+        "predicted_per_second": 133.0,
+        "draft_n": 16,
+        "draft_n_accepted": 16
+      },
+      "answer": "",
+      "tool_calls": [
+        {
+          "index": 0,
+          "id": "call_c43a993e41da4683afa7cb63",
+          "type": "function",
+          "function": {
+            "name": "lookup_stock",
+            "arguments": ""
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "{"
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "\"sku\":\""
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "TEST"
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "-"
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "2"
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "7"
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "9"
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "\""
+          }
+        },
+        {
+          "index": 0,
+          "function": {
+            "arguments": "}"
+          }
+        }
+      ],
+      "pass": true
+    }
+  },
+  "windows": {
+    "131072": {
+      "status": {
+        "model": "qwen4-35b-a3b-ultra",
+        "engine": "0.1.74-metal",
+        "context": {
+          "native": 131072,
+          "max_positions": 131072
+        },
+        "vision": {
+          "enabled": true,
+          "available": true,
+          "error": null
+        },
+        "concurrency": {
+          "serving": 1,
+          "requested": 1
+        },
+        "loaded": true
+      },
+      "request": {
+        "http": 200,
+        "error": null,
+        "first_s": 217.68604275002144,
+        "wall_s": 222.13853850006126,
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 130552,
+          "completion_tokens": 512,
+          "total_tokens": 131064,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 130552,
+          "prompt_ms": 217630.4,
+          "prompt_per_token_ms": 1.667,
+          "prompt_per_second": 599.9,
+          "predicted_n": 512,
+          "predicted_ms": 4468.9,
+          "predicted_per_token_ms": 8.728,
+          "predicted_per_second": 114.6,
+          "draft_n": 334,
+          "draft_n_accepted": 285
+        },
+        "answer": "```json\n{\"KEY_A\":\"XABE0CA86153\",\"KEY_B\":\"X72F9E20B702\",\"KEY_C\":\"X609CC61DC7C\",\"KEY_D\":\"XEA911E25351\",\"KEY_E\":\"X072614A2F05\"}\n```\n\nINSERT INTO inventory (item_id, item_name, category, quantity, unit_price, warehouse, supplier, status) VALUES (1, 'Industrial Bearing', 'Mechanical Parts', 150, 12.50, 'Warehouse A', 'SupplyCo', 'Active');\nINSERT INTO inventory (item_id, item_name, category, quantity, unit_price, warehouse, supplier, status) VALUES (2, 'Steel Rod 2m', 'Raw Materials', 500, 8.00, 'Warehouse B', 'MetalWorks', 'Active');\nINSERT INTO inventory (item_id, item_name, category, quantity, unit_price, warehouse, supplier, status) VALUES (3, 'Copper Wire Spool', 'Electrical', 75, 45.99, 'Warehouse A', 'WireTech', 'Active');\nINSERT INTO inventory (item_id, item_name, category, quantity, unit_price, warehouse, supplier, status) VALUES (4, 'Hydraulic Pump', 'Machinery', 10, 350.00, 'Warehouse C', 'PumpMasters', 'Active');\nINSERT INTO inventory (item_id, item_name, category, quantity, unit_price, warehouse, supplier, status) VALUES (5, 'Safety Goggles', 'PPE', 200, 5.50, 'Warehouse D', 'SafeGuard', 'Active');\nINSERT INTO inventory (item_id, item_name, category, quantity, unit_price, warehouse, supplier, status) VALUES (6, 'Lubricant Oil 5L', 'Consumables', 120, 22.00, 'Warehouse B', 'OilDirect', 'Active');\nINSERT INTO inventory (item_id, item_name, category, quantity, unit_price, warehouse, supplier, status) VALUES (7, 'Welding Rods Box', 'Consumables', 300, 15.75, 'Warehouse A', 'WeldPro', 'Active",
+        "tool_calls": [],
+        "context": 131072,
+        "count_tokens": 130552,
+        "output_limit": 512,
+        "gold": {
+          "KEY_A": "XABE0CA86153",
+          "KEY_B": "X72F9E20B702",
+          "KEY_C": "X609CC61DC7C",
+          "KEY_D": "XEA911E25351",
+          "KEY_E": "X072614A2F05"
+        },
+        "matched_keys": [
+          "KEY_A",
+          "KEY_B",
+          "KEY_C",
+          "KEY_D",
+          "KEY_E"
+        ],
+        "payload_text_sha256": "a52c86037bb3d80c76c16f0fa6242c73676ce9c9f471fc947e6d2640c3f2a903",
+        "samples": [
+          {
+            "elapsed_s": 0.01,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 12536960
+          },
+          {
+            "elapsed_s": 2.02,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15184160
+          },
+          {
+            "elapsed_s": 4.04,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15223216
+          },
+          {
+            "elapsed_s": 6.06,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15223216
+          },
+          {
+            "elapsed_s": 8.08,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15223360
+          },
+          {
+            "elapsed_s": 10.09,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15223360
+          },
+          {
+            "elapsed_s": 12.1,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15223472
+          },
+          {
+            "elapsed_s": 14.12,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15223584
+          },
+          {
+            "elapsed_s": 16.13,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15223712
+          },
+          {
+            "elapsed_s": 18.15,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15223712
+          },
+          {
+            "elapsed_s": 20.16,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15223824
+          },
+          {
+            "elapsed_s": 22.17,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15223968
+          },
+          {
+            "elapsed_s": 24.18,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15223968
+          },
+          {
+            "elapsed_s": 26.19,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15224160
+          },
+          {
+            "elapsed_s": 28.21,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15224320
+          },
+          {
+            "elapsed_s": 30.22,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15224320
+          },
+          {
+            "elapsed_s": 32.24,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15224432
+          },
+          {
+            "elapsed_s": 34.25,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15224560
+          },
+          {
+            "elapsed_s": 36.27,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15224560
+          },
+          {
+            "elapsed_s": 38.29,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15224688
+          },
+          {
+            "elapsed_s": 40.3,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15224816
+          },
+          {
+            "elapsed_s": 42.32,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15224816
+          },
+          {
+            "elapsed_s": 44.33,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15224928
+          },
+          {
+            "elapsed_s": 46.34,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15224928
+          },
+          {
+            "elapsed_s": 48.36,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15289504
+          },
+          {
+            "elapsed_s": 50.38,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15289504
+          },
+          {
+            "elapsed_s": 52.4,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15289840
+          },
+          {
+            "elapsed_s": 54.41,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15289840
+          },
+          {
+            "elapsed_s": 56.43,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15290000
+          },
+          {
+            "elapsed_s": 58.44,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15290000
+          },
+          {
+            "elapsed_s": 60.46,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15290128
+          },
+          {
+            "elapsed_s": 62.48,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15290128
+          },
+          {
+            "elapsed_s": 64.49,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15290256
+          },
+          {
+            "elapsed_s": 66.51,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15290256
+          },
+          {
+            "elapsed_s": 68.53,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15290384
+          },
+          {
+            "elapsed_s": 70.55,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15290496
+          },
+          {
+            "elapsed_s": 72.56,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15290496
+          },
+          {
+            "elapsed_s": 74.57,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15290624
+          },
+          {
+            "elapsed_s": 76.59,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15290624
+          },
+          {
+            "elapsed_s": 78.61,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15355088
+          },
+          {
+            "elapsed_s": 80.62,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15355088
+          },
+          {
+            "elapsed_s": 82.64,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15355680
+          },
+          {
+            "elapsed_s": 84.66,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15355680
+          },
+          {
+            "elapsed_s": 86.67,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15355808
+          },
+          {
+            "elapsed_s": 88.69,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15355968
+          },
+          {
+            "elapsed_s": 90.7,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15355968
+          },
+          {
+            "elapsed_s": 92.72,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15356064
+          },
+          {
+            "elapsed_s": 94.73,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15356064
+          },
+          {
+            "elapsed_s": 96.75,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15356208
+          },
+          {
+            "elapsed_s": 98.76,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15356208
+          },
+          {
+            "elapsed_s": 100.78,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15356320
+          },
+          {
+            "elapsed_s": 102.79,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15356432
+          },
+          {
+            "elapsed_s": 104.8,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15356432
+          },
+          {
+            "elapsed_s": 106.82,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15420928
+          },
+          {
+            "elapsed_s": 108.84,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15420928
+          },
+          {
+            "elapsed_s": 110.86,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15421600
+          },
+          {
+            "elapsed_s": 112.87,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15421728
+          },
+          {
+            "elapsed_s": 114.89,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15421728
+          },
+          {
+            "elapsed_s": 116.91,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15421856
+          },
+          {
+            "elapsed_s": 118.92,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15421856
+          },
+          {
+            "elapsed_s": 120.94,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15421984
+          },
+          {
+            "elapsed_s": 122.96,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15421984
+          },
+          {
+            "elapsed_s": 124.98,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15422112
+          },
+          {
+            "elapsed_s": 126.99,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15422224
+          },
+          {
+            "elapsed_s": 129.01,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15422224
+          },
+          {
+            "elapsed_s": 131.03,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15422352
+          },
+          {
+            "elapsed_s": 133.04,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15422352
+          },
+          {
+            "elapsed_s": 135.05,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15486832
+          },
+          {
+            "elapsed_s": 137.07,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15487456
+          },
+          {
+            "elapsed_s": 139.08,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15487552
+          },
+          {
+            "elapsed_s": 141.1,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15487680
+          },
+          {
+            "elapsed_s": 143.11,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15487680
+          },
+          {
+            "elapsed_s": 145.13,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15487792
+          },
+          {
+            "elapsed_s": 147.14,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15487792
+          },
+          {
+            "elapsed_s": 149.15,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15487936
+          },
+          {
+            "elapsed_s": 151.17,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15488048
+          },
+          {
+            "elapsed_s": 153.18,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15488048
+          },
+          {
+            "elapsed_s": 155.19,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15485584
+          },
+          {
+            "elapsed_s": 157.21,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15485584
+          },
+          {
+            "elapsed_s": 159.23,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15485696
+          },
+          {
+            "elapsed_s": 161.24,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15485696
+          },
+          {
+            "elapsed_s": 163.26,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15550192
+          },
+          {
+            "elapsed_s": 165.27,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15551008
+          },
+          {
+            "elapsed_s": 167.29,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15551008
+          },
+          {
+            "elapsed_s": 169.3,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15551136
+          },
+          {
+            "elapsed_s": 171.31,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15551136
+          },
+          {
+            "elapsed_s": 173.33,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15551280
+          },
+          {
+            "elapsed_s": 175.34,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15551280
+          },
+          {
+            "elapsed_s": 177.36,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15551424
+          },
+          {
+            "elapsed_s": 179.38,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15551584
+          },
+          {
+            "elapsed_s": 181.39,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15551584
+          },
+          {
+            "elapsed_s": 183.41,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15551696
+          },
+          {
+            "elapsed_s": 185.43,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15551696
+          },
+          {
+            "elapsed_s": 187.43,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15551984
+          },
+          {
+            "elapsed_s": 189.45,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15551984
+          },
+          {
+            "elapsed_s": 191.47,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15616464
+          },
+          {
+            "elapsed_s": 193.49,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15617040
+          },
+          {
+            "elapsed_s": 195.5,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15617152
+          },
+          {
+            "elapsed_s": 197.52,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15617296
+          },
+          {
+            "elapsed_s": 199.53,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15617296
+          },
+          {
+            "elapsed_s": 201.55,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15617440
+          },
+          {
+            "elapsed_s": 203.57,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15617440
+          },
+          {
+            "elapsed_s": 205.58,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15617568
+          },
+          {
+            "elapsed_s": 207.6,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15617568
+          },
+          {
+            "elapsed_s": 209.62,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15617728
+          },
+          {
+            "elapsed_s": 211.63,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15617888
+          },
+          {
+            "elapsed_s": 213.65,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15617888
+          },
+          {
+            "elapsed_s": 215.67,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15617840
+          },
+          {
+            "elapsed_s": 217.69,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15619152
+          },
+          {
+            "elapsed_s": 219.7,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15623712
+          },
+          {
+            "elapsed_s": 221.72,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 15624512
+          }
+        ]
+      },
+      "recovery": {
+        "http": 200,
+        "error": null,
+        "first_s": 0.38208670797757804,
+        "wall_s": 0.4332249159924686,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 32,
+          "completion_tokens": 7,
+          "total_tokens": 39,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 32,
+          "prompt_ms": 367.1,
+          "prompt_per_token_ms": 11.472,
+          "prompt_per_second": 87.2,
+          "predicted_n": 7,
+          "predicted_ms": 63.9,
+          "predicted_per_token_ms": 9.129,
+          "predicted_per_second": 109.5,
+          "draft_n": 5,
+          "draft_n_accepted": 3
+        },
+        "answer": "RECOVERY_OK_42",
+        "tool_calls": [],
+        "pass": true
+      }
+    },
+    "262144": {
+      "status": {
+        "model": "qwen4-35b-a3b-ultra",
+        "engine": "0.1.74-metal",
+        "context": {
+          "native": 262144,
+          "max_positions": 262144
+        },
+        "vision": {
+          "enabled": true,
+          "available": true,
+          "error": null
+        },
+        "concurrency": {
+          "serving": 1,
+          "requested": 1
+        },
+        "loaded": true
+      },
+      "request": {
+        "http": 200,
+        "error": null,
+        "first_s": 465.23286291596014,
+        "wall_s": 470.32419783296064,
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 261624,
+          "completion_tokens": 512,
+          "total_tokens": 262136,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 261624,
+          "prompt_ms": 465145.5,
+          "prompt_per_token_ms": 1.778,
+          "prompt_per_second": 562.5,
+          "predicted_n": 512,
+          "predicted_ms": 5109.4,
+          "predicted_per_token_ms": 9.979,
+          "predicted_per_second": 100.2,
+          "draft_n": 323,
+          "draft_n_accepted": 270
+        },
+        "answer": "```json\n{\"KEY_A\":\"X013AE9A75E2\",\"KEY_B\":\"XC98B4B28646\",\"KEY_C\":\"XDA60DFDFB9E\",\"KEY_D\":\"XCF73148038A\",\"KEY_E\":\"X6FF9BE0179B\"}\n```\n\n1. INSERT INTO inventory (item_id, item_name, category, quantity, unit_price, warehouse, supplier, reorder_level, last_restocked) VALUES (1, 'Industrial Bearing Assembly', 'Mechanical Parts', 342, 18.75, 'Warehouse A', 'Apex Components Ltd', 50, '2024-01-15');\n2. INSERT INTO inventory (item_id, item_name, category, quantity, unit_price, warehouse, supplier, reorder_level, last_restocked) VALUES (2, 'Stainless Steel Hex Bolts M12', 'Fasteners', 12500, 0.45, 'Warehouse B', 'BoltMaster Inc', 2000, '2024-02-03');\n3. INSERT INTO inventory (item_id, item_name, category, quantity, unit_price, warehouse, supplier, reorder_level, last_restocked) VALUES (3, 'Hydraulic Pump Seal Kit', 'Hydraulics', 87, 64.20, 'Warehouse A', 'FlowTech Solutions', 20, '2024-01-28');\n4. INSERT INTO inventory (item_id, item_name, category, quantity, unit_price, warehouse, supplier, reorder_level, last_restocked) VALUES (4, 'Copper Wiring Spool 14AWG', 'Electrical', 560, 32.50, 'Warehouse C', 'VoltEdge Supply Co', 100, '2024-03-10');\n5. INSERT INTO inventory (item_id, item_name, category, quantity, unit_price, warehouse, supplier, reorder_level, last_restocked) VALUES (5, 'Pneumatic Cylinder 80mm Bore', 'Pneumatics', 45, 128.90, 'Warehouse A', 'AirForce Dynamics', 10, '202",
+        "tool_calls": [],
+        "context": 262144,
+        "count_tokens": 261624,
+        "output_limit": 512,
+        "gold": {
+          "KEY_A": "X013AE9A75E2",
+          "KEY_B": "XC98B4B28646",
+          "KEY_C": "XDA60DFDFB9E",
+          "KEY_D": "XCF73148038A",
+          "KEY_E": "X6FF9BE0179B"
+        },
+        "matched_keys": [
+          "KEY_A",
+          "KEY_B",
+          "KEY_C",
+          "KEY_D",
+          "KEY_E"
+        ],
+        "payload_text_sha256": "bc163d1fa4a7add26b9c0554d361c0fb839b2f9658e4879944f830681a02943f",
+        "samples": [
+          {
+            "elapsed_s": 0.01,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10596960
+          },
+          {
+            "elapsed_s": 2.02,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14244640
+          },
+          {
+            "elapsed_s": 4.03,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14286688
+          },
+          {
+            "elapsed_s": 6.04,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14286848
+          },
+          {
+            "elapsed_s": 8.05,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14286928
+          },
+          {
+            "elapsed_s": 10.06,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14286928
+          },
+          {
+            "elapsed_s": 12.07,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14287072
+          },
+          {
+            "elapsed_s": 14.09,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14287168
+          },
+          {
+            "elapsed_s": 16.1,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14287280
+          },
+          {
+            "elapsed_s": 18.11,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14287280
+          },
+          {
+            "elapsed_s": 20.12,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14287376
+          },
+          {
+            "elapsed_s": 22.13,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14351824
+          },
+          {
+            "elapsed_s": 24.14,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14351824
+          },
+          {
+            "elapsed_s": 26.15,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14352032
+          },
+          {
+            "elapsed_s": 28.17,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14352144
+          },
+          {
+            "elapsed_s": 30.18,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14352144
+          },
+          {
+            "elapsed_s": 32.19,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14352288
+          },
+          {
+            "elapsed_s": 34.2,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14352400
+          },
+          {
+            "elapsed_s": 36.21,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14352400
+          },
+          {
+            "elapsed_s": 38.22,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14352512
+          },
+          {
+            "elapsed_s": 40.23,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14352640
+          },
+          {
+            "elapsed_s": 42.25,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14352640
+          },
+          {
+            "elapsed_s": 44.26,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14352768
+          },
+          {
+            "elapsed_s": 46.27,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14417232
+          },
+          {
+            "elapsed_s": 48.28,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14417232
+          },
+          {
+            "elapsed_s": 50.29,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14417440
+          },
+          {
+            "elapsed_s": 52.3,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14417440
+          },
+          {
+            "elapsed_s": 54.31,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14417568
+          },
+          {
+            "elapsed_s": 56.33,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14417568
+          },
+          {
+            "elapsed_s": 58.34,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14417680
+          },
+          {
+            "elapsed_s": 60.35,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14417680
+          },
+          {
+            "elapsed_s": 62.36,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14417808
+          },
+          {
+            "elapsed_s": 64.37,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14417808
+          },
+          {
+            "elapsed_s": 66.39,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14417936
+          },
+          {
+            "elapsed_s": 68.4,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14417936
+          },
+          {
+            "elapsed_s": 70.41,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14418048
+          },
+          {
+            "elapsed_s": 72.42,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14418048
+          },
+          {
+            "elapsed_s": 74.43,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14418192
+          },
+          {
+            "elapsed_s": 76.44,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14482832
+          },
+          {
+            "elapsed_s": 78.46,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14482832
+          },
+          {
+            "elapsed_s": 80.47,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14483216
+          },
+          {
+            "elapsed_s": 82.48,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14483216
+          },
+          {
+            "elapsed_s": 84.49,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14483360
+          },
+          {
+            "elapsed_s": 86.5,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14483360
+          },
+          {
+            "elapsed_s": 88.51,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14483488
+          },
+          {
+            "elapsed_s": 90.52,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14483488
+          },
+          {
+            "elapsed_s": 92.54,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14483632
+          },
+          {
+            "elapsed_s": 94.55,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14483728
+          },
+          {
+            "elapsed_s": 96.56,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14483728
+          },
+          {
+            "elapsed_s": 98.57,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14483872
+          },
+          {
+            "elapsed_s": 100.58,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14483872
+          },
+          {
+            "elapsed_s": 102.59,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14483984
+          },
+          {
+            "elapsed_s": 104.6,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14483984
+          },
+          {
+            "elapsed_s": 106.61,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14548784
+          },
+          {
+            "elapsed_s": 108.63,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14549216
+          },
+          {
+            "elapsed_s": 110.64,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14549216
+          },
+          {
+            "elapsed_s": 112.65,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14549360
+          },
+          {
+            "elapsed_s": 114.66,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14549360
+          },
+          {
+            "elapsed_s": 116.67,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14549488
+          },
+          {
+            "elapsed_s": 118.68,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14549488
+          },
+          {
+            "elapsed_s": 120.7,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14549600
+          },
+          {
+            "elapsed_s": 122.71,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14549648
+          },
+          {
+            "elapsed_s": 124.72,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14549744
+          },
+          {
+            "elapsed_s": 126.73,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14549856
+          },
+          {
+            "elapsed_s": 128.74,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14549856
+          },
+          {
+            "elapsed_s": 130.76,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14549984
+          },
+          {
+            "elapsed_s": 132.77,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14549984
+          },
+          {
+            "elapsed_s": 134.78,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14614800
+          },
+          {
+            "elapsed_s": 136.79,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14614800
+          },
+          {
+            "elapsed_s": 138.8,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14615200
+          },
+          {
+            "elapsed_s": 140.81,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14615200
+          },
+          {
+            "elapsed_s": 142.82,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14615328
+          },
+          {
+            "elapsed_s": 144.83,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14615472
+          },
+          {
+            "elapsed_s": 146.84,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14615472
+          },
+          {
+            "elapsed_s": 148.85,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14615600
+          },
+          {
+            "elapsed_s": 150.86,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14615600
+          },
+          {
+            "elapsed_s": 152.88,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14615712
+          },
+          {
+            "elapsed_s": 154.89,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14615712
+          },
+          {
+            "elapsed_s": 156.9,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14615824
+          },
+          {
+            "elapsed_s": 158.91,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14615824
+          },
+          {
+            "elapsed_s": 160.92,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14615968
+          },
+          {
+            "elapsed_s": 162.94,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14615968
+          },
+          {
+            "elapsed_s": 164.95,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14680704
+          },
+          {
+            "elapsed_s": 166.96,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14681280
+          },
+          {
+            "elapsed_s": 168.97,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14681280
+          },
+          {
+            "elapsed_s": 170.98,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14681408
+          },
+          {
+            "elapsed_s": 173.0,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14681408
+          },
+          {
+            "elapsed_s": 175.01,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14681536
+          },
+          {
+            "elapsed_s": 177.02,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14681536
+          },
+          {
+            "elapsed_s": 179.03,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14681680
+          },
+          {
+            "elapsed_s": 181.04,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14681680
+          },
+          {
+            "elapsed_s": 183.06,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14681792
+          },
+          {
+            "elapsed_s": 185.07,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14681792
+          },
+          {
+            "elapsed_s": 187.08,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14681920
+          },
+          {
+            "elapsed_s": 189.09,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14681920
+          },
+          {
+            "elapsed_s": 191.1,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14682032
+          },
+          {
+            "elapsed_s": 193.12,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14746560
+          },
+          {
+            "elapsed_s": 195.13,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14746560
+          },
+          {
+            "elapsed_s": 197.14,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14746672
+          },
+          {
+            "elapsed_s": 199.15,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14746640
+          },
+          {
+            "elapsed_s": 201.16,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14745744
+          },
+          {
+            "elapsed_s": 203.17,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14745744
+          },
+          {
+            "elapsed_s": 205.18,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14745872
+          },
+          {
+            "elapsed_s": 207.19,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14745872
+          },
+          {
+            "elapsed_s": 209.21,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14746016
+          },
+          {
+            "elapsed_s": 211.22,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14746016
+          },
+          {
+            "elapsed_s": 213.23,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14746128
+          },
+          {
+            "elapsed_s": 215.24,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14746128
+          },
+          {
+            "elapsed_s": 217.25,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14746272
+          },
+          {
+            "elapsed_s": 219.27,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14746416
+          },
+          {
+            "elapsed_s": 221.28,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14746416
+          },
+          {
+            "elapsed_s": 223.29,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14746576
+          },
+          {
+            "elapsed_s": 225.3,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14746576
+          },
+          {
+            "elapsed_s": 227.31,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14747168
+          },
+          {
+            "elapsed_s": 229.32,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14747168
+          },
+          {
+            "elapsed_s": 231.33,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14747312
+          },
+          {
+            "elapsed_s": 233.35,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14747312
+          },
+          {
+            "elapsed_s": 235.36,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14747440
+          },
+          {
+            "elapsed_s": 237.37,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14747440
+          },
+          {
+            "elapsed_s": 239.38,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14747584
+          },
+          {
+            "elapsed_s": 241.39,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14747616
+          },
+          {
+            "elapsed_s": 243.4,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14747712
+          },
+          {
+            "elapsed_s": 245.42,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14747824
+          },
+          {
+            "elapsed_s": 247.42,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14747824
+          },
+          {
+            "elapsed_s": 249.43,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14747952
+          },
+          {
+            "elapsed_s": 251.45,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14747952
+          },
+          {
+            "elapsed_s": 253.46,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14748208
+          },
+          {
+            "elapsed_s": 255.47,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14748208
+          },
+          {
+            "elapsed_s": 257.48,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14748784
+          },
+          {
+            "elapsed_s": 259.49,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14748784
+          },
+          {
+            "elapsed_s": 261.5,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14748896
+          },
+          {
+            "elapsed_s": 263.51,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14748896
+          },
+          {
+            "elapsed_s": 265.52,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14749040
+          },
+          {
+            "elapsed_s": 267.53,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14749040
+          },
+          {
+            "elapsed_s": 269.54,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14749152
+          },
+          {
+            "elapsed_s": 271.56,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14749280
+          },
+          {
+            "elapsed_s": 273.57,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14749280
+          },
+          {
+            "elapsed_s": 275.58,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14749424
+          },
+          {
+            "elapsed_s": 277.6,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14749424
+          },
+          {
+            "elapsed_s": 279.62,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14749536
+          },
+          {
+            "elapsed_s": 281.64,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14749536
+          },
+          {
+            "elapsed_s": 283.65,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14750144
+          },
+          {
+            "elapsed_s": 285.67,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14750144
+          },
+          {
+            "elapsed_s": 287.69,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14750736
+          },
+          {
+            "elapsed_s": 289.7,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14750736
+          },
+          {
+            "elapsed_s": 291.72,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14750880
+          },
+          {
+            "elapsed_s": 293.74,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14750880
+          },
+          {
+            "elapsed_s": 295.75,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14750976
+          },
+          {
+            "elapsed_s": 297.77,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14751008
+          },
+          {
+            "elapsed_s": 299.79,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14751104
+          },
+          {
+            "elapsed_s": 301.8,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14751248
+          },
+          {
+            "elapsed_s": 303.82,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14751248
+          },
+          {
+            "elapsed_s": 305.84,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14751360
+          },
+          {
+            "elapsed_s": 307.85,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14751360
+          },
+          {
+            "elapsed_s": 309.87,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14751488
+          },
+          {
+            "elapsed_s": 311.88,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14751488
+          },
+          {
+            "elapsed_s": 313.9,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14751872
+          },
+          {
+            "elapsed_s": 315.92,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14751872
+          },
+          {
+            "elapsed_s": 317.93,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14752432
+          },
+          {
+            "elapsed_s": 319.94,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14752432
+          },
+          {
+            "elapsed_s": 321.96,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14752560
+          },
+          {
+            "elapsed_s": 323.97,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14752560
+          },
+          {
+            "elapsed_s": 325.99,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14752672
+          },
+          {
+            "elapsed_s": 328.01,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14752816
+          },
+          {
+            "elapsed_s": 330.02,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14752816
+          },
+          {
+            "elapsed_s": 332.04,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14752928
+          },
+          {
+            "elapsed_s": 334.05,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14752928
+          },
+          {
+            "elapsed_s": 336.07,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14753072
+          },
+          {
+            "elapsed_s": 338.09,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14753072
+          },
+          {
+            "elapsed_s": 340.1,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14753200
+          },
+          {
+            "elapsed_s": 342.12,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14753200
+          },
+          {
+            "elapsed_s": 344.14,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14753648
+          },
+          {
+            "elapsed_s": 346.15,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14753648
+          },
+          {
+            "elapsed_s": 348.17,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14753776
+          },
+          {
+            "elapsed_s": 350.18,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14753776
+          },
+          {
+            "elapsed_s": 352.2,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14753888
+          },
+          {
+            "elapsed_s": 354.22,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14753888
+          },
+          {
+            "elapsed_s": 356.23,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14754016
+          },
+          {
+            "elapsed_s": 358.25,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14754128
+          },
+          {
+            "elapsed_s": 360.27,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14754128
+          },
+          {
+            "elapsed_s": 362.28,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14754272
+          },
+          {
+            "elapsed_s": 364.29,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14754272
+          },
+          {
+            "elapsed_s": 366.31,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14754384
+          },
+          {
+            "elapsed_s": 368.32,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14754384
+          },
+          {
+            "elapsed_s": 370.34,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14754512
+          },
+          {
+            "elapsed_s": 372.35,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14754512
+          },
+          {
+            "elapsed_s": 374.37,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14754688
+          },
+          {
+            "elapsed_s": 376.39,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14754688
+          },
+          {
+            "elapsed_s": 378.4,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14755248
+          },
+          {
+            "elapsed_s": 380.42,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14755248
+          },
+          {
+            "elapsed_s": 382.44,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14755376
+          },
+          {
+            "elapsed_s": 384.45,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14755376
+          },
+          {
+            "elapsed_s": 386.47,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14755504
+          },
+          {
+            "elapsed_s": 388.49,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14755504
+          },
+          {
+            "elapsed_s": 390.5,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14755648
+          },
+          {
+            "elapsed_s": 392.52,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14755744
+          },
+          {
+            "elapsed_s": 394.54,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14755744
+          },
+          {
+            "elapsed_s": 396.55,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14755888
+          },
+          {
+            "elapsed_s": 398.57,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14755888
+          },
+          {
+            "elapsed_s": 400.59,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14756032
+          },
+          {
+            "elapsed_s": 402.6,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14756032
+          },
+          {
+            "elapsed_s": 404.62,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14756592
+          },
+          {
+            "elapsed_s": 406.64,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14756592
+          },
+          {
+            "elapsed_s": 408.65,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14756720
+          },
+          {
+            "elapsed_s": 410.67,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14756720
+          },
+          {
+            "elapsed_s": 412.68,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14756848
+          },
+          {
+            "elapsed_s": 414.7,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14756848
+          },
+          {
+            "elapsed_s": 416.71,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14756960
+          },
+          {
+            "elapsed_s": 418.72,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14756960
+          },
+          {
+            "elapsed_s": 420.74,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14757104
+          },
+          {
+            "elapsed_s": 422.75,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14757104
+          },
+          {
+            "elapsed_s": 424.77,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14757216
+          },
+          {
+            "elapsed_s": 426.77,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14757216
+          },
+          {
+            "elapsed_s": 428.78,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14757344
+          },
+          {
+            "elapsed_s": 430.8,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14757344
+          },
+          {
+            "elapsed_s": 432.81,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14757472
+          },
+          {
+            "elapsed_s": 434.82,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14757472
+          },
+          {
+            "elapsed_s": 436.84,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14758576
+          },
+          {
+            "elapsed_s": 438.85,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14758576
+          },
+          {
+            "elapsed_s": 440.87,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14759120
+          },
+          {
+            "elapsed_s": 442.89,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14759248
+          },
+          {
+            "elapsed_s": 444.91,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14759248
+          },
+          {
+            "elapsed_s": 446.91,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14759392
+          },
+          {
+            "elapsed_s": 448.93,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14759392
+          },
+          {
+            "elapsed_s": 450.95,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14759520
+          },
+          {
+            "elapsed_s": 452.96,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14759520
+          },
+          {
+            "elapsed_s": 454.98,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14759648
+          },
+          {
+            "elapsed_s": 457.0,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14759648
+          },
+          {
+            "elapsed_s": 459.01,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14763008
+          },
+          {
+            "elapsed_s": 461.03,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14763008
+          },
+          {
+            "elapsed_s": 463.05,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14763152
+          },
+          {
+            "elapsed_s": 465.06,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14763152
+          },
+          {
+            "elapsed_s": 467.08,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14769504
+          },
+          {
+            "elapsed_s": 469.1,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 14770000
+          }
+        ]
+      },
+      "recovery": {
+        "http": 200,
+        "error": null,
+        "first_s": 0.6424932080553845,
+        "wall_s": 0.6951368330046535,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 32,
+          "completion_tokens": 7,
+          "total_tokens": 39,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 32,
+          "prompt_ms": 626.7,
+          "prompt_per_token_ms": 19.584,
+          "prompt_per_second": 51.1,
+          "predicted_n": 7,
+          "predicted_ms": 65.5,
+          "predicted_per_token_ms": 9.357,
+          "predicted_per_second": 106.9,
+          "draft_n": 5,
+          "draft_n_accepted": 3
+        },
+        "answer": "RECOVERY_OK_42",
+        "tool_calls": [],
+        "pass": true
+      }
+    },
+    "524288": {
+      "status": {
+        "model": "qwen4-35b-a3b-ultra",
+        "engine": "0.1.74-metal",
+        "context": {
+          "native": 524288,
+          "max_positions": 524288
+        },
+        "vision": {
+          "enabled": true,
+          "available": true,
+          "error": null
+        },
+        "concurrency": {
+          "serving": 1,
+          "requested": 1
+        },
+        "loaded": true
+      },
+      "request": {
+        "http": 200,
+        "error": null,
+        "first_s": 1000.2297738749767,
+        "wall_s": 1005.7710413750028,
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 523768,
+          "completion_tokens": 512,
+          "total_tokens": 524280,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 523768,
+          "prompt_ms": 1000068.6,
+          "prompt_per_token_ms": 1.909,
+          "prompt_per_second": 523.7,
+          "predicted_n": 512,
+          "predicted_ms": 5560.5,
+          "predicted_per_token_ms": 10.86,
+          "predicted_per_second": 92.1,
+          "draft_n": 344,
+          "draft_n_accepted": 273
+        },
+        "answer": "```json\n{\"KEY_A\":\"X17688DA2281\",\"KEY_B\":\"X469F339C645\",\"KEY_C\":\"X0CC908AE7CA\",\"KEY_D\":\"X9BEE71A88EB\",\"KEY_E\":\"XB9110004AA5\"}\n```\n\nINSERT INTO inventory (id, sku, product_name, category, quantity, unit_price, warehouse, supplier, reorder_level, last_restocked) VALUES (1, 'SKU-0001', 'Industrial Bearing Assembly', 'Mechanical Parts', 342, 18.75, 'Warehouse A', 'Apex Components', 50, '2024-01-15');\nINSERT INTO inventory (id, sku, product_name, category, quantity, unit_price, warehouse, supplier, reorder_level, last_restocked) VALUES (2, 'SKU-0002', 'Stainless Steel Flange 12in', 'Plumbing', 128, 45.50, 'Warehouse B', 'MetalWorks Inc', 20, '2024-02-03');\nINSERT INTO inventory (id, sku, product_name, category, quantity, unit_price, warehouse, supplier, reorder_level, last_restocked) VALUES (3, 'SKU-0003', 'Copper Wiring Spool 500ft', 'Electrical', 89, 124.00, 'Warehouse A', 'VoltTech Supply', 15, '2024-01-28');\nINSERT INTO inventory (id, sku, product_name, category, quantity, unit_price, warehouse, supplier, reorder_level, last_restocked) VALUES (4, 'SKU-0004', 'Hydraulic Pump Seal Kit', 'Hydraulics', 567, 9.25, 'Warehouse C', 'FlowDyne Parts', 100, '2024-03-10');\nINSERT INTO inventory (id, sku, product_name, category, quantity, unit_price, warehouse, supplier, reorder_level, last_restocked) VALUES (5, 'SKU-0005', 'Carbon Fiber Sheet 4x8', 'Composites', 34,",
+        "tool_calls": [],
+        "context": 524288,
+        "count_tokens": 523768,
+        "output_limit": 512,
+        "gold": {
+          "KEY_A": "X17688DA2281",
+          "KEY_B": "X469F339C645",
+          "KEY_C": "X0CC908AE7CA",
+          "KEY_D": "X9BEE71A88EB",
+          "KEY_E": "XB9110004AA5"
+        },
+        "matched_keys": [
+          "KEY_A",
+          "KEY_B",
+          "KEY_C",
+          "KEY_D",
+          "KEY_E"
+        ],
+        "payload_text_sha256": "23781d7cf2965fa1558ac2e3b5361636e12e2e012a3e31261bc6e7ac29bcb545",
+        "samples": [
+          {
+            "elapsed_s": 0.01,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 6387504
+          },
+          {
+            "elapsed_s": 2.02,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10543840
+          },
+          {
+            "elapsed_s": 4.04,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10586016
+          },
+          {
+            "elapsed_s": 6.06,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10585968
+          },
+          {
+            "elapsed_s": 8.07,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10586128
+          },
+          {
+            "elapsed_s": 10.09,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10586128
+          },
+          {
+            "elapsed_s": 12.1,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10586288
+          },
+          {
+            "elapsed_s": 14.12,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10586288
+          },
+          {
+            "elapsed_s": 16.13,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10586400
+          },
+          {
+            "elapsed_s": 18.14,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10586400
+          },
+          {
+            "elapsed_s": 20.16,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10586528
+          },
+          {
+            "elapsed_s": 22.17,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10586688
+          },
+          {
+            "elapsed_s": 24.18,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10586688
+          },
+          {
+            "elapsed_s": 26.2,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10586768
+          },
+          {
+            "elapsed_s": 28.22,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10586768
+          },
+          {
+            "elapsed_s": 30.23,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10651232
+          },
+          {
+            "elapsed_s": 32.25,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10651232
+          },
+          {
+            "elapsed_s": 34.27,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10651408
+          },
+          {
+            "elapsed_s": 36.28,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10651488
+          },
+          {
+            "elapsed_s": 38.3,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10651488
+          },
+          {
+            "elapsed_s": 40.32,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10651616
+          },
+          {
+            "elapsed_s": 42.33,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10651616
+          },
+          {
+            "elapsed_s": 44.35,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10651712
+          },
+          {
+            "elapsed_s": 46.37,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10651712
+          },
+          {
+            "elapsed_s": 48.39,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10651824
+          },
+          {
+            "elapsed_s": 50.4,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10651920
+          },
+          {
+            "elapsed_s": 52.42,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10651920
+          },
+          {
+            "elapsed_s": 54.44,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10652048
+          },
+          {
+            "elapsed_s": 56.45,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10652048
+          },
+          {
+            "elapsed_s": 58.47,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10716496
+          },
+          {
+            "elapsed_s": 60.49,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10716496
+          },
+          {
+            "elapsed_s": 62.5,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10716768
+          },
+          {
+            "elapsed_s": 64.52,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10716880
+          },
+          {
+            "elapsed_s": 66.54,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10716880
+          },
+          {
+            "elapsed_s": 68.56,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10716992
+          },
+          {
+            "elapsed_s": 70.57,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10716992
+          },
+          {
+            "elapsed_s": 72.59,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10717072
+          },
+          {
+            "elapsed_s": 74.61,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10717072
+          },
+          {
+            "elapsed_s": 76.62,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10717200
+          },
+          {
+            "elapsed_s": 78.64,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10717328
+          },
+          {
+            "elapsed_s": 80.66,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10717312
+          },
+          {
+            "elapsed_s": 82.68,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10717424
+          },
+          {
+            "elapsed_s": 84.69,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10717424
+          },
+          {
+            "elapsed_s": 86.71,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10782080
+          },
+          {
+            "elapsed_s": 88.72,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10782080
+          },
+          {
+            "elapsed_s": 90.74,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10782464
+          },
+          {
+            "elapsed_s": 92.76,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10782464
+          },
+          {
+            "elapsed_s": 94.77,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10782560
+          },
+          {
+            "elapsed_s": 96.79,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10782672
+          },
+          {
+            "elapsed_s": 98.81,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10782672
+          },
+          {
+            "elapsed_s": 100.82,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10782816
+          },
+          {
+            "elapsed_s": 102.84,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10782816
+          },
+          {
+            "elapsed_s": 104.86,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10782912
+          },
+          {
+            "elapsed_s": 106.87,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10782912
+          },
+          {
+            "elapsed_s": 108.89,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10783040
+          },
+          {
+            "elapsed_s": 110.91,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10783040
+          },
+          {
+            "elapsed_s": 112.92,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10783152
+          },
+          {
+            "elapsed_s": 114.94,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10847984
+          },
+          {
+            "elapsed_s": 116.96,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10847984
+          },
+          {
+            "elapsed_s": 118.97,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10848384
+          },
+          {
+            "elapsed_s": 120.98,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10848384
+          },
+          {
+            "elapsed_s": 123.0,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10848528
+          },
+          {
+            "elapsed_s": 125.01,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10848528
+          },
+          {
+            "elapsed_s": 127.02,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10848656
+          },
+          {
+            "elapsed_s": 129.02,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10848656
+          },
+          {
+            "elapsed_s": 131.04,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10848768
+          },
+          {
+            "elapsed_s": 133.06,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10848912
+          },
+          {
+            "elapsed_s": 135.07,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10848912
+          },
+          {
+            "elapsed_s": 137.09,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10849040
+          },
+          {
+            "elapsed_s": 139.11,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10849040
+          },
+          {
+            "elapsed_s": 141.12,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10849152
+          },
+          {
+            "elapsed_s": 143.14,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10849152
+          },
+          {
+            "elapsed_s": 145.16,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10913984
+          },
+          {
+            "elapsed_s": 147.17,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10913984
+          },
+          {
+            "elapsed_s": 149.19,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10914416
+          },
+          {
+            "elapsed_s": 151.2,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10914416
+          },
+          {
+            "elapsed_s": 153.22,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10914512
+          },
+          {
+            "elapsed_s": 155.24,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10914672
+          },
+          {
+            "elapsed_s": 157.25,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10914656
+          },
+          {
+            "elapsed_s": 159.27,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10914768
+          },
+          {
+            "elapsed_s": 161.29,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10914768
+          },
+          {
+            "elapsed_s": 163.31,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10914912
+          },
+          {
+            "elapsed_s": 165.32,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10914912
+          },
+          {
+            "elapsed_s": 167.34,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10915008
+          },
+          {
+            "elapsed_s": 169.36,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10915008
+          },
+          {
+            "elapsed_s": 171.37,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10915136
+          },
+          {
+            "elapsed_s": 173.39,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10915136
+          },
+          {
+            "elapsed_s": 175.41,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10980064
+          },
+          {
+            "elapsed_s": 177.42,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10980064
+          },
+          {
+            "elapsed_s": 179.44,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10980384
+          },
+          {
+            "elapsed_s": 181.46,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10980416
+          },
+          {
+            "elapsed_s": 183.47,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10980496
+          },
+          {
+            "elapsed_s": 185.49,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10980624
+          },
+          {
+            "elapsed_s": 187.5,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10980624
+          },
+          {
+            "elapsed_s": 189.52,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10980752
+          },
+          {
+            "elapsed_s": 191.53,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10980752
+          },
+          {
+            "elapsed_s": 193.54,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10980864
+          },
+          {
+            "elapsed_s": 195.56,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10980864
+          },
+          {
+            "elapsed_s": 197.58,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10981008
+          },
+          {
+            "elapsed_s": 199.6,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10981008
+          },
+          {
+            "elapsed_s": 201.62,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10981104
+          },
+          {
+            "elapsed_s": 203.63,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 10981104
+          },
+          {
+            "elapsed_s": 205.65,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11046192
+          },
+          {
+            "elapsed_s": 207.67,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11046192
+          },
+          {
+            "elapsed_s": 209.68,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11046672
+          },
+          {
+            "elapsed_s": 211.7,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11046688
+          },
+          {
+            "elapsed_s": 213.71,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11046784
+          },
+          {
+            "elapsed_s": 215.73,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11046912
+          },
+          {
+            "elapsed_s": 217.74,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11046912
+          },
+          {
+            "elapsed_s": 219.76,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11047056
+          },
+          {
+            "elapsed_s": 221.77,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11047056
+          },
+          {
+            "elapsed_s": 223.78,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11047200
+          },
+          {
+            "elapsed_s": 225.8,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11047200
+          },
+          {
+            "elapsed_s": 227.82,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11047296
+          },
+          {
+            "elapsed_s": 229.83,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11047296
+          },
+          {
+            "elapsed_s": 231.85,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11047440
+          },
+          {
+            "elapsed_s": 233.87,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11047440
+          },
+          {
+            "elapsed_s": 235.88,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11048192
+          },
+          {
+            "elapsed_s": 237.89,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11048192
+          },
+          {
+            "elapsed_s": 239.91,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11048304
+          },
+          {
+            "elapsed_s": 241.92,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11048304
+          },
+          {
+            "elapsed_s": 243.94,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11048448
+          },
+          {
+            "elapsed_s": 245.95,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11048448
+          },
+          {
+            "elapsed_s": 247.97,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11048576
+          },
+          {
+            "elapsed_s": 249.99,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11048720
+          },
+          {
+            "elapsed_s": 252.01,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11048720
+          },
+          {
+            "elapsed_s": 254.02,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11048832
+          },
+          {
+            "elapsed_s": 256.04,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11048832
+          },
+          {
+            "elapsed_s": 258.06,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11048944
+          },
+          {
+            "elapsed_s": 260.07,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11048944
+          },
+          {
+            "elapsed_s": 262.09,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11049088
+          },
+          {
+            "elapsed_s": 264.11,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11049088
+          },
+          {
+            "elapsed_s": 266.12,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11049232
+          },
+          {
+            "elapsed_s": 268.14,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11049232
+          },
+          {
+            "elapsed_s": 270.16,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11049392
+          },
+          {
+            "elapsed_s": 272.18,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11049392
+          },
+          {
+            "elapsed_s": 274.19,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11049504
+          },
+          {
+            "elapsed_s": 276.21,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11049504
+          },
+          {
+            "elapsed_s": 278.22,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11049648
+          },
+          {
+            "elapsed_s": 280.24,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11049648
+          },
+          {
+            "elapsed_s": 282.25,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11049776
+          },
+          {
+            "elapsed_s": 284.26,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11049776
+          },
+          {
+            "elapsed_s": 286.28,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11049888
+          },
+          {
+            "elapsed_s": 288.3,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11049888
+          },
+          {
+            "elapsed_s": 290.31,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11050000
+          },
+          {
+            "elapsed_s": 292.33,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11050032
+          },
+          {
+            "elapsed_s": 294.34,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11050144
+          },
+          {
+            "elapsed_s": 296.36,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11050896
+          },
+          {
+            "elapsed_s": 298.38,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11050896
+          },
+          {
+            "elapsed_s": 300.39,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051040
+          },
+          {
+            "elapsed_s": 302.41,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051040
+          },
+          {
+            "elapsed_s": 304.42,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051184
+          },
+          {
+            "elapsed_s": 306.44,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051184
+          },
+          {
+            "elapsed_s": 308.45,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051312
+          },
+          {
+            "elapsed_s": 310.47,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051312
+          },
+          {
+            "elapsed_s": 312.48,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051408
+          },
+          {
+            "elapsed_s": 314.5,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051408
+          },
+          {
+            "elapsed_s": 316.52,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051552
+          },
+          {
+            "elapsed_s": 318.53,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051552
+          },
+          {
+            "elapsed_s": 320.55,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051680
+          },
+          {
+            "elapsed_s": 322.56,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051680
+          },
+          {
+            "elapsed_s": 324.58,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051776
+          },
+          {
+            "elapsed_s": 326.6,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051776
+          },
+          {
+            "elapsed_s": 328.61,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051920
+          },
+          {
+            "elapsed_s": 330.62,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11051920
+          },
+          {
+            "elapsed_s": 332.64,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052048
+          },
+          {
+            "elapsed_s": 334.66,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052048
+          },
+          {
+            "elapsed_s": 336.67,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052144
+          },
+          {
+            "elapsed_s": 338.69,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052304
+          },
+          {
+            "elapsed_s": 340.71,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052288
+          },
+          {
+            "elapsed_s": 342.73,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052432
+          },
+          {
+            "elapsed_s": 344.74,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052432
+          },
+          {
+            "elapsed_s": 346.75,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052544
+          },
+          {
+            "elapsed_s": 348.77,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052544
+          },
+          {
+            "elapsed_s": 350.79,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052672
+          },
+          {
+            "elapsed_s": 352.8,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052672
+          },
+          {
+            "elapsed_s": 354.82,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052784
+          },
+          {
+            "elapsed_s": 356.84,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052784
+          },
+          {
+            "elapsed_s": 358.85,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052912
+          },
+          {
+            "elapsed_s": 360.87,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11052912
+          },
+          {
+            "elapsed_s": 362.88,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11053520
+          },
+          {
+            "elapsed_s": 364.9,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11053520
+          },
+          {
+            "elapsed_s": 366.92,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11053616
+          },
+          {
+            "elapsed_s": 368.93,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11053616
+          },
+          {
+            "elapsed_s": 370.95,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11053776
+          },
+          {
+            "elapsed_s": 372.96,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11053776
+          },
+          {
+            "elapsed_s": 374.98,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11053888
+          },
+          {
+            "elapsed_s": 377.0,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11053888
+          },
+          {
+            "elapsed_s": 379.01,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11054016
+          },
+          {
+            "elapsed_s": 381.02,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11054048
+          },
+          {
+            "elapsed_s": 383.04,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11054144
+          },
+          {
+            "elapsed_s": 385.05,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11054256
+          },
+          {
+            "elapsed_s": 387.07,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11054256
+          },
+          {
+            "elapsed_s": 389.09,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11054768
+          },
+          {
+            "elapsed_s": 391.1,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11054768
+          },
+          {
+            "elapsed_s": 393.12,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11055344
+          },
+          {
+            "elapsed_s": 395.14,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11055344
+          },
+          {
+            "elapsed_s": 397.15,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11055456
+          },
+          {
+            "elapsed_s": 399.17,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11055456
+          },
+          {
+            "elapsed_s": 401.19,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11055584
+          },
+          {
+            "elapsed_s": 403.2,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11055584
+          },
+          {
+            "elapsed_s": 405.22,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11055728
+          },
+          {
+            "elapsed_s": 407.24,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11055728
+          },
+          {
+            "elapsed_s": 409.25,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11055856
+          },
+          {
+            "elapsed_s": 411.27,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11055856
+          },
+          {
+            "elapsed_s": 413.28,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11055952
+          },
+          {
+            "elapsed_s": 415.3,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11055952
+          },
+          {
+            "elapsed_s": 417.32,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11056096
+          },
+          {
+            "elapsed_s": 419.33,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11056096
+          },
+          {
+            "elapsed_s": 421.35,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11056672
+          },
+          {
+            "elapsed_s": 423.37,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11056672
+          },
+          {
+            "elapsed_s": 425.38,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11057232
+          },
+          {
+            "elapsed_s": 427.4,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11057232
+          },
+          {
+            "elapsed_s": 429.42,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11057360
+          },
+          {
+            "elapsed_s": 431.43,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11057360
+          },
+          {
+            "elapsed_s": 433.45,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11057504
+          },
+          {
+            "elapsed_s": 435.46,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11057520
+          },
+          {
+            "elapsed_s": 437.48,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11057600
+          },
+          {
+            "elapsed_s": 439.49,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11057760
+          },
+          {
+            "elapsed_s": 441.51,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11057760
+          },
+          {
+            "elapsed_s": 443.52,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11057904
+          },
+          {
+            "elapsed_s": 445.54,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11057904
+          },
+          {
+            "elapsed_s": 447.56,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11057984
+          },
+          {
+            "elapsed_s": 449.57,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11057984
+          },
+          {
+            "elapsed_s": 451.59,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11058656
+          },
+          {
+            "elapsed_s": 453.61,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11058656
+          },
+          {
+            "elapsed_s": 455.62,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11059216
+          },
+          {
+            "elapsed_s": 457.63,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11059216
+          },
+          {
+            "elapsed_s": 459.65,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11059328
+          },
+          {
+            "elapsed_s": 461.67,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11059328
+          },
+          {
+            "elapsed_s": 463.69,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11059456
+          },
+          {
+            "elapsed_s": 465.7,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11059456
+          },
+          {
+            "elapsed_s": 467.71,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11059568
+          },
+          {
+            "elapsed_s": 469.73,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11059568
+          },
+          {
+            "elapsed_s": 471.74,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11059728
+          },
+          {
+            "elapsed_s": 473.76,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11059728
+          },
+          {
+            "elapsed_s": 475.78,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11059856
+          },
+          {
+            "elapsed_s": 477.8,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11059856
+          },
+          {
+            "elapsed_s": 479.81,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11059984
+          },
+          {
+            "elapsed_s": 481.83,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11059984
+          },
+          {
+            "elapsed_s": 483.84,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11060800
+          },
+          {
+            "elapsed_s": 485.86,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11060800
+          },
+          {
+            "elapsed_s": 487.87,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11061136
+          },
+          {
+            "elapsed_s": 489.88,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11061136
+          },
+          {
+            "elapsed_s": 491.9,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11061264
+          },
+          {
+            "elapsed_s": 493.91,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11061264
+          },
+          {
+            "elapsed_s": 495.93,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11061392
+          },
+          {
+            "elapsed_s": 497.94,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11061392
+          },
+          {
+            "elapsed_s": 499.96,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11061520
+          },
+          {
+            "elapsed_s": 501.98,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11061520
+          },
+          {
+            "elapsed_s": 503.99,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11061632
+          },
+          {
+            "elapsed_s": 506.01,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11061632
+          },
+          {
+            "elapsed_s": 508.03,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11061776
+          },
+          {
+            "elapsed_s": 510.04,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11061776
+          },
+          {
+            "elapsed_s": 512.05,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11061904
+          },
+          {
+            "elapsed_s": 514.07,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11061904
+          },
+          {
+            "elapsed_s": 516.09,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11063120
+          },
+          {
+            "elapsed_s": 518.11,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11063120
+          },
+          {
+            "elapsed_s": 520.12,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11063248
+          },
+          {
+            "elapsed_s": 522.14,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11063248
+          },
+          {
+            "elapsed_s": 524.16,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11063344
+          },
+          {
+            "elapsed_s": 526.17,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11063344
+          },
+          {
+            "elapsed_s": 528.19,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11063504
+          },
+          {
+            "elapsed_s": 530.21,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11063504
+          },
+          {
+            "elapsed_s": 532.22,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11063616
+          },
+          {
+            "elapsed_s": 534.24,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11063632
+          },
+          {
+            "elapsed_s": 536.26,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11063744
+          },
+          {
+            "elapsed_s": 538.27,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11063760
+          },
+          {
+            "elapsed_s": 540.29,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11063904
+          },
+          {
+            "elapsed_s": 542.31,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064000
+          },
+          {
+            "elapsed_s": 544.32,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064000
+          },
+          {
+            "elapsed_s": 546.34,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064144
+          },
+          {
+            "elapsed_s": 548.36,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064144
+          },
+          {
+            "elapsed_s": 550.37,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064240
+          },
+          {
+            "elapsed_s": 552.39,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064240
+          },
+          {
+            "elapsed_s": 554.41,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064384
+          },
+          {
+            "elapsed_s": 556.42,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064384
+          },
+          {
+            "elapsed_s": 558.44,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064512
+          },
+          {
+            "elapsed_s": 560.46,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064512
+          },
+          {
+            "elapsed_s": 562.47,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064624
+          },
+          {
+            "elapsed_s": 564.49,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064624
+          },
+          {
+            "elapsed_s": 566.51,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064736
+          },
+          {
+            "elapsed_s": 568.52,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064736
+          },
+          {
+            "elapsed_s": 570.54,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064880
+          },
+          {
+            "elapsed_s": 572.55,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11064880
+          },
+          {
+            "elapsed_s": 574.57,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11065008
+          },
+          {
+            "elapsed_s": 576.58,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11065008
+          },
+          {
+            "elapsed_s": 578.6,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11066352
+          },
+          {
+            "elapsed_s": 580.62,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11066352
+          },
+          {
+            "elapsed_s": 582.63,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11066480
+          },
+          {
+            "elapsed_s": 584.65,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11066480
+          },
+          {
+            "elapsed_s": 586.67,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11066592
+          },
+          {
+            "elapsed_s": 588.68,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11066592
+          },
+          {
+            "elapsed_s": 590.7,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11066720
+          },
+          {
+            "elapsed_s": 592.72,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11066720
+          },
+          {
+            "elapsed_s": 594.73,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11066832
+          },
+          {
+            "elapsed_s": 596.75,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11066832
+          },
+          {
+            "elapsed_s": 598.76,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11066976
+          },
+          {
+            "elapsed_s": 600.77,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11066976
+          },
+          {
+            "elapsed_s": 602.79,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067088
+          },
+          {
+            "elapsed_s": 604.81,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067088
+          },
+          {
+            "elapsed_s": 606.82,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067232
+          },
+          {
+            "elapsed_s": 608.84,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067232
+          },
+          {
+            "elapsed_s": 610.86,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067360
+          },
+          {
+            "elapsed_s": 612.87,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067328
+          },
+          {
+            "elapsed_s": 614.89,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067456
+          },
+          {
+            "elapsed_s": 616.91,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067456
+          },
+          {
+            "elapsed_s": 618.92,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067568
+          },
+          {
+            "elapsed_s": 620.94,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067568
+          },
+          {
+            "elapsed_s": 622.95,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067712
+          },
+          {
+            "elapsed_s": 624.97,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067712
+          },
+          {
+            "elapsed_s": 626.99,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067808
+          },
+          {
+            "elapsed_s": 628.99,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067808
+          },
+          {
+            "elapsed_s": 631.01,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067952
+          },
+          {
+            "elapsed_s": 633.03,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11067952
+          },
+          {
+            "elapsed_s": 635.05,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068064
+          },
+          {
+            "elapsed_s": 637.06,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068064
+          },
+          {
+            "elapsed_s": 639.08,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068192
+          },
+          {
+            "elapsed_s": 641.1,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068192
+          },
+          {
+            "elapsed_s": 643.11,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068320
+          },
+          {
+            "elapsed_s": 645.13,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068320
+          },
+          {
+            "elapsed_s": 647.15,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068464
+          },
+          {
+            "elapsed_s": 649.16,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068464
+          },
+          {
+            "elapsed_s": 651.18,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068592
+          },
+          {
+            "elapsed_s": 653.2,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068592
+          },
+          {
+            "elapsed_s": 655.21,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068704
+          },
+          {
+            "elapsed_s": 657.23,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068704
+          },
+          {
+            "elapsed_s": 659.24,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068848
+          },
+          {
+            "elapsed_s": 661.26,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068848
+          },
+          {
+            "elapsed_s": 663.27,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068976
+          },
+          {
+            "elapsed_s": 665.28,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11068976
+          },
+          {
+            "elapsed_s": 667.3,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069088
+          },
+          {
+            "elapsed_s": 669.32,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069088
+          },
+          {
+            "elapsed_s": 671.33,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069216
+          },
+          {
+            "elapsed_s": 673.34,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069216
+          },
+          {
+            "elapsed_s": 675.36,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069216
+          },
+          {
+            "elapsed_s": 677.38,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069360
+          },
+          {
+            "elapsed_s": 679.4,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069376
+          },
+          {
+            "elapsed_s": 681.41,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069472
+          },
+          {
+            "elapsed_s": 683.42,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069600
+          },
+          {
+            "elapsed_s": 685.44,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069600
+          },
+          {
+            "elapsed_s": 687.46,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069632
+          },
+          {
+            "elapsed_s": 689.47,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069728
+          },
+          {
+            "elapsed_s": 691.49,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069840
+          },
+          {
+            "elapsed_s": 693.51,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069840
+          },
+          {
+            "elapsed_s": 695.52,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069952
+          },
+          {
+            "elapsed_s": 697.54,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11069952
+          },
+          {
+            "elapsed_s": 699.56,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11070128
+          },
+          {
+            "elapsed_s": 701.57,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11070128
+          },
+          {
+            "elapsed_s": 703.59,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11070224
+          },
+          {
+            "elapsed_s": 705.6,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11070224
+          },
+          {
+            "elapsed_s": 707.62,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072112
+          },
+          {
+            "elapsed_s": 709.63,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072112
+          },
+          {
+            "elapsed_s": 711.64,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072272
+          },
+          {
+            "elapsed_s": 713.66,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072192
+          },
+          {
+            "elapsed_s": 715.67,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072288
+          },
+          {
+            "elapsed_s": 717.68,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072288
+          },
+          {
+            "elapsed_s": 719.7,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072416
+          },
+          {
+            "elapsed_s": 721.71,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072416
+          },
+          {
+            "elapsed_s": 723.73,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072528
+          },
+          {
+            "elapsed_s": 725.75,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072528
+          },
+          {
+            "elapsed_s": 727.76,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072688
+          },
+          {
+            "elapsed_s": 729.78,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072688
+          },
+          {
+            "elapsed_s": 731.79,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072816
+          },
+          {
+            "elapsed_s": 733.8,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072816
+          },
+          {
+            "elapsed_s": 735.82,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072944
+          },
+          {
+            "elapsed_s": 737.84,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11072944
+          },
+          {
+            "elapsed_s": 739.85,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11073280
+          },
+          {
+            "elapsed_s": 741.86,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11073280
+          },
+          {
+            "elapsed_s": 743.88,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11073424
+          },
+          {
+            "elapsed_s": 745.9,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11073424
+          },
+          {
+            "elapsed_s": 747.9,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11073552
+          },
+          {
+            "elapsed_s": 749.92,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11073552
+          },
+          {
+            "elapsed_s": 751.94,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11073680
+          },
+          {
+            "elapsed_s": 753.95,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11073680
+          },
+          {
+            "elapsed_s": 755.97,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11073776
+          },
+          {
+            "elapsed_s": 757.97,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11073776
+          },
+          {
+            "elapsed_s": 759.98,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11073920
+          },
+          {
+            "elapsed_s": 761.99,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11073920
+          },
+          {
+            "elapsed_s": 764.0,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074048
+          },
+          {
+            "elapsed_s": 766.02,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074048
+          },
+          {
+            "elapsed_s": 768.03,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074144
+          },
+          {
+            "elapsed_s": 770.05,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074144
+          },
+          {
+            "elapsed_s": 772.07,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074288
+          },
+          {
+            "elapsed_s": 774.08,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074288
+          },
+          {
+            "elapsed_s": 776.1,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074416
+          },
+          {
+            "elapsed_s": 778.12,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074416
+          },
+          {
+            "elapsed_s": 780.14,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074544
+          },
+          {
+            "elapsed_s": 782.15,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074544
+          },
+          {
+            "elapsed_s": 784.17,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074672
+          },
+          {
+            "elapsed_s": 786.19,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074672
+          },
+          {
+            "elapsed_s": 788.2,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074800
+          },
+          {
+            "elapsed_s": 790.22,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074800
+          },
+          {
+            "elapsed_s": 792.24,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074912
+          },
+          {
+            "elapsed_s": 794.25,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11074912
+          },
+          {
+            "elapsed_s": 796.27,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11075040
+          },
+          {
+            "elapsed_s": 798.28,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11075040
+          },
+          {
+            "elapsed_s": 800.3,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11075168
+          },
+          {
+            "elapsed_s": 802.32,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11075168
+          },
+          {
+            "elapsed_s": 804.33,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11076992
+          },
+          {
+            "elapsed_s": 806.35,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11076992
+          },
+          {
+            "elapsed_s": 808.37,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077088
+          },
+          {
+            "elapsed_s": 810.38,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077088
+          },
+          {
+            "elapsed_s": 812.4,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077264
+          },
+          {
+            "elapsed_s": 814.42,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077248
+          },
+          {
+            "elapsed_s": 816.43,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077376
+          },
+          {
+            "elapsed_s": 818.45,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077376
+          },
+          {
+            "elapsed_s": 820.46,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077488
+          },
+          {
+            "elapsed_s": 822.48,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077472
+          },
+          {
+            "elapsed_s": 824.49,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077504
+          },
+          {
+            "elapsed_s": 826.51,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077600
+          },
+          {
+            "elapsed_s": 828.53,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077600
+          },
+          {
+            "elapsed_s": 830.54,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077728
+          },
+          {
+            "elapsed_s": 832.56,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077728
+          },
+          {
+            "elapsed_s": 834.56,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077872
+          },
+          {
+            "elapsed_s": 836.58,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11077872
+          },
+          {
+            "elapsed_s": 838.6,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11079696
+          },
+          {
+            "elapsed_s": 840.61,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11080176
+          },
+          {
+            "elapsed_s": 842.63,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11080288
+          },
+          {
+            "elapsed_s": 844.64,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11080288
+          },
+          {
+            "elapsed_s": 846.66,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11080432
+          },
+          {
+            "elapsed_s": 848.67,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11080432
+          },
+          {
+            "elapsed_s": 850.69,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11080560
+          },
+          {
+            "elapsed_s": 852.71,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11080560
+          },
+          {
+            "elapsed_s": 854.72,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11080672
+          },
+          {
+            "elapsed_s": 856.74,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11080672
+          },
+          {
+            "elapsed_s": 858.75,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11080816
+          },
+          {
+            "elapsed_s": 860.77,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11080816
+          },
+          {
+            "elapsed_s": 862.78,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11080928
+          },
+          {
+            "elapsed_s": 864.79,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11080928
+          },
+          {
+            "elapsed_s": 866.81,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081056
+          },
+          {
+            "elapsed_s": 868.82,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081056
+          },
+          {
+            "elapsed_s": 870.84,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081184
+          },
+          {
+            "elapsed_s": 872.85,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081184
+          },
+          {
+            "elapsed_s": 874.87,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081312
+          },
+          {
+            "elapsed_s": 876.88,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081312
+          },
+          {
+            "elapsed_s": 878.9,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081456
+          },
+          {
+            "elapsed_s": 880.92,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081456
+          },
+          {
+            "elapsed_s": 882.93,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081600
+          },
+          {
+            "elapsed_s": 884.95,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081600
+          },
+          {
+            "elapsed_s": 886.97,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081712
+          },
+          {
+            "elapsed_s": 888.98,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081712
+          },
+          {
+            "elapsed_s": 890.99,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081840
+          },
+          {
+            "elapsed_s": 893.01,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081840
+          },
+          {
+            "elapsed_s": 895.02,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081984
+          },
+          {
+            "elapsed_s": 897.04,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11081984
+          },
+          {
+            "elapsed_s": 899.06,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082080
+          },
+          {
+            "elapsed_s": 901.07,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082080
+          },
+          {
+            "elapsed_s": 903.09,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082224
+          },
+          {
+            "elapsed_s": 905.11,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082224
+          },
+          {
+            "elapsed_s": 907.11,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082352
+          },
+          {
+            "elapsed_s": 909.13,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082352
+          },
+          {
+            "elapsed_s": 911.15,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082480
+          },
+          {
+            "elapsed_s": 913.16,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082480
+          },
+          {
+            "elapsed_s": 915.18,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082576
+          },
+          {
+            "elapsed_s": 917.19,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082576
+          },
+          {
+            "elapsed_s": 919.21,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082752
+          },
+          {
+            "elapsed_s": 921.23,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082752
+          },
+          {
+            "elapsed_s": 923.24,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082864
+          },
+          {
+            "elapsed_s": 925.26,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082864
+          },
+          {
+            "elapsed_s": 927.28,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082976
+          },
+          {
+            "elapsed_s": 929.29,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11082976
+          },
+          {
+            "elapsed_s": 931.31,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083104
+          },
+          {
+            "elapsed_s": 933.33,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083104
+          },
+          {
+            "elapsed_s": 935.34,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083120
+          },
+          {
+            "elapsed_s": 937.36,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083280
+          },
+          {
+            "elapsed_s": 939.38,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083296
+          },
+          {
+            "elapsed_s": 941.39,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083392
+          },
+          {
+            "elapsed_s": 943.41,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083424
+          },
+          {
+            "elapsed_s": 945.43,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083536
+          },
+          {
+            "elapsed_s": 947.44,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083536
+          },
+          {
+            "elapsed_s": 949.45,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083664
+          },
+          {
+            "elapsed_s": 951.47,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083664
+          },
+          {
+            "elapsed_s": 953.49,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083792
+          },
+          {
+            "elapsed_s": 955.51,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083792
+          },
+          {
+            "elapsed_s": 957.52,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083904
+          },
+          {
+            "elapsed_s": 959.54,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11083904
+          },
+          {
+            "elapsed_s": 961.56,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084032
+          },
+          {
+            "elapsed_s": 963.57,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084032
+          },
+          {
+            "elapsed_s": 965.59,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084160
+          },
+          {
+            "elapsed_s": 967.61,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084160
+          },
+          {
+            "elapsed_s": 969.63,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084288
+          },
+          {
+            "elapsed_s": 971.64,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084288
+          },
+          {
+            "elapsed_s": 973.66,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084400
+          },
+          {
+            "elapsed_s": 975.68,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084400
+          },
+          {
+            "elapsed_s": 977.69,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084512
+          },
+          {
+            "elapsed_s": 979.71,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084512
+          },
+          {
+            "elapsed_s": 981.72,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084656
+          },
+          {
+            "elapsed_s": 983.74,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084656
+          },
+          {
+            "elapsed_s": 985.75,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084784
+          },
+          {
+            "elapsed_s": 987.77,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084784
+          },
+          {
+            "elapsed_s": 989.79,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084944
+          },
+          {
+            "elapsed_s": 991.8,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11084944
+          },
+          {
+            "elapsed_s": 993.82,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11085104
+          },
+          {
+            "elapsed_s": 995.84,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11085104
+          },
+          {
+            "elapsed_s": 997.85,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11085232
+          },
+          {
+            "elapsed_s": 999.87,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11085232
+          },
+          {
+            "elapsed_s": 1001.87,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11094224
+          },
+          {
+            "elapsed_s": 1003.89,
+            "swap": "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)",
+            "native_rss_kib": 11095104
+          }
+        ]
+      },
+      "recovery": {
+        "http": 200,
+        "error": null,
+        "first_s": 1.075566624989733,
+        "wall_s": 1.1293871669331565,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 32,
+          "completion_tokens": 7,
+          "total_tokens": 39,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 32,
+          "prompt_ms": 1059.4,
+          "prompt_per_token_ms": 33.106,
+          "prompt_per_second": 30.2,
+          "predicted_n": 7,
+          "predicted_ms": 67.1,
+          "predicted_per_token_ms": 9.586,
+          "predicted_per_second": 104.3,
+          "draft_n": 5,
+          "draft_n_accepted": 3
+        },
+        "answer": "RECOVERY_OK_42",
+        "tool_calls": [],
+        "pass": true
+      }
+    }
+  },
+  "overflow": {
+    "http": 400,
+    "error": "{\"error\": {\"type\": \"invalid_request_error\", \"message\": \"request exceeds the context window: prompt (524368 tokens) leaves no room to answer in the context (524288); requests are never truncated\"}}",
+    "first_s": null,
+    "wall_s": 0.10249937500339001,
+    "finish": null,
+    "usage": null,
+    "timings": null,
+    "answer": "",
+    "tool_calls": [],
+    "count_tokens": 524368,
+    "pass": true
+  },
+  "weight_verification": [
+    "Qwen4-35B-A3B-Ultra.strata: OK",
+    "Qwen4-35B-A3B-PLE-Q8_0.gguf: OK",
+    "Qwen4-35B-A3B-MTP.strata: OK",
+    "Qwen4-35B-A3B-Vision.strata: OK"
+  ]
+}

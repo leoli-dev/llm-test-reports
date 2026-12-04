@@ -1,6 +1,6 @@
 {
   "title": "LLM Test Reports",
-  "updated": "2026-11-26",
+  "updated": "2026-12-04",
   "author": "leoli-dev",
   "experiments": [
     {
@@ -1957,6 +1957,34 @@
         "testOSSource": "reports/originals/2026-11-26-inkling-2-mini-splash-q8_CN.md"
       },
       "artifact": null
+    },
+    {
+      "id": "PERF-QWEN4-ULTRA",
+      "title": "Qwen4 · Strata 与 Splash 128K–512K 本机对照",
+      "date": "2026-12-04",
+      "sortDate": "2026-12-04",
+      "model": "Qwen4-35B-A3B Ultra + PLE Q8_0 / GGUF Q8_0",
+      "engines": [
+        "Strata Metal",
+        "Splash"
+      ],
+      "scope": "local",
+      "category": "性能",
+      "summary": "Qwen4-35B-A3B 在 Strata 和 Splash 的 128K、256K、512K 对照，以及视觉、工具调用和 Pi 单页任务。",
+      "caveat": "两边使用不同的权重格式与推测解码。",
+      "sourceStatus": "report-only",
+      "documents": [
+        "reports/originals/2026-12-04-qwen4-ultra-q8-strata-context_CN.md"
+      ],
+      "markdown": "reports/experiments/perf-qwen4-ultra_CN.md",
+      "environment": {
+        "scope": "local",
+        "testOS": "macOS 27.2.1 (26B131)",
+        "inferenceHardware": "Apple M5 Max, 40-core GPU, 128 GiB unified memory",
+        "hardwareStatus": "author-recorded",
+        "testOSSource": "reports/originals/2026-12-04-qwen4-ultra-q8-strata-context_CN.md"
+      },
+      "artifact": null
     }
   ],
   "documents": [
@@ -3336,6 +3364,20 @@
         "inferenceHardware": "MacBook Pro / Apple M5 Max / 18 CPU / 40 GPU / 128 GiB",
         "hardwareStatus": "author-recorded",
         "testOSSource": "reports/originals/2026-11-26-inkling-2-mini-splash-q8_CN.md"
+      }
+    },
+    {
+      "id": "2026-12-04-qwen4-ultra-q8-strata-context",
+      "title": "Qwen4 Ultra Q8 · Strata 128K–512K 本机实测",
+      "path": "reports/originals/2026-12-04-qwen4-ultra-q8-strata-context_CN.md",
+      "format": "markdown",
+      "source": "new-report/PERF-QWEN4-ULTRA",
+      "environment": {
+        "scope": "local",
+        "testOS": "macOS 27.2.1 (26B131)",
+        "inferenceHardware": "Apple M5 Max, 40-core GPU, 128 GiB unified memory",
+        "hardwareStatus": "author-recorded",
+        "testOSSource": "reports/originals/2026-12-04-qwen4-ultra-q8-strata-context_CN.md"
       }
     }
   ],

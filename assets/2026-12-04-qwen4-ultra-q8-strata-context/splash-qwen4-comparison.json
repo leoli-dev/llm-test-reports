@@ -1,0 +1,386 @@
+{
+  "strata_qwen4_ultra": {
+    "smoke": {
+      "arithmetic": true,
+      "ocr": true,
+      "two_images": true,
+      "tool": true
+    },
+    "context": {
+      "131072": {
+        "http": 200,
+        "error": null,
+        "first_s": 217.68604275002144,
+        "wall_s": 222.13853850006126,
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 130552,
+          "completion_tokens": 512,
+          "total_tokens": 131064,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 130552,
+          "prompt_ms": 217630.4,
+          "prompt_per_token_ms": 1.667,
+          "prompt_per_second": 599.9,
+          "predicted_n": 512,
+          "predicted_ms": 4468.9,
+          "predicted_per_token_ms": 8.728,
+          "predicted_per_second": 114.6,
+          "draft_n": 334,
+          "draft_n_accepted": 285
+        },
+        "count_tokens": 130552,
+        "output_limit": 512,
+        "matched_keys": [
+          "KEY_A",
+          "KEY_B",
+          "KEY_C",
+          "KEY_D",
+          "KEY_E"
+        ],
+        "payload_text_sha256": "a52c86037bb3d80c76c16f0fa6242c73676ce9c9f471fc947e6d2640c3f2a903",
+        "retrieved": 5,
+        "peak_sampled_native_rss_kib": 15624512,
+        "sampled_swap": [
+          "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)"
+        ],
+        "recovery": true,
+        "overflow": null
+      },
+      "262144": {
+        "http": 200,
+        "error": null,
+        "first_s": 465.23286291596014,
+        "wall_s": 470.32419783296064,
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 261624,
+          "completion_tokens": 512,
+          "total_tokens": 262136,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 261624,
+          "prompt_ms": 465145.5,
+          "prompt_per_token_ms": 1.778,
+          "prompt_per_second": 562.5,
+          "predicted_n": 512,
+          "predicted_ms": 5109.4,
+          "predicted_per_token_ms": 9.979,
+          "predicted_per_second": 100.2,
+          "draft_n": 323,
+          "draft_n_accepted": 270
+        },
+        "count_tokens": 261624,
+        "output_limit": 512,
+        "matched_keys": [
+          "KEY_A",
+          "KEY_B",
+          "KEY_C",
+          "KEY_D",
+          "KEY_E"
+        ],
+        "payload_text_sha256": "bc163d1fa4a7add26b9c0554d361c0fb839b2f9658e4879944f830681a02943f",
+        "retrieved": 5,
+        "peak_sampled_native_rss_kib": 14770000,
+        "sampled_swap": [
+          "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)"
+        ],
+        "recovery": true,
+        "overflow": null
+      },
+      "524288": {
+        "http": 200,
+        "error": null,
+        "first_s": 1000.2297738749767,
+        "wall_s": 1005.7710413750028,
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 523768,
+          "completion_tokens": 512,
+          "total_tokens": 524280,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 523768,
+          "prompt_ms": 1000068.6,
+          "prompt_per_token_ms": 1.909,
+          "prompt_per_second": 523.7,
+          "predicted_n": 512,
+          "predicted_ms": 5560.5,
+          "predicted_per_token_ms": 10.86,
+          "predicted_per_second": 92.1,
+          "draft_n": 344,
+          "draft_n_accepted": 273
+        },
+        "count_tokens": 523768,
+        "output_limit": 512,
+        "matched_keys": [
+          "KEY_A",
+          "KEY_B",
+          "KEY_C",
+          "KEY_D",
+          "KEY_E"
+        ],
+        "payload_text_sha256": "23781d7cf2965fa1558ac2e3b5361636e12e2e012a3e31261bc6e7ac29bcb545",
+        "retrieved": 5,
+        "peak_sampled_native_rss_kib": 11095104,
+        "sampled_swap": [
+          "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)"
+        ],
+        "recovery": true,
+        "overflow": {
+          "http": 400,
+          "count_tokens": 524368,
+          "pass": true
+        }
+      }
+    },
+    "pi": {
+      "build": {
+        "assistant_messages": 71,
+        "output_tokens": 90873,
+        "stop_reasons": {
+          "toolUse": 70,
+          "length": 1
+        },
+        "html_sha256": "85831af63e3bb96fd7f1fcd51c74dc7bd63c8257596058615b9fd0e6965b1044"
+      },
+      "revision": {
+        "assistant_messages": 12,
+        "output_tokens": 22759,
+        "stop_reasons": {
+          "toolUse": 11,
+          "stop": 1
+        },
+        "html_sha256": "85831af63e3bb96fd7f1fcd51c74dc7bd63c8257596058615b9fd0e6965b1044"
+      }
+    }
+  },
+  "splash_qwen4_q8": {
+    "smoke": {
+      "arithmetic": true,
+      "ocr": true,
+      "two_images": false,
+      "tool": true
+    },
+    "context": {
+      "131072": {
+        "http": 200,
+        "error": null,
+        "first_s": 32.54112345899921,
+        "wall_s": 34.83997770899441,
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 130552,
+          "completion_tokens": 512,
+          "total_tokens": 131064,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "prefix_tokens": 0,
+            "state_source": null,
+            "lost_state": false,
+            "reuse_end": "nothing_matched",
+            "reuse_end_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "prompt_n": 130552,
+          "prompt_ms": 32535.033,
+          "prompt_per_second": 4012.659215682984,
+          "predicted_n": 512,
+          "predicted_ms": 2298.422,
+          "predicted_per_second": 222.32644831976026,
+          "cache_n": 0,
+          "draft_n": 955,
+          "draft_n_accepted": 404
+        },
+        "count_tokens": 130552,
+        "output_limit": 512,
+        "matched_keys": [
+          "KEY_A",
+          "KEY_B",
+          "KEY_C",
+          "KEY_D",
+          "KEY_E"
+        ],
+        "payload_text_sha256": "a52c86037bb3d80c76c16f0fa6242c73676ce9c9f471fc947e6d2640c3f2a903",
+        "retrieved": 5,
+        "peak_sampled_native_rss_kib": 2482704,
+        "sampled_swap": [
+          "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)"
+        ],
+        "recovery": true,
+        "overflow": null
+      },
+      "262144": {
+        "http": 200,
+        "error": null,
+        "first_s": 74.06762187497225,
+        "wall_s": 76.29167345794849,
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 261624,
+          "completion_tokens": 512,
+          "total_tokens": 262136,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "prefix_tokens": 0,
+            "state_source": null,
+            "lost_state": false,
+            "reuse_end": "nothing_matched",
+            "reuse_end_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "prompt_n": 261624,
+          "prompt_ms": 74053.912,
+          "prompt_per_second": 3532.885609068161,
+          "predicted_n": 512,
+          "predicted_ms": 2226.609,
+          "predicted_per_second": 229.4969615231053,
+          "cache_n": 0,
+          "draft_n": 868,
+          "draft_n_accepted": 415
+        },
+        "count_tokens": 261624,
+        "output_limit": 512,
+        "matched_keys": [
+          "KEY_A",
+          "KEY_B",
+          "KEY_C",
+          "KEY_D",
+          "KEY_E"
+        ],
+        "payload_text_sha256": "bc163d1fa4a7add26b9c0554d361c0fb839b2f9658e4879944f830681a02943f",
+        "retrieved": 5,
+        "peak_sampled_native_rss_kib": 2468800,
+        "sampled_swap": [
+          "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)"
+        ],
+        "recovery": true,
+        "overflow": null
+      },
+      "524288": {
+        "http": 200,
+        "error": null,
+        "first_s": 190.13995716604404,
+        "wall_s": 192.93931279098615,
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 523768,
+          "completion_tokens": 512,
+          "total_tokens": 524280,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "prefix_tokens": 0,
+            "state_source": null,
+            "lost_state": false,
+            "reuse_end": "nothing_matched",
+            "reuse_end_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "prompt_n": 523768,
+          "prompt_ms": 190122.294,
+          "prompt_per_second": 2754.9004852634484,
+          "predicted_n": 512,
+          "predicted_ms": 2798.691,
+          "predicted_per_second": 182.58535865517132,
+          "cache_n": 0,
+          "draft_n": 926,
+          "draft_n_accepted": 392
+        },
+        "count_tokens": 523768,
+        "output_limit": 512,
+        "matched_keys": [
+          "KEY_A",
+          "KEY_B",
+          "KEY_C",
+          "KEY_D",
+          "KEY_E"
+        ],
+        "payload_text_sha256": "23781d7cf2965fa1558ac2e3b5361636e12e2e012a3e31261bc6e7ac29bcb545",
+        "retrieved": 5,
+        "peak_sampled_native_rss_kib": 2525248,
+        "sampled_swap": [
+          "total = 1024.00M  used = 170.06M  free = 853.94M  (encrypted)"
+        ],
+        "recovery": true,
+        "overflow": {
+          "http": 400,
+          "count_tokens": 524368,
+          "pass": true
+        }
+      }
+    },
+    "pi": {
+      "build": {
+        "assistant_messages": 57,
+        "output_tokens": 93450,
+        "stop_reasons": {
+          "toolUse": 56,
+          "length": 1
+        },
+        "html_sha256": "863d837dcdff2a101bf0b3efd7f7cfa9cc7bcc5fd55885d617f2ddc8e2bbb6c8"
+      },
+      "context_tokens": 262144,
+      "max_output_tokens": 32768,
+      "thinking_requested": "medium",
+      "smoke_reasoning_tokens": 11,
+      "initial_run_interrupted": true,
+      "initial_run_stop_reason": "Pi invoked Google Chrome for development screenshots",
+      "official_browser_validation": "Thorium 156.0.8078.28",
+      "revisions": [
+        {
+          "change": "round clock display to an integer minute",
+          "agent_tools": [
+            "read",
+            "edit",
+            "write"
+          ]
+        },
+        {
+          "change": "toggle mobile park drawer and sync its state",
+          "agent_tools": [
+            "read",
+            "edit",
+            "write"
+          ]
+        }
+      ],
+      "build_seconds": 684,
+      "clock_seconds": 11,
+      "drawer_seconds": 15
+    }
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "browser": "Thorium 156.0.8078.28",
+  "pixel_ratio": 1,
+  "random_seed": 120426,
+  "rear_drag_css_pixels": 628,
+  "approximate_rear_rotation_degrees": 180,
+  "settings": {
+    "strata": [
+      {
+        "case": "01-clear",
+        "file": "01-clear-strata.png",
+        "view": "front",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "clear",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "02-snow",
+        "file": "02-snow-strata.png",
+        "view": "front",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "snow",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "03-blizzard",
+        "file": "03-blizzard-strata.png",
+        "view": "front",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "blizzard",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "04-rain",
+        "file": "04-rain-strata.png",
+        "view": "front",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "rain",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "05-fog",
+        "file": "05-fog-strata.png",
+        "view": "front",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "fog",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "06-dusk",
+        "file": "06-dusk-strata.png",
+        "view": "front",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "clear",
+        "clock": "17:30",
+        "minute": 1050,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "07-rear",
+        "file": "07-rear-strata.png",
+        "view": "rear",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "snow",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "08-fantasyland",
+        "file": "08-fantasyland-strata.png",
+        "view": "fantasyland",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "clear",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": "Fantasyland",
+        "errors": []
+      },
+      {
+        "case": "09-night-photo",
+        "file": "09-night-photo-strata.png",
+        "view": "photo",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "snow",
+        "clock": "21:30",
+        "minute": 1290,
+        "photo": true,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "10-mobile",
+        "file": "10-mobile-strata.png",
+        "view": "mobile",
+        "viewport": [
+          390,
+          844
+        ],
+        "canvas": [
+          390,
+          844
+        ],
+        "weather": "snow",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      }
+    ],
+    "splash": [
+      {
+        "case": "01-clear",
+        "file": "01-clear-splash.png",
+        "view": "front",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "clear",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "02-snow",
+        "file": "02-snow-splash.png",
+        "view": "front",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "snow",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "03-blizzard",
+        "file": "03-blizzard-splash.png",
+        "view": "front",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "blizzard",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "04-rain",
+        "file": "04-rain-splash.png",
+        "view": "front",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "rain",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "05-fog",
+        "file": "05-fog-splash.png",
+        "view": "front",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "fog",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "06-dusk",
+        "file": "06-dusk-splash.png",
+        "view": "front",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "clear",
+        "clock": "17:30",
+        "minute": 1050,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "07-rear",
+        "file": "07-rear-splash.png",
+        "view": "rear",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "snow",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "08-fantasyland",
+        "file": "08-fantasyland-splash.png",
+        "view": "fantasyland",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "clear",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": "Fantasyland",
+        "errors": []
+      },
+      {
+        "case": "09-night-photo",
+        "file": "09-night-photo-splash.png",
+        "view": "photo",
+        "viewport": [
+          1440,
+          900
+        ],
+        "canvas": [
+          1440,
+          900
+        ],
+        "weather": "snow",
+        "clock": "21:30",
+        "minute": 1290,
+        "photo": true,
+        "activeLand": null,
+        "errors": []
+      },
+      {
+        "case": "10-mobile",
+        "file": "10-mobile-splash.png",
+        "view": "mobile",
+        "viewport": [
+          390,
+          844
+        ],
+        "canvas": [
+          390,
+          844
+        ],
+        "weather": "snow",
+        "clock": "12:00",
+        "minute": 720,
+        "photo": false,
+        "activeLand": null,
+        "errors": []
+      }
+    ]
+  }
+}

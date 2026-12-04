@@ -1,0 +1,71 @@
+{
+  "overview": {
+    "title": "🐴 玻璃球里的迪士尼 · Anaheim 微缩手办布景",
+    "draws": 83472,
+    "errors": [],
+    "canvas": [
+      1440,
+      900
+    ],
+    "zones": 9,
+    "attractionEntries": 51,
+    "indexedOnly": 1,
+    "characterEntries": 16
+  },
+  "weather": [
+    {
+      "mode": "clear",
+      "selected": true
+    },
+    {
+      "mode": "snow",
+      "selected": true
+    },
+    {
+      "mode": "blizzard",
+      "selected": true
+    },
+    {
+      "mode": "rain",
+      "selected": true
+    },
+    {
+      "mode": "fog",
+      "selected": true
+    }
+  ],
+  "time": {
+    "clock": "21:30",
+    "atNight": "1290",
+    "continuousTime": "425",
+    "continuousClock": "07:05"
+  },
+  "zoom": {
+    "value": "72.7",
+    "step": "0.1"
+  },
+  "photo": {
+    "name": "disney-globe-1796425598037.png",
+    "width": 1440,
+    "height": 900,
+    "mime": "image/png",
+    "bytes": 675772
+  },
+  "mobile": {
+    "viewport": 390,
+    "document": 390,
+    "canvas": [
+      390,
+      844
+    ],
+    "draws": 80512,
+    "errors": [],
+    "drawer": {
+      "initial": true,
+      "open": true,
+      "closed": true,
+      "expanded": "true",
+      "collapsed": "false"
+    }
+  }
+}
