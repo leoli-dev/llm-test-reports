@@ -3368,7 +3368,7 @@
     },
     {
       "id": "2026-12-04-qwen4-ultra-q8-strata-context",
-      "title": "Qwen4 Ultra Q8 on Strata from 128K to 512K",
+      "title": "Qwen4-35B-A3B compared · Strata Ultra Q8 and Splash Q8_0",
       "path": "reports/originals/2026-12-04-qwen4-ultra-q8-strata-context.md",
       "format": "markdown",
       "source": "new-report/PERF-QWEN4-ULTRA",

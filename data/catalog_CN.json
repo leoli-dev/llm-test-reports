@@ -3368,7 +3368,7 @@
     },
     {
       "id": "2026-12-04-qwen4-ultra-q8-strata-context",
-      "title": "Qwen4 Ultra Q8 · Strata 128K–512K 本机实测",
+      "title": "Qwen4-35B-A3B 实测对比 · Strata Ultra Q8 与 Splash Q8_0",
       "path": "reports/originals/2026-12-04-qwen4-ultra-q8-strata-context_CN.md",
       "format": "markdown",
       "source": "new-report/PERF-QWEN4-ULTRA",
