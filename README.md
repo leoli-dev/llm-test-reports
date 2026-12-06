@@ -6,7 +6,7 @@ My LLM test archive: models and inference engines observed through real tasks, f
 
 **[Browse the report site](https://leoli-dev.github.io/llm-test-reports/)** · **[Full Markdown reports](reports/originals/)** · [Add a report](CONTRIBUTING.md)
 
-The archive contains **66 experiment, parameter or comparison records and 89 reports, each in full English and Chinese editions**. Multiple review rounds belong to one test chain; different models can share a report. These counts are not independent sample counts.
+The archive contains **67 experiment, parameter or comparison records and 90 reports, each in full English and Chinese editions**. Multiple review rounds belong to one test chain; different models can share a report. These counts are not independent sample counts.
 
 ## Workstation and system
 
@@ -33,6 +33,7 @@ Artifact repositories use `llm-test-YYYY-MM-DD-{type}-{name}`, dated by test sta
 
 | Date | Experiment / parameters | Model and runtime | Report |
 |---|---|---|---|
+| 2026-12-06 | Qwen4 vs Flash Next on Splash | Qwen4-35B-A3B Q8_0 / Qwen3.8-Flash-Next UD-IQ4_XS | [CAP-QWEN4-FLASH-NEXT](reports/experiments/cap-qwen4-flash-next.md) |
 | 2026-12-04 | Qwen4 on Strata and Splash from 128K to 512K | Qwen4-35B-A3B Ultra + PLE Q8_0 / GGUF Q8_0 | [PERF-QWEN4-ULTRA](reports/experiments/perf-qwen4-ultra.md) |
 | 2026-11-26 | Inkling 2 Mini on Splash at 256K: three paired coding tasks | Unsloth Inkling-2-Mini UD-Q8_K_XL | [CAP-INKLING-Q8](reports/experiments/cap-inkling-q8.md) |
 | 2026-11-26 | Strata and Splash on shared IQ4 weights | Unsloth Qwen3.8 Flash Next UD-IQ4_XS | [CAP-IQ4-ENGINE](reports/experiments/cap-iq4-engine.md) |

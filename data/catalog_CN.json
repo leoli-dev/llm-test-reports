@@ -1,6 +1,6 @@
 {
   "title": "LLM Test Reports",
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "author": "leoli-dev",
   "experiments": [
     {
@@ -1985,6 +1985,39 @@
         "testOSSource": "reports/originals/2026-12-04-qwen4-ultra-q8-strata-context_CN.md"
       },
       "artifact": null
+    },
+    {
+      "id": "CAP-QWEN4-FLASH-NEXT",
+      "title": "Qwen4 对 Flash Next 的 Splash 本机基准",
+      "date": "2026-12-06",
+      "sortDate": "2026-12-06",
+      "model": "Qwen4-35B-A3B Q8_0 / Qwen3.8-Flash-Next UD-IQ4_XS",
+      "engines": [
+        "Splash"
+      ],
+      "scope": "local",
+      "category": "能力基准对照",
+      "summary": "Splash 1.7.7 九题对照。Qwen4 原基准得 750/900，Flash Next 得 734/900。三方代码评审均分分别为 84.75 与 86.20。",
+      "caveat": "每个模型每题各运行一次。两份数学答卷均为空。原始源码需具备仓库访问权限。",
+      "sourceStatus": "located",
+      "documents": [
+        "reports/originals/2026-12-06-qwen4-flash-next-splash_CN.md"
+      ],
+      "markdown": "reports/experiments/cap-qwen4-flash-next_CN.md",
+      "environment": {
+        "scope": "local",
+        "testOS": "macOS 27.2.1（26B131），arm64",
+        "inferenceHardware": "Apple M5 Max / 128 GiB 统一内存",
+        "hardwareStatus": "author-recorded",
+        "testOSSource": "reports/originals/2026-12-06-qwen4-flash-next-splash_CN.md"
+      },
+      "artifact": {
+        "url": "https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next",
+        "name": "Qwen4 对 Flash Next 的 Splash 本机基准",
+        "demo": "https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/",
+        "commit": "c2d29eacc91d8eb67cc2c23f3eb928ff6f065722",
+        "sourceVisibility": "private"
+      }
     }
   ],
   "documents": [
@@ -3378,6 +3411,20 @@
         "inferenceHardware": "Apple M5 Max, 40-core GPU, 128 GiB unified memory",
         "hardwareStatus": "author-recorded",
         "testOSSource": "reports/originals/2026-12-04-qwen4-ultra-q8-strata-context_CN.md"
+      }
+    },
+    {
+      "id": "2026-12-06-qwen4-flash-next-splash",
+      "title": "Qwen4 对 Flash Next 的 Splash 本机基准",
+      "path": "reports/originals/2026-12-06-qwen4-flash-next-splash_CN.md",
+      "format": "markdown",
+      "source": "new-report/CAP-QWEN4-FLASH-NEXT",
+      "environment": {
+        "scope": "local",
+        "testOS": "macOS 27.2.1（26B131），arm64",
+        "inferenceHardware": "Apple M5 Max / 128 GiB 统一内存",
+        "hardwareStatus": "author-recorded",
+        "testOSSource": "reports/originals/2026-12-06-qwen4-flash-next-splash_CN.md"
       }
     }
   ],

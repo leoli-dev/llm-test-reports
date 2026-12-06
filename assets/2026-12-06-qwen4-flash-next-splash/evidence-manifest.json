@@ -1,0 +1,749 @@
+{
+  "testDate": "2026-12-06",
+  "source": {
+    "repository": "https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next",
+    "visibility": "private",
+    "commit": "c2d29eacc91d8eb67cc2c23f3eb928ff6f065722",
+    "report": "reports/FINAL_REPORT.md",
+    "sha256": "5c712496148018a13a4a9669bef2b74c72a34be56567317c4550526073f1b4ea",
+    "standalonePages": "https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/"
+  },
+  "editions": [
+    {
+      "path": "reports/originals/2026-12-06-qwen4-flash-next-splash.md",
+      "sha256": "fdc454dcdff6ffe17b0e0bfaa742ceb85d7fc0100361f8b3ccf00652fde39510"
+    },
+    {
+      "path": "reports/originals/2026-12-06-qwen4-flash-next-splash_CN.md",
+      "sha256": "7ef72ce4b8e7921c3c72a6fcdd6bafa43399cdfc2ed74279ff238adaaf883565"
+    }
+  ],
+  "transformations": [
+    "Full Chinese and English Markdown editions registered in the archive.",
+    "Comparison and original capture bytes preserved. Evidence links point to the pinned original repository.",
+    "Reader navigation replaces the source report's inline table of contents.",
+    "Measured inference and benchmark scoring were not repeated."
+  ],
+  "images": [
+    {
+      "path": "captures/qwen38-flash-next-iq4/03-spa-tools/app-1-cron-workbench/desktop-alternate-theme.png",
+      "sha256": "a5dc9e3dc956854c4d7c067873c2209bb3c263c7afb06967742840d7ee575ee3",
+      "bytes": 156998
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/03-spa-tools/app-1-cron-workbench/desktop-interaction.png",
+      "sha256": "b68e9b09ef286e39b2ac69a84e9dbcc7e9811e263b8edac26385cbf30e7c714e",
+      "bytes": 112880
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/03-spa-tools/app-1-cron-workbench/desktop.png",
+      "sha256": "9580c73d18013779b6b84ccb721815aee80aed2f1c89518ccb11a8a045a93c19",
+      "bytes": 164017
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/03-spa-tools/app-1-cron-workbench/mobile.png",
+      "sha256": "b682315c947351d313eb977526da5201cdd1b3b1d564826bc0c3f514be13bd6b",
+      "bytes": 59600
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/03-spa-tools/app-2-json-schema-diff/desktop-alternate-theme.png",
+      "sha256": "f52cbd1f5227c4990d7be0aab5b0dd1167996cb2997ea26658faa8078d256299",
+      "bytes": 103710
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/03-spa-tools/app-2-json-schema-diff/desktop-interaction.png",
+      "sha256": "3da96e901b5bbe371ca6a95ec95da964db2352be2d7f314090460d82717aa82a",
+      "bytes": 97498
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/03-spa-tools/app-2-json-schema-diff/desktop.png",
+      "sha256": "1b9d72d6755e616d308f871b69b7dde6f9d991ace0865a54e093b29889d95f64",
+      "bytes": 115549
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/03-spa-tools/app-2-json-schema-diff/mobile.png",
+      "sha256": "af5905e69bc850aefb8ad1264a2d72b44509db80285cd713c8c8d8e6373a5c40",
+      "bytes": 37785
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/03-spa-tools/app-3-regex-railroad/desktop-alternate-theme.png",
+      "sha256": "671614776183ec8068101c30f21a20fb18835c0575f8db2f42f9d130ef88df13",
+      "bytes": 104846
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/03-spa-tools/app-3-regex-railroad/desktop-interaction.png",
+      "sha256": "5527f5250814d8d67f26c7e6eee4e26452d0e01800326ed3d14c2b66c9068dda",
+      "bytes": 102310
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/03-spa-tools/app-3-regex-railroad/desktop.png",
+      "sha256": "f4807fbf744682f7591979ba1190890ff429d9fd35d803fe22106f7e6e4dfded",
+      "bytes": 122245
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/03-spa-tools/app-3-regex-railroad/mobile.png",
+      "sha256": "83990f3bab785732cb8194641202baf2f0a25c4bcd6133aeec34e8ebbbcf550b",
+      "bytes": 51458
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/map-desktop.png",
+      "sha256": "4a61878b16316f5f85f2e38dbf06ddbd8295e0b3386017cbcfeb0b41bf7e19ed",
+      "bytes": 164616
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/map-incident.png",
+      "sha256": "067b20c6ee3f195ef67a5fe707017a13f5442c32a3cfd61de14a2afc9250102c",
+      "bytes": 165745
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/map-mobile.png",
+      "sha256": "25532b0df6e48026615d183c541bcea5ac41ea27b688be0cf5e90ca40e173f0b",
+      "bytes": 57123
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/ops-desktop.png",
+      "sha256": "a89e190f2ee3bd18a5792374eb95701f48c65f5cb2ba81fcdac1c9389933f65e",
+      "bytes": 115182
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/ops-incident.png",
+      "sha256": "07a9397ba4503ee499860ff7f7c4d8fe58de7428a8f6a78c8f2f29133a6aec29",
+      "bytes": 121670
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/ops-mobile.png",
+      "sha256": "bcbe25e25353185c6ca1c508a81a612e3e154d7c20cf5b875340896c7e1e9ca2",
+      "bytes": 51346
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/planner-after-incident.png",
+      "sha256": "820b516da267812ff5c5f9a9b8baac0e61f76e48ae73a4d0b824e37e80b3c887",
+      "bytes": 66105
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/planner-before-incident.png",
+      "sha256": "e46e3ede2085048c1f2ef9bb425fd7820d64f07428768aae9c7d61e5cc491896",
+      "bytes": 86742
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/planner-desktop.png",
+      "sha256": "9df9cdfa3bffb2aa194e1b949106a761fb7febafa98528ef652c441a6ae36d8e",
+      "bytes": 45319
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/planner-mobile.png",
+      "sha256": "5d468ff51f7eaf98aef21deb79f2d27b367658592a2f1391b0b818d56a81c715",
+      "bytes": 35046
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/stations-alternate-theme.png",
+      "sha256": "08c6dc263720c7e3b756fc01f3c259e046a3802109e629d4b705a595c2a268a8",
+      "bytes": 115564
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/stations-desktop.png",
+      "sha256": "68b26e88a44d63f404b6245b89bf8700cefa74c360db636610bd20112a2d0b37",
+      "bytes": 116552
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/stations-mobile.png",
+      "sha256": "377d00a857c541d02c8c59450e134d0c146dc366d183efa8661f00e0fb32981c",
+      "bytes": 47441
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/05-web-2d-animation/blue-hour-tram.png",
+      "sha256": "8ae5b95aaef327d0c54860e67de621b07695bb23bf7273fc2c6e9f155c937858",
+      "bytes": 626161
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/05-web-2d-animation/golden-hour.png",
+      "sha256": "4e0fb74673a03afe4c346bec98741281e70ee7c1c3cc8d6a87b0bf112076b49f",
+      "bytes": 570181
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/05-web-2d-animation/midnight-hud-collapsed.png",
+      "sha256": "dcef91536d3f8930bbcbfbd3e19cc7152ac54ba2c974edc23aa12518d0c20ef1",
+      "bytes": 584073
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/05-web-2d-animation/midnight.png",
+      "sha256": "48b9f76dd6e5fefefc212a36f870a52c81b6690d0e94990bfa62cc1a06473d6b",
+      "bytes": 593823
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/06-web-3d-scene/preset-1.png",
+      "sha256": "41d5d4d9fe282c6f88db3d73c9a9c544ad4d4167b8f7a2c8cbe21bda741c44e4",
+      "bytes": 1024528
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/06-web-3d-scene/preset-2.png",
+      "sha256": "9dd3f6becb53d2f91f3b4257e8b88a2f2132330df85cfb2a83bb4a4d794ceb58",
+      "bytes": 1115027
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/06-web-3d-scene/preset-3.png",
+      "sha256": "a649c6fe167008f00bc6a598a383a2ed8ef49f5e7bf0fe131e9a964270e0c91f",
+      "bytes": 1007873
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/06-web-3d-scene/preset-4.png",
+      "sha256": "aa250f06ce7019ebf22fa7f4e195198d9e50e0d214dcc7181e9f90463d77b287",
+      "bytes": 856166
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/06-web-3d-scene/preset-5.png",
+      "sha256": "cbaa4ccc0a385e56b0765838eae5bd02ebf529a83359644e4e871a7900d4b8ea",
+      "bytes": 794987
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/06-web-3d-scene/solar-lighting.png",
+      "sha256": "76957e024e3a636d95e3c66156562b8ccd9ecb1bdc1fe13130e368c64d9c7e7d",
+      "bytes": 788495
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/06-web-3d-scene/warm-lighting.png",
+      "sha256": "f615a7dcf1bf52d478009f7fa2a7c64d934d9374f50fbcd9f2a4df650d5e72cb",
+      "bytes": 791307
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/07-threejs-game/game-over.png",
+      "sha256": "ef400d78e92808d64610de3a05d882a51bd3d687e5ec077b8aad4433787ba2d8",
+      "bytes": 576996
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/07-threejs-game/gameplay.png",
+      "sha256": "91d011fdf31971dbbca1a77a2ae37211bd7f7d130842206fa4d58e9e171e73a2",
+      "bytes": 893186
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/07-threejs-game/paused.png",
+      "sha256": "042e04a5966ebd12913192cd898becb61b7c40e82d72e17bdca5c5fe399170d1",
+      "bytes": 573206
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/07-threejs-game/restart.png",
+      "sha256": "b7f5bf17e2569993ddb17a481e84b1e44990ece1911f1a9217d6732bd0f7d340",
+      "bytes": 1009267
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/07-threejs-game/title.png",
+      "sha256": "5699e4ddcd0219373a3737261a506e8710a7af8c6fae4d31597e4157edf3ca32",
+      "bytes": 750407
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/08-blender-interior/hero_wide.png",
+      "sha256": "385bf7e44660e29420b354ec2e77d8b36331206b4858f78d46e8c02c0e2b6e0f",
+      "bytes": 2435844
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/08-blender-interior/plan_cutaway.png",
+      "sha256": "b67383c56185e9605fd46b73f665ca26b884615b490d8678192d8d98ca4f6c9b",
+      "bytes": 1603164
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/08-blender-interior/tea_closeup.png",
+      "sha256": "d72218904f6e62f5ff70fc8a304a03045b514f19c3b1941573316c7ad99f9f43",
+      "bytes": 870114
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/09-unity-game/gameplay.png",
+      "sha256": "ce8c7c706e06047378fb1a861b60f49fc72f301f10ce13685fc399955ea02f35",
+      "bytes": 125390
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/09-unity-game/orbit.png",
+      "sha256": "c7a97e7286ba52526ac9e38cb6049c016a29ec5670e780179eef36c6adbe9b27",
+      "bytes": 128908
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/09-unity-game/paused.png",
+      "sha256": "3daae849e1c17b7a455ebfec014c667f40f62ebf7c24341a083a2bb2012dcce0",
+      "bytes": 133256
+    },
+    {
+      "path": "captures/qwen38-flash-next-iq4/09-unity-game/title.png",
+      "sha256": "d4bb91699cf496fa23928ff865dde4344a9655fc0a260573e4f2a6015a6bf0d6",
+      "bytes": 149713
+    },
+    {
+      "path": "captures/qwen4-35b-q8/03-spa-tools/app-1-cron-workbench/desktop-alternate-theme.png",
+      "sha256": "13569a971a47983e501f729426e0139df1a488a611a8d6832899db880813ae76",
+      "bytes": 124452
+    },
+    {
+      "path": "captures/qwen4-35b-q8/03-spa-tools/app-1-cron-workbench/desktop-interaction.png",
+      "sha256": "16eba4bccdb4669e82db2774f85ccd42e4d285cafd622c6bdd60fa2e54d41089",
+      "bytes": 124462
+    },
+    {
+      "path": "captures/qwen4-35b-q8/03-spa-tools/app-1-cron-workbench/desktop.png",
+      "sha256": "c5ac683874ff146afced67a8bbbe4e20f7abfda06bb79a192e81462da5c45528",
+      "bytes": 104760
+    },
+    {
+      "path": "captures/qwen4-35b-q8/03-spa-tools/app-1-cron-workbench/mobile.png",
+      "sha256": "abf2d51b6ee1706e642dc0590094831e8b8ec9485f8cd0c739ab67082b531e17",
+      "bytes": 50208
+    },
+    {
+      "path": "captures/qwen4-35b-q8/03-spa-tools/app-2-json-schema-diff/desktop-alternate-theme.png",
+      "sha256": "188bb7a379ac5273b5359697169de9d9320a3fc9388cde6ad3c252f0288e5865",
+      "bytes": 93503
+    },
+    {
+      "path": "captures/qwen4-35b-q8/03-spa-tools/app-2-json-schema-diff/desktop-interaction.png",
+      "sha256": "909a85a7c9bbc53a71ad70baa85b6d5092103b2a83bf1e0b2fe5e0a0954a93b9",
+      "bytes": 94262
+    },
+    {
+      "path": "captures/qwen4-35b-q8/03-spa-tools/app-2-json-schema-diff/desktop.png",
+      "sha256": "6da8772d43a9760448444dbf2e49e772c6e763ef844d44eeb4311628fcf3cd3e",
+      "bytes": 91858
+    },
+    {
+      "path": "captures/qwen4-35b-q8/03-spa-tools/app-2-json-schema-diff/mobile.png",
+      "sha256": "087bd87ef453582d9a731814376e6da94e96182b43eabcb7dd7b1fc5ca3eb7c9",
+      "bytes": 24228
+    },
+    {
+      "path": "captures/qwen4-35b-q8/03-spa-tools/app-3-regex-railroad/desktop-alternate-theme.png",
+      "sha256": "2eb1d92a4dc777957c6627ab0fe20534ebfa0bb05b1e80df932950f6f221d364",
+      "bytes": 80064
+    },
+    {
+      "path": "captures/qwen4-35b-q8/03-spa-tools/app-3-regex-railroad/desktop-interaction.png",
+      "sha256": "f353cc5d88ca9f65d0152a813297edc0ea33a1b4637baab000b63c72fa905313",
+      "bytes": 81354
+    },
+    {
+      "path": "captures/qwen4-35b-q8/03-spa-tools/app-3-regex-railroad/desktop.png",
+      "sha256": "b8f144d8e7870301165a1a4a9794bc4eeca0e10727499531c6f40b62ee402ef4",
+      "bytes": 111847
+    },
+    {
+      "path": "captures/qwen4-35b-q8/03-spa-tools/app-3-regex-railroad/mobile.png",
+      "sha256": "e01a65c9815713e91022cb46bb73543041df9d29ecc5f26ee2b5eb006fa42a26",
+      "bytes": 49502
+    },
+    {
+      "path": "captures/qwen4-35b-q8/04-complex-web-orchestrated/map-desktop.png",
+      "sha256": "2b3c130598491a61cbefb56835c6d9d20cb00f7b065438c5fde6edc6e1e088b6",
+      "bytes": 137592
+    },
+    {
+      "path": "captures/qwen4-35b-q8/04-complex-web-orchestrated/map-incident.png",
+      "sha256": "6170a88ecf3a726c164ae87131c25f2bbe63ac2db8333c5da59a7dee2e2b121a",
+      "bytes": 139357
+    },
+    {
+      "path": "captures/qwen4-35b-q8/04-complex-web-orchestrated/map-mobile.png",
+      "sha256": "b99a789e46228718bdcae7f6be17192379de784935cbd26baf6ac1326838fd35",
+      "bytes": 58585
+    },
+    {
+      "path": "captures/qwen4-35b-q8/04-complex-web-orchestrated/ops-desktop.png",
+      "sha256": "b0c2756a71a3982188d2b875b9dfa15f39c03f650b0baa35ff3dc5715edda251",
+      "bytes": 102708
+    },
+    {
+      "path": "captures/qwen4-35b-q8/04-complex-web-orchestrated/ops-incident.png",
+      "sha256": "40cc82f8a04714be5a6dc50667109ec6b914e804d267714f927481be425ab15a",
+      "bytes": 109581
+    },
+    {
+      "path": "captures/qwen4-35b-q8/04-complex-web-orchestrated/ops-mobile.png",
+      "sha256": "df9d4fb021be49fff0feb32b22fdf559129207942e7d3c9dd27ceaa635e9ba79",
+      "bytes": 51047
+    },
+    {
+      "path": "captures/qwen4-35b-q8/04-complex-web-orchestrated/planner-after-incident.png",
+      "sha256": "b1f3cbf30cb36f857f9c0224a8f82153f76b6ac086e0c4f08ae7fb19ebced186",
+      "bytes": 66778
+    },
+    {
+      "path": "captures/qwen4-35b-q8/04-complex-web-orchestrated/planner-before-incident.png",
+      "sha256": "fe0f496bc73dd2bcd22ea9000246449bd19843930e053d650ebe730106915626",
+      "bytes": 79273
+    },
+    {
+      "path": "captures/qwen4-35b-q8/04-complex-web-orchestrated/planner-desktop.png",
+      "sha256": "d4c060fdcd06870885f92663e07f1c6ecde2e3f0d64f3c2c61f6f32d31df6efd",
+      "bytes": 92202
+    },
+    {
+      "path": "captures/qwen4-35b-q8/04-complex-web-orchestrated/planner-mobile.png",
+      "sha256": "1a362840a12ef9d6b177969e90ce9d2f535b9b8f176a274f040127001c0c168e",
+      "bytes": 51379
+    },
+    {
+      "path": "captures/qwen4-35b-q8/04-complex-web-orchestrated/stations-alternate-theme.png",
+      "sha256": "e8af0d0ee0e18d4c4ad18f04dab35bc8f2576af2edebb9d95ed77896587d4221",
+      "bytes": 138136
+    },
+    {
+      "path": "captures/qwen4-35b-q8/04-complex-web-orchestrated/stations-desktop.png",
+      "sha256": "93792d4a5daaa4ed18f5c32a3e3c834a10d5c868d1135f7c6d317e0b67a35748",
+      "bytes": 145422
+    },
+    {
+      "path": "captures/qwen4-35b-q8/04-complex-web-orchestrated/stations-mobile.png",
+      "sha256": "851f4757a49fcb52d12b9eaf749aa81b15e5d28e9a2ebdc1e28935981f5361cb",
+      "bytes": 54447
+    },
+    {
+      "path": "captures/qwen4-35b-q8/05-web-2d-animation/blue-hour-tram.png",
+      "sha256": "627d65b891f4c504dc50dd5665b12bd0f3347a56430bda8d3319a44eb644cb59",
+      "bytes": 1181478
+    },
+    {
+      "path": "captures/qwen4-35b-q8/05-web-2d-animation/golden-hour.png",
+      "sha256": "0af80668f8353c4e39dcb654f6c35591e64329f330a326863016f8b89c2a1cf2",
+      "bytes": 1116510
+    },
+    {
+      "path": "captures/qwen4-35b-q8/05-web-2d-animation/midnight-hud-collapsed.png",
+      "sha256": "63ea914831480d5ab7771b453be7fc1fb0d44887c68b465658fe8eab37305407",
+      "bytes": 1006389
+    },
+    {
+      "path": "captures/qwen4-35b-q8/05-web-2d-animation/midnight.png",
+      "sha256": "3e006dfb23a283ca132544db70860d0d3609c9c95757c8981ad5c4757fbcb6cd",
+      "bytes": 987773
+    },
+    {
+      "path": "captures/qwen4-35b-q8/06-web-3d-scene/preset-1.png",
+      "sha256": "48181dd6019ae777e147fcf43c64a3ab95d290084842d9b2247fd2a5de4caf5d",
+      "bytes": 1163393
+    },
+    {
+      "path": "captures/qwen4-35b-q8/06-web-3d-scene/preset-2.png",
+      "sha256": "b8392188dfd48e87021d0a033a7b221bcec3b95f0177122693bd4dd9f35df527",
+      "bytes": 1181354
+    },
+    {
+      "path": "captures/qwen4-35b-q8/06-web-3d-scene/preset-3.png",
+      "sha256": "53c7ea19d54d4c125b65d054c931babd9bed4b6fab29e8bc2ff57104be98aa32",
+      "bytes": 1096830
+    },
+    {
+      "path": "captures/qwen4-35b-q8/06-web-3d-scene/preset-4.png",
+      "sha256": "6a850549b2680bf1e664e7a54b950b60cc223625aef2f6a6672f3117b0b69b38",
+      "bytes": 686730
+    },
+    {
+      "path": "captures/qwen4-35b-q8/06-web-3d-scene/preset-5.png",
+      "sha256": "91c99dc74284b8ac0b6ef7d20c042df6d1a298792e62a789b1332da243382d86",
+      "bytes": 777169
+    },
+    {
+      "path": "captures/qwen4-35b-q8/06-web-3d-scene/solar-lighting.png",
+      "sha256": "5b28e35be2c369ced55b12fb0f00596a2f1ff6be332920ca0ef387e5c9a89795",
+      "bytes": 796778
+    },
+    {
+      "path": "captures/qwen4-35b-q8/06-web-3d-scene/warm-lighting.png",
+      "sha256": "52bd64270e03ebd4397b9d25eedbd270ff7e75be1da75d826fd7b4b192167387",
+      "bytes": 796956
+    },
+    {
+      "path": "captures/qwen4-35b-q8/07-threejs-game/game-over.png",
+      "sha256": "da3878513af9f76c17f1531e84f93090db56cbd356ef0a5775b114d8038a9cd5",
+      "bytes": 577662
+    },
+    {
+      "path": "captures/qwen4-35b-q8/07-threejs-game/gameplay.png",
+      "sha256": "0cb008bfaaf7e4544b529dd8c45e5cde5a29f35016b9cb5965694c0abefaa80b",
+      "bytes": 470844
+    },
+    {
+      "path": "captures/qwen4-35b-q8/07-threejs-game/paused.png",
+      "sha256": "5a7764d807f785ab043289cdf55b5736ed983388b0ef9942646a525f464ad6f4",
+      "bytes": 612960
+    },
+    {
+      "path": "captures/qwen4-35b-q8/07-threejs-game/restart.png",
+      "sha256": "abe0db2bb58dc22e61a652cbf992d8a2d67ce9cd7d7f16c6ae0ff35c2ce51002",
+      "bytes": 432267
+    },
+    {
+      "path": "captures/qwen4-35b-q8/07-threejs-game/title.png",
+      "sha256": "51cb214036a9a2f98e00e668a5997af18ad0e16a45ef3d6c9739a86150540a7f",
+      "bytes": 593076
+    },
+    {
+      "path": "captures/qwen4-35b-q8/08-blender-interior/hero_wide.png",
+      "sha256": "b38fc1be7edf5f19c1ea068dbc1fa58a8d1f7343eb906259782d5d6931284101",
+      "bytes": 2372303
+    },
+    {
+      "path": "captures/qwen4-35b-q8/08-blender-interior/plan_cutaway.png",
+      "sha256": "b5626276c20a8332f8fb703b5aa70d528561219b7ae0d326060716882f31cf5a",
+      "bytes": 1523117
+    },
+    {
+      "path": "captures/qwen4-35b-q8/08-blender-interior/tea_closeup.png",
+      "sha256": "116488b257442ae8186c501b6441675b7c9507d347e145fe7bd5c98bc5f1d5f3",
+      "bytes": 971288
+    },
+    {
+      "path": "captures/qwen4-35b-q8/09-unity-game/gameplay.png",
+      "sha256": "f0caf4a40f5f8e2d63803fe0b40d35b82ad2e097a3527d4df6be354564979447",
+      "bytes": 683453
+    },
+    {
+      "path": "captures/qwen4-35b-q8/09-unity-game/orbit.png",
+      "sha256": "d328831dcd47cbf0d84fe4367c8d8402e128ccb7ccc782e98b033ce718eb876e",
+      "bytes": 678650
+    },
+    {
+      "path": "captures/qwen4-35b-q8/09-unity-game/paused.png",
+      "sha256": "14144d5121918ced69c78aaea34feba9ed247ef1fdc3a57fedf491b826ff8b29",
+      "bytes": 749136
+    },
+    {
+      "path": "captures/qwen4-35b-q8/09-unity-game/title.png",
+      "sha256": "565fdd04fe7640e4cd14dfb4b15000fc2862074f77cc35494eb9214d51187969",
+      "bytes": 757958
+    },
+    {
+      "path": "pairs/03-spa-tools/app-1-cron-workbench/desktop-alternate-theme.jpg",
+      "sha256": "2759dbd626517e99e1bada19cb5b9caf2293ec4d97e6368a897b7b163cac0ab4",
+      "bytes": 152249
+    },
+    {
+      "path": "pairs/03-spa-tools/app-1-cron-workbench/desktop-interaction.jpg",
+      "sha256": "d8648c69dd6efd9274899c71c4be2d6dbb808c2d540dc07c9aa14e222382c6b2",
+      "bytes": 153177
+    },
+    {
+      "path": "pairs/03-spa-tools/app-1-cron-workbench/desktop.jpg",
+      "sha256": "fcd246af85ed00c5ca69d9b5892b8550078ade02ee3c5af8b34d023e299b05e8",
+      "bytes": 140274
+    },
+    {
+      "path": "pairs/03-spa-tools/app-1-cron-workbench/mobile.jpg",
+      "sha256": "9d302ef6f030906295925dc1a2233ac30b31e07d0180ced3d43e1a2c630b76eb",
+      "bytes": 131931
+    },
+    {
+      "path": "pairs/03-spa-tools/app-2-json-schema-diff/desktop-alternate-theme.jpg",
+      "sha256": "75e125da878ba0b030c1f776b8e65f489959a0ec8d63ac88cdf8ce76f85b859d",
+      "bytes": 102200
+    },
+    {
+      "path": "pairs/03-spa-tools/app-2-json-schema-diff/desktop-interaction.jpg",
+      "sha256": "bcde277ff912caed9e27886e205d34fc92d1687305546de8363b578011895697",
+      "bytes": 99911
+    },
+    {
+      "path": "pairs/03-spa-tools/app-2-json-schema-diff/desktop.jpg",
+      "sha256": "7e729a3efe538971d2de7436dfc0141ab65efbe6c30e7bebde7e928d1842d626",
+      "bytes": 113064
+    },
+    {
+      "path": "pairs/03-spa-tools/app-2-json-schema-diff/mobile.jpg",
+      "sha256": "8da4662e096de1164de8a4463aa4edd6ccd78180ada86dea92850978f7810836",
+      "bytes": 66737
+    },
+    {
+      "path": "pairs/03-spa-tools/app-3-regex-railroad/desktop-alternate-theme.jpg",
+      "sha256": "7c394b6c09dcbeb8019b686669194e6607c16e3836981c93b08066f875c4e104",
+      "bytes": 93226
+    },
+    {
+      "path": "pairs/03-spa-tools/app-3-regex-railroad/desktop-interaction.jpg",
+      "sha256": "d696c6c5a44741797200f2785b03d534adeda0c4391bc3be7f2d7dd1dcb34dbd",
+      "bytes": 92184
+    },
+    {
+      "path": "pairs/03-spa-tools/app-3-regex-railroad/desktop.jpg",
+      "sha256": "b3e645353ba883b1440cd43f24bd105fed28d2aff0555761f481f5a8e5cb5b8c",
+      "bytes": 115214
+    },
+    {
+      "path": "pairs/03-spa-tools/app-3-regex-railroad/mobile.jpg",
+      "sha256": "b301092effa5dca3fef7458eb9eff09452d237b51b3ef663584d217dda3c839f",
+      "bytes": 100289
+    },
+    {
+      "path": "pairs/04-complex-web-orchestrated/map-desktop.jpg",
+      "sha256": "7d5e7b3474ad056a3263faf85444a4784ea19b9f5524862bb4159d9b0f81265f",
+      "bytes": 119441
+    },
+    {
+      "path": "pairs/04-complex-web-orchestrated/map-incident.jpg",
+      "sha256": "2c76ac021a6105bf9ce682ee75545f28619c73b553139f5d46286f4981990c7a",
+      "bytes": 120208
+    },
+    {
+      "path": "pairs/04-complex-web-orchestrated/map-mobile.jpg",
+      "sha256": "04177f0a80e1bcfc884a3cb449baac5566fa0720c4dc8c55ee883b1cc5e42c8c",
+      "bytes": 103628
+    },
+    {
+      "path": "pairs/04-complex-web-orchestrated/ops-desktop.jpg",
+      "sha256": "6fb6cc3019e440acdb41cb681d1247e142b968e521a84420cfcc842463c6ac38",
+      "bytes": 137731
+    },
+    {
+      "path": "pairs/04-complex-web-orchestrated/ops-incident.jpg",
+      "sha256": "1417cf4addf8376a4b37279c50581c50cdfd5cac9194a2c0a102dc9ae600e237",
+      "bytes": 143090
+    },
+    {
+      "path": "pairs/04-complex-web-orchestrated/ops-mobile.jpg",
+      "sha256": "ad6aaa9d3b54aa2e7b9316c08d4e43e498ae8e9b8da0d3004ee1b84ff11bbf3f",
+      "bytes": 114147
+    },
+    {
+      "path": "pairs/04-complex-web-orchestrated/planner-after-incident.jpg",
+      "sha256": "8093fdd0c0c3dbb324f96ac5536f4a00fab6cf5c45756bdff0b289e1a42dc891",
+      "bytes": 68947
+    },
+    {
+      "path": "pairs/04-complex-web-orchestrated/planner-before-incident.jpg",
+      "sha256": "f90f36b85bd5654d976c18887a0d1cb463d7a9f10b01e525a229cd659a2617be",
+      "bytes": 83518
+    },
+    {
+      "path": "pairs/04-complex-web-orchestrated/planner-desktop.jpg",
+      "sha256": "5183a9c57740da649e6f7930519c9e4d8e904cc3839b4937ab05da18293071a8",
+      "bytes": 70784
+    },
+    {
+      "path": "pairs/04-complex-web-orchestrated/planner-mobile.jpg",
+      "sha256": "eee9230166f5165edfbddf2ff55679ed51acd2138aaf070bead686f0919f34d0",
+      "bytes": 94566
+    },
+    {
+      "path": "pairs/04-complex-web-orchestrated/stations-alternate-theme.jpg",
+      "sha256": "a5039312949b51ddcaf56577b29f7ea9edc206f663c9b3e9cd66183614c8fd59",
+      "bytes": 125424
+    },
+    {
+      "path": "pairs/04-complex-web-orchestrated/stations-desktop.jpg",
+      "sha256": "593b99e388280555b1c7b4f9e1b705b9e18a9816f0a85ed1e14f8c0a69c809ee",
+      "bytes": 120961
+    },
+    {
+      "path": "pairs/04-complex-web-orchestrated/stations-mobile.jpg",
+      "sha256": "8913e79a49b3e4ff0f7f14aec9919db715747325e89608918506fc929cf629e8",
+      "bytes": 103042
+    },
+    {
+      "path": "pairs/05-web-2d-animation/blue-hour-tram.jpg",
+      "sha256": "3da3c0bf8010a10fdaa7013c4dd234da0073f62c4ae49d013dae0861810a9fb0",
+      "bytes": 151327
+    },
+    {
+      "path": "pairs/05-web-2d-animation/golden-hour.jpg",
+      "sha256": "7d6d51771dfd6728e31b2da1ed720883c6f2254d6ac22ff271298f487d33f798",
+      "bytes": 140273
+    },
+    {
+      "path": "pairs/05-web-2d-animation/midnight-hud-collapsed.jpg",
+      "sha256": "720a6c7cccd59f655c75aecb33e5d621edad6af30e8503760dd1c6d9f2e3eee3",
+      "bytes": 138492
+    },
+    {
+      "path": "pairs/05-web-2d-animation/midnight.jpg",
+      "sha256": "ddf32aeac2177820043d60d4125418f5781f973500d4cf67b376a3f566f1caf0",
+      "bytes": 148727
+    },
+    {
+      "path": "pairs/06-web-3d-scene/preset-1.jpg",
+      "sha256": "64ecc85d56ba3bbcba99236e55554e0ed6708f253c267f872568278696dfef42",
+      "bytes": 246811
+    },
+    {
+      "path": "pairs/06-web-3d-scene/preset-2.jpg",
+      "sha256": "37b971e5e4832b923f9463398a163074272d5c6d543009a79fef73e101b5f268",
+      "bytes": 272986
+    },
+    {
+      "path": "pairs/06-web-3d-scene/preset-3.jpg",
+      "sha256": "feda1bcd2413e21d2d23d0d41cfbcb1edbb974eb9a1308318ac65cd2873c0888",
+      "bytes": 252699
+    },
+    {
+      "path": "pairs/06-web-3d-scene/preset-4.jpg",
+      "sha256": "25835f4c3e02c4c7e1ea37331c664a4fdf9a23fc79fe72f5ace58d5c8088f7b9",
+      "bytes": 227515
+    },
+    {
+      "path": "pairs/06-web-3d-scene/preset-5.jpg",
+      "sha256": "f183c196f9d5ea3a6861da57ffa11bd1b988f5c1ee91917c7c6e30e837dd8e26",
+      "bytes": 193420
+    },
+    {
+      "path": "pairs/06-web-3d-scene/solar-lighting.jpg",
+      "sha256": "e174c4ea80ddc54ea7afd2281d84e2f8228376ad92e166f2de488bce1e430157",
+      "bytes": 199963
+    },
+    {
+      "path": "pairs/06-web-3d-scene/warm-lighting.jpg",
+      "sha256": "b56afee8834415e42ecd116bfc509155840aab578cafae82f38959ac4fcc82b9",
+      "bytes": 192697
+    },
+    {
+      "path": "pairs/07-threejs-game/game-over.jpg",
+      "sha256": "72d876f013ef261318165e1822072b1803da356eb81d4fbfc65a516399a62550",
+      "bytes": 102021
+    },
+    {
+      "path": "pairs/07-threejs-game/gameplay.jpg",
+      "sha256": "6d69095a275bec6a24f23426f9a113b42b31ef5c34b163dd5c9b483350bdef8a",
+      "bytes": 159077
+    },
+    {
+      "path": "pairs/07-threejs-game/paused.jpg",
+      "sha256": "191f74e94b5508ed59746fa0bdb366069d65201dc5f1fcc79145a72d31a01f17",
+      "bytes": 98880
+    },
+    {
+      "path": "pairs/07-threejs-game/restart.jpg",
+      "sha256": "3847547cb61d32f874d551a952a11ce9530f6efb72afebbb6c774cdd271754ef",
+      "bytes": 178684
+    },
+    {
+      "path": "pairs/07-threejs-game/title.jpg",
+      "sha256": "8222752e21b2dae6b876aa03c0a7e6e75ad233c2da2e983814816391df92b640",
+      "bytes": 118912
+    },
+    {
+      "path": "pairs/08-blender-interior/hero_wide.jpg",
+      "sha256": "22e9b685db06a17be87e9eb99bc0cf11f04558aee80ca4c8f0dacffe5694d097",
+      "bytes": 185646
+    },
+    {
+      "path": "pairs/08-blender-interior/plan_cutaway.jpg",
+      "sha256": "59700c9b7c0507e05dd61e88a84fdb529ce7cf03d5da670854dc0252baf56d2e",
+      "bytes": 198624
+    },
+    {
+      "path": "pairs/08-blender-interior/tea_closeup.jpg",
+      "sha256": "4a993ab93354352c0c41ec50b5b0767918d00212dbc13aa8322f7f62a586c329",
+      "bytes": 119579
+    },
+    {
+      "path": "pairs/09-unity-game/gameplay.jpg",
+      "sha256": "c3121316ebbac593c8db52628834474779defd0a53bc962e3a4fde7901f3cb2d",
+      "bytes": 65586
+    },
+    {
+      "path": "pairs/09-unity-game/orbit.jpg",
+      "sha256": "eb4acefb641100bc5a37fb85e6d34cd65da67aac9202b4cf1070a31d63890a41",
+      "bytes": 68648
+    },
+    {
+      "path": "pairs/09-unity-game/paused.jpg",
+      "sha256": "1364e8eab0e0af25572f131078ae08a55ab2a74f2e3cd6728d41ca187c655aa2",
+      "bytes": 70190
+    },
+    {
+      "path": "pairs/09-unity-game/title.jpg",
+      "sha256": "eb9837295d0a8cbb7713215b887bb9bda83a4e525860a47ca41e4e48c2705eb4",
+      "bytes": 74719
+    }
+  ]
+}

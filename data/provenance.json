@@ -1736,5 +1736,25 @@
       "translationModel": "Codex editorial translation",
       "review": "Numeric table cells, fenced code and inline literals paired; source evidence hashes checked; measured inference not repeated."
     }
+  },
+  {
+    "path": "reports/originals/2026-12-06-qwen4-flash-next-splash.md",
+    "source": "https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/FINAL_REPORT.md",
+    "sourceSha256": "5c712496148018a13a4a9669bef2b74c72a34be56567317c4550526073f1b4ea",
+    "publishedSha256": "fdc454dcdff6ffe17b0e0bfaa742ceb85d7fc0100361f8b3ccf00652fde39510",
+    "changes": [
+      "full bilingual editions",
+      "relocated assets and pinned evidence links",
+      "byte-identical original and side-by-side captures"
+    ],
+    "localization": {
+      "date": "2026-12-06",
+      "english": "reports/originals/2026-12-06-qwen4-flash-next-splash.md",
+      "chinese": "reports/originals/2026-12-06-qwen4-flash-next-splash_CN.md",
+      "chineseSha256": "7ef72ce4b8e7921c3c72a6fcdd6bafa43399cdfc2ed74279ff238adaaf883565",
+      "translationModel": "Codex editorial translation",
+      "review": "Compared numeric table cells, signed values, inline technical literals, image paths and image hashes."
+    },
+    "manifest": "assets/2026-12-06-qwen4-flash-next-splash/evidence-manifest.json"
   }
 ]
