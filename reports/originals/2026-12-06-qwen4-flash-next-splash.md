@@ -5,7 +5,7 @@
 **Qwen4-35B-A3B Q8_0 vs Qwen3.8-Flash-Next UD-IQ4_XS**\
 December 6, 2026 · Apple M5 Max, 128 GiB · macOS 27.2.1 · Splash 1.7.7 · Orchestrated and verified by Codex
 
-[Project source (private)](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722) · [Standalone GitHub Pages report](https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/) · [Archive provenance and image checksums](../../assets/2026-12-06-qwen4-flash-next-splash/evidence-manifest.json)
+[Project source (private)](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/c9c7686ad601ee152b51195a0cddf5956e053a92) · [Standalone GitHub Pages report](https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/) · [Archive provenance and image checksums](../../assets/2026-12-06-qwen4-flash-next-splash/evidence-manifest.json)
 
 Inference and orchestration ran locally on the same machine. Test-time OS was macOS 27.2.1 (26B131), arm64. Splash used INT8 KV, FP32 state and a 96G Metal budget, with one model loaded at a time. The final report leaves the power profile and harness versions unrecorded. Source, raw scores and telemetry links require access to the original repository.
 
@@ -13,7 +13,7 @@ Inference and orchestration ran locally on the same machine. Test-time OS was ma
 
 With equal weight for each benchmark task, the three reviewers gave Qwen4 **84.75 / 100** and Flash Next **86.20 / 100** for code. Flash Next led by **1.46** points.
 
-The gallery covers 9 visual deliverables, with 48 side-by-side comparisons and two original captures per comparison.
+The gallery covers 9 visual deliverables, with 53 side-by-side comparisons and two original captures per comparison.
 
 On the original benchmark, Qwen4 scored **750 / 900** and Flash Next scored **734 / 900**. Each led on 4 tasks, and mathematics was a tie. Qwen4 scored higher on the complex website, 2D animation, Three.js scene and Blender interior. Flash Next led on the four algorithm tasks, the utility SPAs, the Three.js game and the Unity game.
 
@@ -33,7 +33,7 @@ Disk sizes and context limits come from the local specifications. Peak host memo
 
 ## 2. Screenshot comparisons
 
-Qwen4 is on the left in each comparison and Flash Next is on the right. The web deliverables were reopened and captured in Thorium. Both Blender scenes were opened and their generation scripts rerendered the three original camera positions. Unity captures show the title screen and first stage from each macOS build. The paired images preserve proportions and link to the original PNGs.
+Qwen4 is on the left in each comparison and Flash Next is on the right. The web deliverables were reopened and captured in Thorium. Both original Blender scenes were reopened and rendered from eight interior angles. Unity captures show the title screen and first stage from each macOS build. The paired images preserve proportions and link to the original PNGs.
 
 ### 03 Cron workbench
 
@@ -311,25 +311,62 @@ Qwen4 is on the left in each comparison and Flash Next is on the right. The web 
 
 ### 08 Blender interior
 
-**Wide interior**
+Eight views were rendered in Blender at 1920 × 1080 using each scene's original lighting and materials. The tea close-ups are centered on the respective trays. The other 7 pairs share the same camera placement.
 
-![08 Blender interior Wide interior, Qwen4 left and Flash Next right](../../assets/2026-12-06-qwen4-flash-next-splash/pairs/08-blender-interior/hero_wide.jpg)
+**Southwest wide angle**
 
-[Qwen4 Original](../../assets/2026-12-06-qwen4-flash-next-splash/captures/qwen4-35b-q8/08-blender-interior/hero_wide.png) · [Flash Next Original](../../assets/2026-12-06-qwen4-flash-next-splash/captures/qwen38-flash-next-iq4/08-blender-interior/hero_wide.png)
+![08 Blender interior · Southwest wide angle, Qwen4 left and Flash Next right](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/01-southwest-wide.jpg)
 
-**Tea table close-up**
+[Qwen4 original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/01-southwest-wide.png) · [Flash Next original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/01-southwest-wide.png)
 
-![08 Blender interior Tea table close-up, Qwen4 left and Flash Next right](../../assets/2026-12-06-qwen4-flash-next-splash/pairs/08-blender-interior/tea_closeup.jpg)
+**From the window towards the sofa**
 
-[Qwen4 Original](../../assets/2026-12-06-qwen4-flash-next-splash/captures/qwen4-35b-q8/08-blender-interior/tea_closeup.png) · [Flash Next Original](../../assets/2026-12-06-qwen4-flash-next-splash/captures/qwen38-flash-next-iq4/08-blender-interior/tea_closeup.png)
+![08 Blender interior · From the window towards the sofa, Qwen4 left and Flash Next right](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/02-window-reverse.jpg)
 
-**Top-down cutaway**
+[Qwen4 original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/02-window-reverse.png) · [Flash Next original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/02-window-reverse.png)
 
-![08 Blender interior Top-down cutaway, Qwen4 left and Flash Next right](../../assets/2026-12-06-qwen4-flash-next-splash/pairs/08-blender-interior/plan_cutaway.jpg)
+**Southeast diagonal across the seating area**
 
-[Qwen4 Original](../../assets/2026-12-06-qwen4-flash-next-splash/captures/qwen4-35b-q8/08-blender-interior/plan_cutaway.png) · [Flash Next Original](../../assets/2026-12-06-qwen4-flash-next-splash/captures/qwen38-flash-next-iq4/08-blender-interior/plan_cutaway.png)
+![08 Blender interior · Southeast diagonal across the seating area, Qwen4 left and Flash Next right](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/03-southeast-diagonal.jpg)
 
-[Qwen4 Scene load log](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen4-35b-q8/08-blender-interior/saved-scene.log) · [Flash Next Scene load log](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen38-flash-next-iq4/08-blender-interior/saved-scene.log)
+[Qwen4 original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/03-southeast-diagonal.png) · [Flash Next original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/03-southeast-diagonal.png)
+
+**Front view of the bookshelves**
+
+![08 Blender interior · Front view of the bookshelves, Qwen4 left and Flash Next right](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/04-shelving-front.jpg)
+
+[Qwen4 original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/04-shelving-front.png) · [Flash Next original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/04-shelving-front.png)
+
+**From the sofa towards the window**
+
+![08 Blender interior · From the sofa towards the window, Qwen4 left and Flash Next right](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/05-sofa-to-window.jpg)
+
+[Qwen4 original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/05-sofa-to-window.png) · [Flash Next original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/05-sofa-to-window.png)
+
+**Tea tray and tea set close-up**
+
+![08 Blender interior · Tea tray and tea set close-up, Qwen4 left and Flash Next right](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/06-tea-closeup.jpg)
+
+[Qwen4 original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/06-tea-closeup.png) · [Flash Next original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/06-tea-closeup.png)
+
+**High view of the furniture and floor**
+
+![08 Blender interior · High view of the furniture and floor, Qwen4 left and Flash Next right](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/07-raised-floor-view.jpg)
+
+[Qwen4 original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/07-raised-floor-view.png) · [Flash Next original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/07-raised-floor-view.png)
+
+**Low angle on the pendant and ceiling**
+
+![08 Blender interior · Low angle on the pendant and ceiling, Qwen4 left and Flash Next right](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/08-pendant-upward.jpg)
+
+[Qwen4 original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/08-pendant-upward.png) · [Flash Next original](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/08-pendant-upward.png)
+
+#### User review of the Blender interiors · 2026-12-06
+
+After comparing the interior renders, the user found the overall layouts similar and judged Qwen4 better on the Blender task.
+
+- **Qwen4** had better lighting and looked cleaner and brighter.
+- **Flash Next** looked too dark, and the sunlight entered from an implausible angle. Some objects were awkwardly placed, including a picture frame embedded in the bookshelf. The floor texture also looked odd.
 
 ### 09 Unity marble game
 

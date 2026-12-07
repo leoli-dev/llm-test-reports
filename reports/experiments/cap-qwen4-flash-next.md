@@ -19,4 +19,4 @@ One run per model and task. Both math answers were empty. The original source re
 
 ## References
 
-[Project source (private)](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722) · [Standalone GitHub Pages report](https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/)
+[Project source (private)](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/c9c7686ad601ee152b51195a0cddf5956e053a92) · [Standalone GitHub Pages report](https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/)

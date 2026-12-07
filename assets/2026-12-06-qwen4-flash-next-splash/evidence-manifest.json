@@ -3,28 +3,149 @@
   "source": {
     "repository": "https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next",
     "visibility": "private",
-    "commit": "c2d29eacc91d8eb67cc2c23f3eb928ff6f065722",
+    "commit": "c9c7686ad601ee152b51195a0cddf5956e053a92",
     "report": "reports/FINAL_REPORT.md",
-    "sha256": "5c712496148018a13a4a9669bef2b74c72a34be56567317c4550526073f1b4ea",
+    "sha256": "18b4bc66a0830a41e0a900f28095080dd384338ff4b73c844a80814c204c1c7b",
     "standalonePages": "https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/"
   },
   "editions": [
     {
       "path": "reports/originals/2026-12-06-qwen4-flash-next-splash.md",
-      "sha256": "fdc454dcdff6ffe17b0e0bfaa742ceb85d7fc0100361f8b3ccf00652fde39510"
+      "sha256": "5c216048e78c473350818e19d45de22562b56ddf0a9b109589cc2c5a17f5f688"
     },
     {
       "path": "reports/originals/2026-12-06-qwen4-flash-next-splash_CN.md",
-      "sha256": "7ef72ce4b8e7921c3c72a6fcdd6bafa43399cdfc2ed74279ff238adaaf883565"
+      "sha256": "d76ffdec6c7ffd0bbce83eb9e4cb484285bbf77d33cddbaa01dc4a3d2423f00c"
     }
   ],
   "transformations": [
     "Full Chinese and English Markdown editions registered in the archive.",
     "Comparison and original capture bytes preserved. Evidence links point to the pinned original repository.",
     "Reader navigation replaces the source report's inline table of contents.",
-    "Measured inference and benchmark scoring were not repeated."
+    "Measured inference and benchmark scoring were not repeated.",
+    "The December 6 update replaces the Blender comparisons with eight newly rendered interior views and adds the user's review."
   ],
   "images": [
+    {
+      "path": "blender-multi-angle/pairs/01-southwest-wide.jpg",
+      "sha256": "834162445a4a6c8cf6516169216dd70c141dce65f6bc9167dba5d2334193c21b",
+      "bytes": 180315
+    },
+    {
+      "path": "blender-multi-angle/pairs/02-window-reverse.jpg",
+      "sha256": "c1dc99607cd57b55419d346619d1557718560f209fbd58ea3bc8334beb138055",
+      "bytes": 128872
+    },
+    {
+      "path": "blender-multi-angle/pairs/03-southeast-diagonal.jpg",
+      "sha256": "40341dedfab0d0e3561d0665bc52f1e11ce76ce609dab82f82af20328f12f632",
+      "bytes": 152909
+    },
+    {
+      "path": "blender-multi-angle/pairs/04-shelving-front.jpg",
+      "sha256": "6f35b4d761cf79a4d68c9bae6590c2020ece297edd5e451fcb1191625eee1306",
+      "bytes": 156608
+    },
+    {
+      "path": "blender-multi-angle/pairs/05-sofa-to-window.jpg",
+      "sha256": "676a9800e02ef43bb37690bdf25e8d07615ffe6888fe1016a04767dce739b865",
+      "bytes": 156752
+    },
+    {
+      "path": "blender-multi-angle/pairs/06-tea-closeup.jpg",
+      "sha256": "366ad2aa017a326c54961b6aa3b4c33dee065b82348fca37dd281346a98932a3",
+      "bytes": 157301
+    },
+    {
+      "path": "blender-multi-angle/pairs/07-raised-floor-view.jpg",
+      "sha256": "980c53d20c89594474f0f876d4442bb3a0c270dcb306b91dfdd5830ee0dd95b0",
+      "bytes": 167799
+    },
+    {
+      "path": "blender-multi-angle/pairs/08-pendant-upward.jpg",
+      "sha256": "f8bc593fe6645369d2eecab45dd23e698d9e1f21fec15cb7c06b5cb961a215db",
+      "bytes": 127529
+    },
+    {
+      "path": "blender-multi-angle/qwen38-flash-next-iq4/01-southwest-wide.png",
+      "sha256": "03aca707e05587811a429fb004e8cfc4b1c43d7d632bfd1d40ebbdf1c1a33c08",
+      "bytes": 2376566
+    },
+    {
+      "path": "blender-multi-angle/qwen38-flash-next-iq4/02-window-reverse.png",
+      "sha256": "54af925afc61641b226af064de98636cf9dcc13fbd3f49c8eb4cc2260cd964d2",
+      "bytes": 2294567
+    },
+    {
+      "path": "blender-multi-angle/qwen38-flash-next-iq4/03-southeast-diagonal.png",
+      "sha256": "23981cb734ae50ba6b0abf22b9623188c6fa264ad04c5d7cc97b342559352791",
+      "bytes": 2282769
+    },
+    {
+      "path": "blender-multi-angle/qwen38-flash-next-iq4/04-shelving-front.png",
+      "sha256": "107e0e6d66184cbd7e7867a354ecc95682f5d5789ceb6fff2bd0a123f04c3296",
+      "bytes": 2094316
+    },
+    {
+      "path": "blender-multi-angle/qwen38-flash-next-iq4/05-sofa-to-window.png",
+      "sha256": "7cd957b4d8f9a66aa3b7fdd94361c3bfe24befc7aa2d749f4e2c42b4031355fe",
+      "bytes": 2199610
+    },
+    {
+      "path": "blender-multi-angle/qwen38-flash-next-iq4/06-tea-closeup.png",
+      "sha256": "3a5c5d7ece16a4e0a75b917e0922695d0affc5b3ec79f2babb6ecde2d211148e",
+      "bytes": 2039605
+    },
+    {
+      "path": "blender-multi-angle/qwen38-flash-next-iq4/07-raised-floor-view.png",
+      "sha256": "39dd42057d2e8fc88886d7b9197d1953c3e9091fa27cce746c9ebfa78273e272",
+      "bytes": 2467000
+    },
+    {
+      "path": "blender-multi-angle/qwen38-flash-next-iq4/08-pendant-upward.png",
+      "sha256": "671e412fbb7a0cc57a19a71f198edad31bc3c2e9e24179b296721f67c570d39b",
+      "bytes": 2112813
+    },
+    {
+      "path": "blender-multi-angle/qwen4-35b-q8/01-southwest-wide.png",
+      "sha256": "0dc86c6cd92905919c0cd38211b0f78d02b37347f34b1c0ea274e35a34f5c23a",
+      "bytes": 2394422
+    },
+    {
+      "path": "blender-multi-angle/qwen4-35b-q8/02-window-reverse.png",
+      "sha256": "4ed3dd207b061a440f69c9fbbe8016b5b8ce082e4da49bbfd81dde1e5aaaea7a",
+      "bytes": 2123462
+    },
+    {
+      "path": "blender-multi-angle/qwen4-35b-q8/03-southeast-diagonal.png",
+      "sha256": "a82a2dc57347d5dfa298c1dbf3ed66848624a02df1a44da989cb37c400277f97",
+      "bytes": 2306982
+    },
+    {
+      "path": "blender-multi-angle/qwen4-35b-q8/04-shelving-front.png",
+      "sha256": "a13ec1225008bf9704e87a4d6825d5cffc4883f33e27b0aeff31dc9d82b9ed03",
+      "bytes": 2140163
+    },
+    {
+      "path": "blender-multi-angle/qwen4-35b-q8/05-sofa-to-window.png",
+      "sha256": "9f353c70a50381beb91b4ed6f98979be6159e6ab6ffccf1eb7fff884453e19e0",
+      "bytes": 2196987
+    },
+    {
+      "path": "blender-multi-angle/qwen4-35b-q8/06-tea-closeup.png",
+      "sha256": "d299fb3f837edb7226ff8a677cc2b767f8ef9399785aae7f97ffaaf985fa29e2",
+      "bytes": 2409230
+    },
+    {
+      "path": "blender-multi-angle/qwen4-35b-q8/07-raised-floor-view.png",
+      "sha256": "ab64ed09231990db113dd0064e06e55173e0092d693385fb863bd4c09ff45353",
+      "bytes": 2354847
+    },
+    {
+      "path": "blender-multi-angle/qwen4-35b-q8/08-pendant-upward.png",
+      "sha256": "91f97c1f72216f8198d1db8be3fd435b3f8e2e0b2c7669508d959b15f0dc5331",
+      "bytes": 2287395
+    },
     {
       "path": "captures/qwen38-flash-next-iq4/03-spa-tools/app-1-cron-workbench/desktop-alternate-theme.png",
       "sha256": "a5dc9e3dc956854c4d7c067873c2209bb3c263c7afb06967742840d7ee575ee3",
@@ -229,21 +350,6 @@
       "path": "captures/qwen38-flash-next-iq4/07-threejs-game/title.png",
       "sha256": "5699e4ddcd0219373a3737261a506e8710a7af8c6fae4d31597e4157edf3ca32",
       "bytes": 750407
-    },
-    {
-      "path": "captures/qwen38-flash-next-iq4/08-blender-interior/hero_wide.png",
-      "sha256": "385bf7e44660e29420b354ec2e77d8b36331206b4858f78d46e8c02c0e2b6e0f",
-      "bytes": 2435844
-    },
-    {
-      "path": "captures/qwen38-flash-next-iq4/08-blender-interior/plan_cutaway.png",
-      "sha256": "b67383c56185e9605fd46b73f665ca26b884615b490d8678192d8d98ca4f6c9b",
-      "bytes": 1603164
-    },
-    {
-      "path": "captures/qwen38-flash-next-iq4/08-blender-interior/tea_closeup.png",
-      "sha256": "d72218904f6e62f5ff70fc8a304a03045b514f19c3b1941573316c7ad99f9f43",
-      "bytes": 870114
     },
     {
       "path": "captures/qwen38-flash-next-iq4/09-unity-game/gameplay.png",
@@ -471,21 +577,6 @@
       "bytes": 593076
     },
     {
-      "path": "captures/qwen4-35b-q8/08-blender-interior/hero_wide.png",
-      "sha256": "b38fc1be7edf5f19c1ea068dbc1fa58a8d1f7343eb906259782d5d6931284101",
-      "bytes": 2372303
-    },
-    {
-      "path": "captures/qwen4-35b-q8/08-blender-interior/plan_cutaway.png",
-      "sha256": "b5626276c20a8332f8fb703b5aa70d528561219b7ae0d326060716882f31cf5a",
-      "bytes": 1523117
-    },
-    {
-      "path": "captures/qwen4-35b-q8/08-blender-interior/tea_closeup.png",
-      "sha256": "116488b257442ae8186c501b6441675b7c9507d347e145fe7bd5c98bc5f1d5f3",
-      "bytes": 971288
-    },
-    {
       "path": "captures/qwen4-35b-q8/09-unity-game/gameplay.png",
       "sha256": "f0caf4a40f5f8e2d63803fe0b40d35b82ad2e097a3527d4df6be354564979447",
       "bytes": 683453
@@ -709,21 +800,6 @@
       "path": "pairs/07-threejs-game/title.jpg",
       "sha256": "8222752e21b2dae6b876aa03c0a7e6e75ad233c2da2e983814816391df92b640",
       "bytes": 118912
-    },
-    {
-      "path": "pairs/08-blender-interior/hero_wide.jpg",
-      "sha256": "22e9b685db06a17be87e9eb99bc0cf11f04558aee80ca4c8f0dacffe5694d097",
-      "bytes": 185646
-    },
-    {
-      "path": "pairs/08-blender-interior/plan_cutaway.jpg",
-      "sha256": "59700c9b7c0507e05dd61e88a84fdb529ce7cf03d5da670854dc0252baf56d2e",
-      "bytes": 198624
-    },
-    {
-      "path": "pairs/08-blender-interior/tea_closeup.jpg",
-      "sha256": "4a993ab93354352c0c41ec50b5b0767918d00212dbc13aa8322f7f62a586c329",
-      "bytes": 119579
     },
     {
       "path": "pairs/09-unity-game/gameplay.jpg",

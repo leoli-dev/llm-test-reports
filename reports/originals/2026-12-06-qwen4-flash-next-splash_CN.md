@@ -5,7 +5,7 @@
 **Qwen4-35B-A3B Q8_0 与 Qwen3.8-Flash-Next UD-IQ4_XS**\
 2026 年 12 月 6 日 · Apple M5 Max，128 GiB · macOS 27.2.1 · Splash 1.7.7 · Codex 编排与验收
 
-[项目源码（私有）](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722) · [独立 GitHub Pages 报告](https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/) · [归档来源和图像校验值](../../assets/2026-12-06-qwen4-flash-next-splash/evidence-manifest.json)
+[项目源码（私有）](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/c9c7686ad601ee152b51195a0cddf5956e053a92) · [独立 GitHub Pages 报告](https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/) · [归档来源和图像校验值](../../assets/2026-12-06-qwen4-flash-next-splash/evidence-manifest.json)
 
 推理与编排在同一台本机运行。实验时系统为 macOS 27.2.1（26B131），arm64。Splash 配置为 INT8 KV、FP32 状态和 96G Metal 预算，同一时间加载一个模型。测试时的电源配置和 harness 版本未记入最终报告。源码与原始评分、遥测证据链接需要原仓库访问权限。
 
@@ -13,7 +13,7 @@
 
 三方代码评审按基准任务等权汇总，Qwen4 为 **84.75 / 100**，Flash Next 为 **86.20 / 100**。Flash Next 高 **1.46** 分。
 
-画面对照收录 9 个可视交付的 48 组并排画面，每组附两张原图。
+画面对照收录 9 个可视交付的 53 组并排画面，每组附两张原图。
 
 原基准中 Qwen4 得 **750 / 900**，Flash Next 得 **734 / 900**。两边各赢 4 项，数学并列。Qwen4 在复杂网站、2D 动画、Three.js 场景和 Blender 室内设计上得分更高。Flash Next 在四语言算法、工具 SPA、Three.js 游戏和 Unity 游戏上领先。
 
@@ -33,7 +33,7 @@ Qwen4 的 9 项净用时为 **2 小时 45 分 08 秒**，Flash Next 为 **4 小�
 
 ## 2. 画面对照
 
-每组左侧为 Qwen4，右侧为 Flash Next。网页通过 Thorium 重新打开并截图。Blender 打开两份交付场景，并使用各自的生成脚本重渲染三个原有机位。Unity 画面来自两个 macOS 成品的第一关及标题页。并排图按比例缩放，每组附有两张原始 PNG。
+每组左侧为 Qwen4，右侧为 Flash Next。网页通过 Thorium 重新打开并截图。Blender 打开两份原始场景并重渲 8 组室内视角。Unity 画面来自两个 macOS 成品的第一关及标题页。并排图按比例缩放，每组附有两张原始 PNG。
 
 ### 03 Cron 工作台
 
@@ -311,25 +311,62 @@ Qwen4 的 9 项净用时为 **2 小时 45 分 08 秒**，Flash Next 为 **4 小�
 
 ### 08 Blender 室内场景
 
-**室内广角**
+在 Blender 中按 1920 × 1080 重渲了 8 组室内视角，沿用各自场景的灯光和材质。茶具近景分别对准各自的茶盘，其余 7 组使用相同机位。
 
-![08 Blender 室内场景 室内广角，左 Qwen4，右 Flash Next](../../assets/2026-12-06-qwen4-flash-next-splash/pairs/08-blender-interior/hero_wide.jpg)
+**西南角广角**
 
-[Qwen4 原图](../../assets/2026-12-06-qwen4-flash-next-splash/captures/qwen4-35b-q8/08-blender-interior/hero_wide.png) · [Flash Next 原图](../../assets/2026-12-06-qwen4-flash-next-splash/captures/qwen38-flash-next-iq4/08-blender-interior/hero_wide.png)
+![08 Blender 室内场景 · 西南角广角，左 Qwen4，右 Flash Next](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/01-southwest-wide.jpg)
 
-**茶桌近景**
+[Qwen4 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/01-southwest-wide.png) · [Flash Next 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/01-southwest-wide.png)
 
-![08 Blender 室内场景 茶桌近景，左 Qwen4，右 Flash Next](../../assets/2026-12-06-qwen4-flash-next-splash/pairs/08-blender-interior/tea_closeup.jpg)
+**从窗边回看沙发**
 
-[Qwen4 原图](../../assets/2026-12-06-qwen4-flash-next-splash/captures/qwen4-35b-q8/08-blender-interior/tea_closeup.png) · [Flash Next 原图](../../assets/2026-12-06-qwen4-flash-next-splash/captures/qwen38-flash-next-iq4/08-blender-interior/tea_closeup.png)
+![08 Blender 室内场景 · 从窗边回看沙发，左 Qwen4，右 Flash Next](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/02-window-reverse.jpg)
 
-**顶视剖切**
+[Qwen4 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/02-window-reverse.png) · [Flash Next 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/02-window-reverse.png)
 
-![08 Blender 室内场景 顶视剖切，左 Qwen4，右 Flash Next](../../assets/2026-12-06-qwen4-flash-next-splash/pairs/08-blender-interior/plan_cutaway.jpg)
+**东南角斜看会客区**
 
-[Qwen4 原图](../../assets/2026-12-06-qwen4-flash-next-splash/captures/qwen4-35b-q8/08-blender-interior/plan_cutaway.png) · [Flash Next 原图](../../assets/2026-12-06-qwen4-flash-next-splash/captures/qwen38-flash-next-iq4/08-blender-interior/plan_cutaway.png)
+![08 Blender 室内场景 · 东南角斜看会客区，左 Qwen4，右 Flash Next](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/03-southeast-diagonal.jpg)
 
-[Qwen4 场景打开日志](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen4-35b-q8/08-blender-interior/saved-scene.log) · [Flash Next 场景打开日志](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen38-flash-next-iq4/08-blender-interior/saved-scene.log)
+[Qwen4 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/03-southeast-diagonal.png) · [Flash Next 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/03-southeast-diagonal.png)
+
+**正看整面书墙**
+
+![08 Blender 室内场景 · 正看整面书墙，左 Qwen4，右 Flash Next](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/04-shelving-front.jpg)
+
+[Qwen4 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/04-shelving-front.png) · [Flash Next 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/04-shelving-front.png)
+
+**沙发视角看向窗户**
+
+![08 Blender 室内场景 · 沙发视角看向窗户，左 Qwen4，右 Flash Next](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/05-sofa-to-window.jpg)
+
+[Qwen4 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/05-sofa-to-window.png) · [Flash Next 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/05-sofa-to-window.png)
+
+**茶盘与茶具近景**
+
+![08 Blender 室内场景 · 茶盘与茶具近景，左 Qwen4，右 Flash Next](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/06-tea-closeup.jpg)
+
+[Qwen4 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/06-tea-closeup.png) · [Flash Next 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/06-tea-closeup.png)
+
+**室内高位俯看家具与地面**
+
+![08 Blender 室内场景 · 室内高位俯看家具与地面，左 Qwen4，右 Flash Next](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/07-raised-floor-view.jpg)
+
+[Qwen4 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/07-raised-floor-view.png) · [Flash Next 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/07-raised-floor-view.png)
+
+**低机位仰看吊灯与天花**
+
+![08 Blender 室内场景 · 低机位仰看吊灯与天花，左 Qwen4，右 Flash Next](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/pairs/08-pendant-upward.jpg)
+
+[Qwen4 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen4-35b-q8/08-pendant-upward.png) · [Flash Next 原图](../../assets/2026-12-06-qwen4-flash-next-splash/blender-multi-angle/qwen38-flash-next-iq4/08-pendant-upward.png)
+
+#### Blender 室内场景用户实测 · 2026-12-06
+
+用户对照了两份场景的室内成片，认为整体格局相近，Qwen4 在这项 Blender 测试中表现更好。
+
+- **Qwen4** 的打光效果更好，画面更干净、明亮。
+- **Flash Next** 的成片过暗，阳光从不合理的角度射入。部分物品摆放不合理，比如画框嵌进了书架，地板纹理也显得奇怪。
 
 ### 09 Unity 弹珠游戏
 
