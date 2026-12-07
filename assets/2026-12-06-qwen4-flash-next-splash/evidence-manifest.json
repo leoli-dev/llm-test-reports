@@ -3,19 +3,19 @@
   "source": {
     "repository": "https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next",
     "visibility": "private",
-    "commit": "c9c7686ad601ee152b51195a0cddf5956e053a92",
+    "commit": "b8638c4cdc25f3e9cdbc013fa55cdb11753d56d7",
     "report": "reports/FINAL_REPORT.md",
-    "sha256": "18b4bc66a0830a41e0a900f28095080dd384338ff4b73c844a80814c204c1c7b",
+    "sha256": "91dd0d54d945d8a983d28e7c9d42b3febd28808c3d564538d99bab3ee1fec9d5",
     "standalonePages": "https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/"
   },
   "editions": [
     {
       "path": "reports/originals/2026-12-06-qwen4-flash-next-splash.md",
-      "sha256": "5c216048e78c473350818e19d45de22562b56ddf0a9b109589cc2c5a17f5f688"
+      "sha256": "f3b25d6a9df48f58702297e0dc265e81c58fbff3f887bf5f597e02b02dcaf6fa"
     },
     {
       "path": "reports/originals/2026-12-06-qwen4-flash-next-splash_CN.md",
-      "sha256": "d76ffdec6c7ffd0bbce83eb9e4cb484285bbf77d33cddbaa01dc4a3d2423f00c"
+      "sha256": "2a2c9cd3c69e5533656822dbfd083feba27de8385eb454f38d6c6b210cf5e45d"
     }
   ],
   "transformations": [
@@ -23,7 +23,8 @@
     "Comparison and original capture bytes preserved. Evidence links point to the pinned original repository.",
     "Reader navigation replaces the source report's inline table of contents.",
     "Measured inference and benchmark scoring were not repeated.",
-    "The December 6 update replaces the Blender comparisons with eight newly rendered interior views and adds the user's review."
+    "The December 6 update replaces the Blender comparisons with eight newly rendered interior views and adds the user's review.",
+    "The conclusion combines the original benchmark, the three code reviews and the user's hands-on evaluation. The Unity screenshot is preserved byte for byte."
   ],
   "images": [
     {
@@ -820,6 +821,14 @@
       "path": "pairs/09-unity-game/title.jpg",
       "sha256": "eb9837295d0a8cbb7713215b887bb9bda83a4e525860a47ca41e4e48c2705eb4",
       "bytes": 74719
+    }
+  ],
+  "userEvidence": [
+    {
+      "path": "evidence/09-unity-game/qwen4-stage-2-overlay.png",
+      "sha256": "07831ffc956aae75171cf71fb7af84cc1777779a8daf3a019cb4a79b7c1d5019",
+      "bytes": 518015,
+      "description": "User-supplied Qwen4 Unity screenshot showing the Stage Clear overlay after stage 2 loaded."
     }
   ]
 }

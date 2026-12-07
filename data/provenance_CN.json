@@ -1716,20 +1716,21 @@
   },
   {
     "path": "reports/originals/2026-12-06-qwen4-flash-next-splash_CN.md",
-    "source": "https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/FINAL_REPORT.md",
-    "sourceSha256": "18b4bc66a0830a41e0a900f28095080dd384338ff4b73c844a80814c204c1c7b",
-    "publishedSha256": "d76ffdec6c7ffd0bbce83eb9e4cb484285bbf77d33cddbaa01dc4a3d2423f00c",
+    "source": "https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/b8638c4cdc25f3e9cdbc013fa55cdb11753d56d7/reports/FINAL_REPORT.md",
+    "sourceSha256": "91dd0d54d945d8a983d28e7c9d42b3febd28808c3d564538d99bab3ee1fec9d5",
+    "publishedSha256": "2a2c9cd3c69e5533656822dbfd083feba27de8385eb454f38d6c6b210cf5e45d",
     "changes": [
       "完整中英版",
       "文件迁移与固定提交证据链接",
       "原图及并排图字节保持一致",
-      "八组室内重渲图及用户实测"
+      "八组室内重渲图及用户实测",
+      "综合总结和用户 Unity 实测截图"
     ],
     "localization": {
       "date": "2026-12-06",
       "english": "reports/originals/2026-12-06-qwen4-flash-next-splash.md",
       "chinese": "reports/originals/2026-12-06-qwen4-flash-next-splash_CN.md",
-      "chineseSha256": "d76ffdec6c7ffd0bbce83eb9e4cb484285bbf77d33cddbaa01dc4a3d2423f00c",
+      "chineseSha256": "2a2c9cd3c69e5533656822dbfd083feba27de8385eb454f38d6c6b210cf5e45d",
       "translationModel": "Codex editorial translation",
       "review": "逐单元格核对数值、符号，逐项核对行内技术字面量、图像路径和图像哈希。"
     },

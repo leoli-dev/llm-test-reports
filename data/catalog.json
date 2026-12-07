@@ -2015,7 +2015,7 @@
         "url": "https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next",
         "name": "Qwen4 vs Flash Next on Splash",
         "demo": "https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/",
-        "commit": "c9c7686ad601ee152b51195a0cddf5956e053a92",
+        "commit": "b8638c4cdc25f3e9cdbc013fa55cdb11753d56d7",
         "sourceVisibility": "private"
       }
     }

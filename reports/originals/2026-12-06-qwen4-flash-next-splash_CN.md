@@ -5,7 +5,7 @@
 **Qwen4-35B-A3B Q8_0 与 Qwen3.8-Flash-Next UD-IQ4_XS**\
 2026 年 12 月 6 日 · Apple M5 Max，128 GiB · macOS 27.2.1 · Splash 1.7.7 · Codex 编排与验收
 
-[项目源码（私有）](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/c9c7686ad601ee152b51195a0cddf5956e053a92) · [独立 GitHub Pages 报告](https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/) · [归档来源和图像校验值](../../assets/2026-12-06-qwen4-flash-next-splash/evidence-manifest.json)
+[项目源码（私有）](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/b8638c4cdc25f3e9cdbc013fa55cdb11753d56d7) · [独立 GitHub Pages 报告](https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/) · [归档来源和图像校验值](../../assets/2026-12-06-qwen4-flash-next-splash/evidence-manifest.json)
 
 推理与编排在同一台本机运行。实验时系统为 macOS 27.2.1（26B131），arm64。Splash 配置为 INT8 KV、FP32 状态和 96G Metal 预算，同一时间加载一个模型。测试时的电源配置和 harness 版本未记入最终报告。源码与原始评分、遥测证据链接需要原仓库访问权限。
 
@@ -689,3 +689,34 @@ Qwen4 − Flash Next 为 **−8.78** 分，Flash Next 领先。
 | Flash Next | 0 | 986.99 / 986.99 | 68.51 / 68.51 | 1,424.07 / 1,424.07 |
 
 原基准每个模型每题运行一次，顺序为 Qwen4 在先。结果适用于表列机器、量化、上下文上限和任务配置。 [任务定义](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/tasks/README.md) · [原始记录](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs)
+
+## 6. 综合总结
+
+**Qwen4 在本轮拿到了更高的基准总分，也更快完成了整套任务。Flash Next 的代码评审均分更高，Unity 实玩也更完整。** 两款模型的优势落在不同任务上，峡谷驾驶尤其说明代码得分与实际可玩性需要分别判断。
+
+### 跑分和速度
+
+原基准 Qwen4 **750 / 900**，Flash Next **734 / 900**。两边各领先 4 项，数学同为 0 分。两份数学答卷都因 32,768 token 输出上限而留空，这一项无法区分解题能力。9 项净用时分别为 **2 小时 45 分 08 秒**和 **4 小时 24 分 49 秒**，Qwen4 少用 **37.6%**。加权生成速度为 **124.18 对 68.51 tok/s**，Splash Metal 峰值为 **88.40 对 95.02 GiB**。Flash Next 在四语言算法、复杂网站和天文图书馆 3 项触及墙钟限时，按当时落盘成果评分。
+
+### 三方代码评审
+
+按 8 个有代码的任务等权汇总，三位评审都给 Flash Next 更高的架构分和代码评审总均分。分差因评审而异。
+
+| 评审 | Qwen4 架构 | Flash Next 架构 | Qwen4 总均分 | Flash Next 总均分 |
+| --- | ---: | ---: | ---: | ---: |
+| Codex | 89.31 | 90.33 | 89.44 | 90.26 |
+| Claude Opus 5.5 medium | 82.44 | 84.50 | 82.82 | 83.18 |
+| Antigravity Neon high | 86.03 | 88.19 | 81.98 | 85.17 |
+| **三方均值** | **85.93** | **87.67** | **84.75** | **86.20** |
+
+Flash Next 的代码优势较集中在工具 SPA、峡谷驾驶和 Unity。Qwen4 在雨夜电车、天文图书馆和 Blender 的代码评审均领先。复杂网站也体现了评分口径的差异，Qwen4 的原基准分是 **94 对 86**，Flash Next 的代码均分略高，为 **86.56 对 84.67**。
+
+### 用户实测怎样影响判断
+
+- **雨夜电车**的优势分开。用户认为 Qwen4 的风雨更细致逼真，积水反光一般。Flash Next 的灯笼、建筑、倒影和车体更好，风雨效果明显偏弱。
+- **天文图书馆**中，用户更喜欢 Qwen4 的整体 UI，鼠标拖拽也正常，但所有 Vantage 按钮的镜头调度均有误。Flash Next 的机位按钮正常，首屏比例需要调整窗口才能恢复，鼠标无法拖拽。
+- **峡谷驾驶**的实玩结论与评分方向相反。Flash Next 的原基准为 **96 对 93**，代码均分为 **90.00 对 79.00**。用户实际试玩时，Qwen4 的体验基本完整，只有画面略简单和道具触碰判定偏差。Flash Next 画面稍复杂，但地面贴图和障碍物位置判定问题阻断了正常游玩。
+- **Blender 室内场景**的结果最一致。原基准、代码评审和用户观感都偏向 Qwen4。两边格局相近，用户认为 Qwen4 打光更好、画面更干净明亮。Flash Next 偏暗，阳光入射角不合理，画框嵌进书架，地板纹理也显得奇怪。
+- **Unity 弹珠游戏**中，原基准和代码评审均偏向 Flash Next，用户实玩也给它**及格**。它能正常换关，UI 覆盖和移动操控仍有问题。Qwen4 虽然在原基准拿到 **96 分**，点击 **Next Stage** 后第二关仍被 **Stage Clear!** 界面挡住，用户给出**不及格**。 [Qwen4 Unity 换关实测原图](../../assets/2026-12-06-qwen4-flash-next-splash/evidence/09-unity-game/qwen4-stage-2-overlay.png)
+
+本轮在这台 M5 Max 上，Qwen4 的优势是交付速度、原基准总分、峡谷驾驶的实玩完成度和 Blender 成片。Flash Next 在算法、工具 SPA 的代码评分及 Unity 换关体验上更有优势。各题各跑一次，Qwen4 先跑，两边量化和上下文配置不同。这些结论适用于本轮实测，尤其是两款游戏，人工通过与否取决于核心流程能否继续。

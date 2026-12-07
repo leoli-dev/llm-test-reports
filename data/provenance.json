@@ -1739,20 +1739,21 @@
   },
   {
     "path": "reports/originals/2026-12-06-qwen4-flash-next-splash.md",
-    "source": "https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/FINAL_REPORT.md",
-    "sourceSha256": "18b4bc66a0830a41e0a900f28095080dd384338ff4b73c844a80814c204c1c7b",
-    "publishedSha256": "5c216048e78c473350818e19d45de22562b56ddf0a9b109589cc2c5a17f5f688",
+    "source": "https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/b8638c4cdc25f3e9cdbc013fa55cdb11753d56d7/reports/FINAL_REPORT.md",
+    "sourceSha256": "91dd0d54d945d8a983d28e7c9d42b3febd28808c3d564538d99bab3ee1fec9d5",
+    "publishedSha256": "f3b25d6a9df48f58702297e0dc265e81c58fbff3f887bf5f597e02b02dcaf6fa",
     "changes": [
       "full bilingual editions",
       "relocated assets and pinned evidence links",
       "byte-identical original and side-by-side captures",
-      "eight new Blender angles and the user review"
+      "eight new Blender angles and the user review",
+      "overall conclusions and original Unity playtest screenshot"
     ],
     "localization": {
       "date": "2026-12-06",
       "english": "reports/originals/2026-12-06-qwen4-flash-next-splash.md",
       "chinese": "reports/originals/2026-12-06-qwen4-flash-next-splash_CN.md",
-      "chineseSha256": "d76ffdec6c7ffd0bbce83eb9e4cb484285bbf77d33cddbaa01dc4a3d2423f00c",
+      "chineseSha256": "2a2c9cd3c69e5533656822dbfd083feba27de8385eb454f38d6c6b210cf5e45d",
       "translationModel": "Codex editorial translation",
       "review": "Compared numeric table cells, signed values, inline technical literals, image paths and image hashes."
     },

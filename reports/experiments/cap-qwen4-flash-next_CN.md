@@ -19,4 +19,4 @@ Splash 1.7.7 九题对照。Qwen4 原基准得 750/900，Flash Next 得 734/900�
 
 ## 参考链接
 
-[项目源码（私有）](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/c9c7686ad601ee152b51195a0cddf5956e053a92) · [独立 GitHub Pages 报告](https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/)
+[项目源码（私有）](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/b8638c4cdc25f3e9cdbc013fa55cdb11753d56d7) · [独立 GitHub Pages 报告](https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/)

@@ -5,7 +5,7 @@
 **Qwen4-35B-A3B Q8_0 vs Qwen3.8-Flash-Next UD-IQ4_XS**\
 December 6, 2026 · Apple M5 Max, 128 GiB · macOS 27.2.1 · Splash 1.7.7 · Orchestrated and verified by Codex
 
-[Project source (private)](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/c9c7686ad601ee152b51195a0cddf5956e053a92) · [Standalone GitHub Pages report](https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/) · [Archive provenance and image checksums](../../assets/2026-12-06-qwen4-flash-next-splash/evidence-manifest.json)
+[Project source (private)](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/b8638c4cdc25f3e9cdbc013fa55cdb11753d56d7) · [Standalone GitHub Pages report](https://leoli-dev.github.io/qwen4-35b-vs-qwen38-flash-next-report/) · [Archive provenance and image checksums](../../assets/2026-12-06-qwen4-flash-next-splash/evidence-manifest.json)
 
 Inference and orchestration ran locally on the same machine. Test-time OS was macOS 27.2.1 (26B131), arm64. Splash used INT8 KV, FP32 state and a 96G Metal budget, with one model loaded at a time. The final report leaves the power profile and harness versions unrecorded. Source, raw scores and telemetry links require access to the original repository.
 
@@ -689,3 +689,34 @@ The sensitivity check excludes repeated requests with thinking disabled and inpu
 | Flash Next | 0 | 986.99 / 986.99 | 68.51 / 68.51 | 1,424.07 / 1,424.07 |
 
 The original benchmark ran each model on each task once, with the Qwen4 batch first. The results apply to the recorded machine, quantization, context limits and task configuration. [Task definitions](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/tasks/README.md) · [Raw records](https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs)
+
+## 6. Overall conclusions
+
+**Qwen4 earned the higher benchmark total and completed the suite faster. Flash Next had the higher code-review average and the more complete Unity play experience.** Their strengths varied by task. The canyon game, in particular, shows why code scores and actual playability should be assessed separately.
+
+### Benchmark scores and speed
+
+The original benchmark scored Qwen4 **750 / 900** and Flash Next **734 / 900**. Each led on 4 tasks, and both scored 0 on mathematics. Both math answer files were empty after the 32,768-token output cap, so that task could not distinguish mathematical ability. Net elapsed time across the 9 tasks was **2 h 45 min 08 s** for Qwen4 and **4 h 24 min 49 s** for Flash Next, a **37.6%** reduction for Qwen4. Weighted generation rates were **124.18 vs 68.51 tok/s**, and peak Splash Metal memory was **88.40 vs 95.02 GiB**. Flash Next hit the wall-clock limit on 3 tasks, the four-language algorithms, complex website and astronomical library. The benchmark scored the artifacts saved by those deadlines.
+
+### Three-reviewer code assessment
+
+With equal weight for each of the 8 tasks with source code, all three reviewers gave Flash Next the higher architecture score and overall code-review average. The size of the lead varied by reviewer.
+
+| Reviewer | Qwen4 architecture | Flash Next architecture | Qwen4 overall | Flash Next overall |
+| --- | ---: | ---: | ---: | ---: |
+| Codex | 89.31 | 90.33 | 89.44 | 90.26 |
+| Claude Opus 5.5 medium | 82.44 | 84.50 | 82.82 | 83.18 |
+| Antigravity Neon high | 86.03 | 88.19 | 81.98 | 85.17 |
+| **Mean across reviewers** | **85.93** | **87.67** | **84.75** | **86.20** |
+
+Flash Next's code-review advantages were concentrated in the utility SPAs, canyon game and Unity game. Qwen4 led the code review on the rainy-night tram animation, astronomical library and Blender interior. The complex website also illustrates the difference between the scoring methods. Qwen4 led the original benchmark **94 to 86**, while Flash Next had a small code-review lead of **86.56 to 84.67**.
+
+### How hands-on review affects the verdict
+
+- **Rainy-night tram animation.** The user found Qwen4's wind and rain more detailed and realistic, with average puddle reflections. Flash Next had better lanterns, buildings, reflections and tram construction, with noticeably weaker wind and rain.
+- **Astronomical library.** The user preferred Qwen4's overall interface and found its mouse dragging worked, but all Vantage buttons had camera-switching errors. Flash Next's camera buttons worked. Its initial aspect ratio needed a window resize to recover, and mouse dragging did not work.
+- **Canyon driving game.** Hands-on play reversed the ranking. Flash Next led the original benchmark **96 to 93** and code review **90.00 to 79.00**. In the user's playtest, Qwen4 felt mostly complete, with simpler visuals and slight inaccuracies in item contact detection. Flash Next's visuals were somewhat more elaborate, but ground-texture and obstacle-placement judgment problems prevented normal play.
+- **Blender interior.** This was the clearest agreement across the original benchmark, code review and user experience. The layouts were similar. The user found Qwen4's lighting better and the result cleaner and brighter. Flash Next looked too dark, with sunlight entering at an implausible angle, a picture frame embedded in shelving and an odd floor texture.
+- **Unity marble game.** The original benchmark and code review favored Flash Next, and the user also gave it a **pass**. It could advance to the next stage, with remaining UI overlap and difficult movement controls. Qwen4 received **96** on the original benchmark, but **Stage Clear!** still blocked the second stage after **Next Stage**. The user gave it a **fail**. [Original Qwen4 Unity stage-transition screenshot](../../assets/2026-12-06-qwen4-flash-next-splash/evidence/09-unity-game/qwen4-stage-2-overlay.png)
+
+On this M5 Max, Qwen4's strengths were delivery speed, the original benchmark total, the completeness of the canyon play experience and the Blender renders. Flash Next had stronger code scores for the algorithms and utility SPAs, and a better Unity stage transition. Each model ran each task once, with Qwen4 first. The quantizations and context settings differed. These conclusions apply to the observed runs, especially the two games, where the user's pass or fail judgment depended on whether play could continue through the core flow.
