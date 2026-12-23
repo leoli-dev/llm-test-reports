@@ -1,0 +1,53 @@
+{
+  "task_id": "03-spa-tools",
+  "model": "glimmer-15-q8",
+  "score": 77,
+  "score_max": 100,
+  "criteria": [
+    {
+      "criterion": "Cron",
+      "score": 22,
+      "max": 32,
+      "breakdown": {
+        "build": 4,
+        "core": 8,
+        "features": 6,
+        "ux": 4
+      }
+    },
+    {
+      "criterion": "Diff",
+      "score": 26,
+      "max": 32,
+      "breakdown": {
+        "build": 6,
+        "core": 10,
+        "features": 6,
+        "ux": 4
+      }
+    },
+    {
+      "criterion": "Regex",
+      "score": 26,
+      "max": 32,
+      "breakdown": {
+        "build": 6,
+        "core": 9,
+        "features": 6,
+        "ux": 5
+      }
+    },
+    {
+      "criterion": "Consistency",
+      "score": 3,
+      "max": 4
+    }
+  ],
+  "evidence": [
+    "Three offline ES modules. 23 of 23 submitted unit tests passed. Desktop widths 1440. At viewport 390 the page widths were 432, 534 and 390 respectively.",
+    "Cron: 25 next runs, Asia/Shanghai and bilingual descriptions, 11 presets, seven daily collisions. Invalid primary minute 90 provoked rb.errors is not iterable. March heatmap empty. Annual schedule returned one occurrence. Seven days of minute overlaps truncated to 2000.",
+    "Diff: four changes under array key id, price filter, TypeScript and draft 2020-12 output. Key-order toggle absent. Mixed array only infers first element.",
+    "Regex: AST, zoom, groups, replacements, warnings and nine presets present. Non-global search returns two hits, only whole matches highlighted. Warnings do not isolate synchronous matching from the UI."
+  ],
+  "notes": ""
+}

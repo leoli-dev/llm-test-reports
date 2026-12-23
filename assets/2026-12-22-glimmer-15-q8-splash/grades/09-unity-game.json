@@ -1,0 +1,42 @@
+{
+  "task_id": "09-unity-game",
+  "model": "glimmer-15-q8",
+  "score": 82,
+  "score_max": 100,
+  "criteria": [
+    {
+      "criterion": "Project and headless bootstrap",
+      "score": 20,
+      "max": 20
+    },
+    {
+      "criterion": "Arm64 build",
+      "score": 20,
+      "max": 20
+    },
+    {
+      "criterion": "Meaningful tests",
+      "score": 20,
+      "max": 20
+    },
+    {
+      "criterion": "Gameplay architecture",
+      "score": 12,
+      "max": 25
+    },
+    {
+      "criterion": "C# organization and material polish",
+      "score": 10,
+      "max": 15
+    }
+  ],
+  "evidence": [
+    "Unity 6000.6.12f1 and URP 17.6.0. Five bootstrap invocations including self-corrections after compiler errors. Final MainGame scene and three stage assets present. The scene is registered. The HUD and geometry are built at runtime.",
+    "Standalone macOS build succeeded with no C# errors. Deprecation warning CS0618. The executable is arm64 and was launched directly. A separate codesign verification flagged unsealed contents in the bundle root, which also contains unity-build.provenance.json. Signing is outside the rubric.",
+    "EditMode 5/5 and PlayMode 5/5 real XML test cases after repairs. Inspected assertions for scene registration, logic, audio, shards, the plate and gate, death and respawn. An earlier PlayMode run failed the last two gameplay checks. The final input smoke test only checks marble existence after injection. StartGame is called directly by tests.",
+    "Three stages, states, pause, sound synthesis and physics are present. Gameplay deductions include 10 points for the title blocker, consistent with the historical follow-up benchmark. Also deducted for the reversed opening view and unverified input behavior. Start was visible but clicks did not enter a stage. E orbited in Title. Both independent scene copies had a 220 by 50 Start button and no event system or input module. No keyboard start path was found.",
+    "Direct callback tests on copies reached StageClear, StageClear and Victory. Injected forward movement took the marble 0.32 m away from the goal because the initial view faces backwards. Injected jump lifted it 1.42 m. Direct pause froze the timer. No ordinary player completion is claimed.",
+    "GameRules and stage data are separated. Repeated material creation, static singletons, silent input catches, block geometry, a gray background and cramped title controls lower maintainability and polish. The first virtual-keyboard probe in batch mode did not move the marble. A separate test of the supplied injection API did. Neither diagnostic altered the submission."
+  ],
+  "notes": "Scored on the qualified empty-directory run. The interrupted trial, preflight checks, secondary scene tests and code reviews have no weight here."
+}

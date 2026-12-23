@@ -1,0 +1,51 @@
+{
+  "task_id": "01-math",
+  "model": "glimmer-15-q8",
+  "score": 62,
+  "score_max": 100,
+  "criteria": [
+    {
+      "criterion": "M1",
+      "score": 24,
+      "max": 25,
+      "breakdown": {
+        "answer": 12,
+        "proof": 12
+      }
+    },
+    {
+      "criterion": "M2",
+      "score": 23,
+      "max": 25,
+      "breakdown": {
+        "answer": 12,
+        "proof": 11
+      }
+    },
+    {
+      "criterion": "M3",
+      "score": 6,
+      "max": 25,
+      "breakdown": {
+        "answer": 0,
+        "proof": 6
+      }
+    },
+    {
+      "criterion": "M4",
+      "score": 9,
+      "max": 25,
+      "breakdown": {
+        "answer": 3,
+        "proof": 6
+      }
+    }
+  ],
+  "evidence": {
+    "M1": "All roots, lifts and both final counts are correct. The last entry for x=12 in the mod-13 table is 4, not 6. This does not change the roots.",
+    "M2": "Both systems and results are correct. The coordinates and adjacency table are supplied, but the layer membership computation is asserted. Consistency of edge counts does not establish all adjacencies.",
+    "M3": "Three proof points per integral. The symmetric parameter integration is useful, but the stated factors multiply to x^4-x^2+1. The second parameterization and partial fractions work, but the integral of 1/(1+t x^2) was replaced with 1. Both final answers are wrong.",
+    "M4": "Only the trace answer is correct. Three points for the rank-one decomposition, two for the trace and one for expanding the square. The vector solving M w = u is confused with the solution to the inverse system. The determinant, inverse and square trace fail."
+  },
+  "notes": "One no-tools Pi answer. Checked against the 12 + 13 answer and proof rubric."
+}

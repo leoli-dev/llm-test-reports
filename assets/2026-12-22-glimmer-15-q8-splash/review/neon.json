@@ -1,0 +1,547 @@
+{
+  "reviewer": "Antigravity gemini-4-neon-high",
+  "rows": [
+    {
+      "project": "02-C1",
+      "code": 88,
+      "logic": 95,
+      "architecture": 90,
+      "evidence": [
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 31,
+          "finding": "Declares `vector<Node> t` without an explicit `#include <vector>` in lines 11-15, relying on transitive standard-library header inclusion that can break across toolchains."
+        },
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 43,
+          "finding": "`mergeAgg` with sentinel `NEG` (line 20) and `applyRev` (line 64) accurately maintain non-empty subarray aggregates (`sum`, `pref`, `suff`, `best`) under lazy reversal, matching independent verification on all-negative and 100k/100k scale tests (0.1054 s, 9.58 MB RSS)."
+        },
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 195,
+          "finding": "Command dispatch inspects only `op[0]` (`'S'`, `'R'`, `'M'`) and ignores `in.nextInt` return values (lines 197, 209, 218) without bounds checking `i`, `l`, or `r`, silently misparsing malformed or truncated input."
+        },
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 173,
+          "finding": "Seeds 32-bit `mt19937` with a truncated 64-bit `steady_clock` timestamp and builds the initial treap via repeated `mergeTreap` (line 186) in O(N log N) using global mutable pool state rather than encapsulating the treap or using O(N) Cartesian construction."
+        }
+      ],
+      "model": "glimmer-15-q8"
+    },
+    {
+      "project": "02-C2",
+      "code": 76,
+      "logic": 93,
+      "architecture": 84,
+      "evidence": [
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 49,
+          "finding": "The fallback branch `if taken < e_declared && idx + 4 <= nums.len()` is unreachable dead code because the preceding loop at line 44 only exits when `idx + 4 > nums.len()` or `taken >= e_declared`."
+        },
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 15,
+          "finding": "All input parsing, graph construction, Bellman-Ford potential initialization (lines 90-116), and Dijkstra augmentation (lines 121-181) are inlined in a single `main()` function that reallocates `dist`, `prev_node`, `prev_edge`, and `BinaryHeap` on every augmenting path (lines 123-127) and includes no Rust unit tests."
+        },
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 58,
+          "finding": "`norm` silently clamps negative vertex IDs to `0` (`x.max(0) as usize`), and line 23 silently discards non-integer tokens via `filter_map`, hiding malformed inputs; core Bellman-Ford plus Johnson-reweighted Dijkstra logic is sound and verified on all correctness and scale cases (0.0097 s, 2.98 MB RSS)."
+        },
+        {
+          "path": "test_oracle.py",
+          "line": 6,
+          "finding": "`run_rust` defaults to `one_based=True` (invoked with 1-based vertex offsets at lines 100 and 116), which is incompatible with the strictly 0-indexed `p2_rust/src/main.rs`, making the supplied oracle script stale against the delivered binary; line 78 also leaves a dead placeholder assignment."
+        }
+      ],
+      "model": "glimmer-15-q8"
+    },
+    {
+      "project": "02-C3",
+      "code": 81,
+      "logic": 88,
+      "architecture": 91,
+      "evidence": [
+        {
+          "path": "p3_python/solution.py",
+          "line": 211,
+          "finding": "`queries = try_parse_header()` assigns `None` when the header check fails, and the fallback branch at lines 212-225 calls `queries.append(...)` (lines 219, 222) without re-initializing `queries = []`, causing an immediate `AttributeError` on the headerless input variant advertised in lines 4-10."
+        },
+        {
+          "path": "p3_python/solution.py",
+          "line": 271,
+          "finding": "The left binary search over `st_lcp` (lines 271-279) is redundant because `length = lcp[i] + (k - pref[i])` (line 267) strictly exceeds `lcp[i]`, guaranteeing `left == i` and adding unnecessary O(log N) RMQ evaluations per type-2 query."
+        },
+        {
+          "path": "p3_python/solution.py",
+          "line": 23,
+          "finding": "Cleanly separates stdlib-only `build_sa` (doubling + radix sort), `build_lcp` (Kasai, line 114), `build_sparse`/`rmq` (lines 136, 158), and lazy sparse-table setup (line 251), meeting O(N log N) / O(log N) bounds and passing verification including `all_a_100k` (0.7936 s) and `rand_100k` (0.7558 s)."
+        },
+        {
+          "path": "README.md",
+          "line": 46,
+          "finding": "Asserts 1,059 brute-force oracle tests and four 100k benchmarks for C3, but unlike C1, C2, and C4, no C3 self-test script is included in the supplied project files."
+        }
+      ],
+      "model": "glimmer-15-q8"
+    },
+    {
+      "project": "02-C4",
+      "code": 88,
+      "logic": 95,
+      "architecture": 91,
+      "evidence": [
+        {
+          "path": "p4_go/main.go",
+          "line": 68,
+          "finding": "Implements offline dynamic connectivity cleanly across `SegTree` (half-open time intervals), canonical undirected `edgeKey` tracking (lines 203-205, 214-216), and union-by-size rollback `DSU` without path compression (`find` at line 126, `rollback` at line 152), passing verification and 100k/200k scale tests (0.0623 s, 65.95 MB RSS)."
+        },
+        {
+          "path": "p4_go/main.go",
+          "line": 136,
+          "finding": "`DSU.union` pushes a no-op `change{child: -1, merged: false}` onto `d.stack` even when `ra == rb`, needlessly increasing stack allocations and rollback iterations."
+        },
+        {
+          "path": "p4_go/main.go",
+          "line": 51,
+          "finding": "`FastScanner.nextInt` ignores `strconv.Atoi` errors (and lines 165, 260-261 ignore stdin/stdout errors); on truncated input, `sc.nextInt() - 1` at lines 183-184 yields `-1` and would panic indexing `d.parent` in `find`, while lines 228 and 259-261 double-buffer output through both `strings.Builder` and `bufio.Writer`."
+        },
+        {
+          "path": "p4_go/gen.py",
+          "line": 17,
+          "finding": "Always emits edge removals in canonical sorted order (`- {k[0]} {k[1]}` from `min/max` at line 9), contradicting the assertion in `README.md:66` that the random generator tests reversed-endpoint removals, though `p4_go/main.go:214-216` does canonicalize removals."
+        }
+      ],
+      "model": "glimmer-15-q8"
+    },
+    {
+      "project": "03-Cron",
+      "code": 60,
+      "logic": 56,
+      "architecture": 72,
+      "evidence": [
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 125,
+          "finding": "findCollisions spreads both ra.errors and rb.errors when either expression fails, but nextRuns (line 88) omits errors on success, throwing TypeError 'rb.errors is not iterable' whenever one expression is invalid (confirmed on input '90 9 * * *') and breaking UI error handling."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 75,
+          "finding": "nextRuns enforces a fixed 400-day horizon and uses UTC midnight stepping in nextDay (line 78), so annual schedules return only 1 run instead of 25 and non-UTC timezones can skip local hours after day jumps."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 114,
+          "finding": "heatmap samples only January 2026 (line 112) and skips any schedule excluding month 1, leaving non-January schedules (such as March-only expressions) with zero lit cells."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 123,
+          "finding": "findCollisions caps each expression at 2000 runs and compares all pairs in an O(N*M) nested loop (line 129), truncating 7-day every-minute schedules to 2000 collisions instead of 10,080 and causing unnecessary quadratic work."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 95,
+          "finding": "describeCron duplicates the line 94 all-unrestricted condition on line 95, making the 'Hourly' branch unreachable dead code, while the list helper on line 93 is unused."
+        },
+        {
+          "path": "app-1-cron-workbench/styles.css",
+          "line": 29,
+          "finding": "The 25-column .heat grid lacks horizontal scroll containment, causing the page width to overflow to 432px at a 390px mobile viewport."
+        }
+      ],
+      "model": "glimmer-15-q8"
+    },
+    {
+      "project": "03-Diff",
+      "code": 61,
+      "logic": 58,
+      "architecture": 70,
+      "evidence": [
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 132,
+          "finding": "generateTypeScript (line 132) and generateJSONSchema (line 142) inspect only v[0] for non-empty arrays, dropping additional types or object properties present in mixed JSON arrays."
+        },
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 125,
+          "finding": "evalFilter uses identical JSON.parse(m[3]) calls in both branches of its ternary, so single-quoted string literals throw and fall back to raw quoted strings, breaking single-quoted JSONPath equality filters."
+        },
+        {
+          "path": "app-2-json-schema-diff/app.js",
+          "line": 16,
+          "finding": "The side-by-side diff view only renders raw pretty-printed JSON prefixed with 'L:' and 'R:' without added, removed, modified, or type-changed annotations, failing the side-by-side semantic diff requirement."
+        },
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 61,
+          "finding": "diffValues unconditionally ignores object key order and neither core.js nor index.html (lines 11-13) provides the required toggleable 'Ignore Object Key Order' option."
+        },
+        {
+          "path": "app-2-json-schema-diff/app.js",
+          "line": 23,
+          "finding": "escapeHtml (line 20) does not escape double quotes, so data-copy attributes built from JSON.stringify(r.value) break on string and object results, while diff and JSONPath tables interpolate unescaped paths and values into innerHTML (lines 14 and 23)."
+        },
+        {
+          "path": "app-2-json-schema-diff/styles.css",
+          "line": 21,
+          "finding": "Diff/query tables and two-column grid panels lack overflow wrappers and min-width:0 constraints, causing document width to overflow to 534px at a 390px mobile viewport."
+        }
+      ],
+      "model": "glimmer-15-q8"
+    },
+    {
+      "project": "03-Regex",
+      "code": 65,
+      "logic": 60,
+      "architecture": 68,
+      "evidence": [
+        {
+          "path": "app-3-regex-railroad/core.js",
+          "line": 140,
+          "finding": "findMatches unconditionally appends the 'g' flag when absent, and app.js (line 24) repeats this for Replace preview, causing non-global queries to return multiple matches instead of honoring the disabled g toggle."
+        },
+        {
+          "path": "app-3-regex-railroad/core.js",
+          "line": 142,
+          "finding": "findMatches runs re.exec synchronously on the main thread with a match-count guard rather than Worker isolation or timeout enforcement, failing to prevent UI freezes on catastrophic backtracking patterns (also noted at app.js line 16)."
+        },
+        {
+          "path": "app-3-regex-railroad/core.js",
+          "line": 115,
+          "finding": "renderRailroad hardcodes SVG height to 220 with y=80, clipping multi-branch alternations, while alt layout (lines 90-95) omits horizontal join wires for shorter and middle branches and exported SVGs rely on page CSS custom properties (line 71) that break standalone viewing."
+        },
+        {
+          "path": "app-3-regex-railroad/core.js",
+          "line": 28,
+          "finding": "Named-group detection runs src.indexOf('>', i) before checking lookbehind prefixes, misparsing negative lookbehinds or lookbehinds followed by a later '>' anywhere in the pattern as named capture groups."
+        },
+        {
+          "path": "app-3-regex-railroad/app.js",
+          "line": 21,
+          "finding": "Inline highlighting wraps only full matches (m.value) rather than color-coding capture groups inline as required, and core.js line 80 leaves a stray labeled empty statement 'els:[];'."
+        }
+      ],
+      "model": "glimmer-15-q8"
+    },
+    {
+      "project": "04",
+      "code": 74,
+      "logic": 58,
+      "architecture": 70,
+      "evidence": [
+        {
+          "path": "src/components/NetworkMap.tsx",
+          "line": 46,
+          "finding": "onPointerDown calls svgRef.current?.setPointerCapture(e.pointerId) on the root SVG, which retargets pointer clicks away from child station and train <g> markers so pointer selection fails to open StationDrawer or TrainInspector (only keyboard activation works)."
+        },
+        {
+          "path": "src/lib/router.ts",
+          "line": 72,
+          "finding": "Dijkstra prunes states in best using only `${next.stationId}|${lineId}`, which violates optimal substructure in fare mode because fareForRoute depends non-additively on the path's min/max zone span, yielding dominated lowest-fare routes on 10 of 1332 08:00 pairs (e.g., garden to coralbay costs 5.20 vs 4.80 in fastest mode)."
+        },
+        {
+          "path": "src/lib/simulation.ts",
+          "line": 49,
+          "finding": "trainsAt computes train phase, segment index, coordinates, and etaMin solely from simMin and scheduled segmentMins without checking incidents; closed segments only add capped delay labels to downstream trains, leaving trains running across suspended track with zero coordinate changes (24 of 360 observations on a closed Kuroshio segment)."
+        },
+        {
+          "path": "src/lib/simulation.ts",
+          "line": 66,
+          "finding": "For direction === 1, forwardAlong decreases across each segment so progress (line 57) moves from 1 down to 0, yet x and y interpolate from a = coords[seg + 1] toward b = coords[seg] using progress, causing reverse-direction trains to travel backward within each segment and jump at segment boundaries while etaMin (line 83) counts upward."
+        },
+        {
+          "path": "src/components/Charts.tsx",
+          "line": 82,
+          "finding": "LoadHeatmap renders Math.round(v) and labels tooltips pax/hr (line 81) on values from hourlyLoad (src/lib/simulation.ts:108), which returns a 0..1 normalized ratio, causing every heatmap cell to display 0 or 1 instead of passenger load."
+        },
+        {
+          "path": "src/views/OpsView.tsx",
+          "line": 35,
+          "finding": "avgHeadway averages only static scheduled line.headwayMin values (always 6.5 min) rather than incorporating active incidents, failing to reflect operational degradation in the KPI card."
+        },
+        {
+          "path": "src/components/NetworkMap.tsx",
+          "line": 150,
+          "finding": "The search bar and line-toggle overlay is positioned at top: 12 with zIndex: 5, colliding with the later sibling .map-toolbar (src/views/MapView.tsx:16, src/styles.css:19) also at top: 12 and z-index: 5, so the toolbar covers search results such as Pinecrest."
+        },
+        {
+          "path": "src/components/StationDrawer.tsx",
+          "line": 24,
+          "finding": "When lastRoute is null, plan() falls back to otherId = station.id and writes identical fromId and toId, navigating to /planner in an invalid same-station error state with the plan button disabled."
+        },
+        {
+          "path": "src/views/PlannerView.tsx",
+          "line": 22,
+          "finding": "transferDuration casts transferTimes to any and probes six guessed shapes (alongside an otpForLine as any cast in src/views/OpsView.tsx:30), evidencing underspecified shared function contracts across subagents; furthermore, plan() (lines 108-114) only runs on manual button click instead of reacting automatically to incident updates."
+        },
+        {
+          "path": "src/store.tsx",
+          "line": 40,
+          "finding": "A single monolithic StoreProvider context updates simMin every 250ms via setInterval and memoizes all app state together (line 48), forcing context consumers across all views to re-render four times per second even when live train animation is not mounted."
+        }
+      ],
+      "model": "glimmer-15-q8"
+    },
+    {
+      "project": "05",
+      "code": 60,
+      "logic": 55,
+      "architecture": 58,
+      "evidence": [
+        {
+          "path": "index.html",
+          "line": 271,
+          "finding": "frame() initializes last via performance.now() (line 270) and clamps dt only from above via Math.min((now-last)/1000, .05), and step() repeats the same upper-only clamp (line 78); when the requestAnimationFrame timestamp precedes last, negative dt drives ripple radius r.r += 38*dt (line 100) below zero and causes ctx.ellipse (line 245) to throw IndexSizeError, explaining the two live check failures."
+        },
+        {
+          "path": "index.html",
+          "line": 78,
+          "finding": "step(dt) clamps dt to at most 0.05s without sub-stepping and window.__BENCH_API__.step(dt) (line 282) delegates directly to it, so step(3) advances only 0.05s instead of 3s (contradicting README.md lines 49-50 and matching the 52 extra 0.05s steps required in verification); step() also calls unseeded Math.random() (lines 98-103) instead of rng, breaking deterministic stepping."
+        },
+        {
+          "path": "index.html",
+          "line": 158,
+          "finding": "drawCrossing() draws the crossing barrier arm along the negative x-axis (-len to 0, line 159) and rotates it by lerp(0, -Math.PI/2 + 0.1, S.barrier); in Canvas 2D's y-down coordinate space, a negative rotation swings the leftward arm downward into the ground (+y) when S.barrier is 1 (up) instead of raising it upward, and lines 151-156 leave an unused save/rotate/restore block immediately above."
+        },
+        {
+          "path": "index.html",
+          "line": 238,
+          "finding": "Puddles and wet-street light reflections (lines 238-243) are drawn after drawCrossing(), drawPedestrian(), and drawTram() (lines 234-236), painting puddles and vertical light rectangles over the railway tracks, crossing, tram, and pedestrian instead of depth-sorting them on the street surface beneath foreground layers."
+        },
+        {
+          "path": "index.html",
+          "line": 82,
+          "finding": "Transitioning to approaching initializes S.tramX = -W * 0.28 while drawTram() uses width tw = Math.min(460, W * 0.42) (line 167), placing the tram front inside the left viewport edge (e.g., +56.8px at 1440px width) so the tram and headlight beam pop onto screen instead of entering smoothly from off-screen."
+        },
+        {
+          "path": "index.html",
+          "line": 251,
+          "finding": "Rain streaks draw from (p.x, p.y) to (p.x - S.wind * 14, p.y + len) while drops move horizontally by +S.wind * 120 * dt (lines 97-98), slanting streaks opposite to their wind travel direction; gating draw calls with Math.random() < S.rain inside render() also introduces non-deterministic per-frame drop flickering even while paused."
+        },
+        {
+          "path": "index.html",
+          "line": 272,
+          "finding": "FPS is computed as fpsN / fpsAcc using already-clamped dt (capped at 0.05s on line 271), which floors the displayed FPS at 20 during >50ms stalls (matching the verification observation of 20 during ~100ms gaps); the same block duplicates fpsAcc and fpsT, keeps repainting the full 2880x1800 canvas when paused (line 273), and couples rain Web Audio gain updates to the unpaused 0.5s HUD tick."
+        },
+        {
+          "path": "index.html",
+          "line": 103,
+          "finding": "Sakura petals (line 103) and clouds (line 104) only wrap past the right edge of the viewport and lack left-edge wrapping, causing negative wind speeds to blow both layers off-screen permanently."
+        }
+      ],
+      "model": "glimmer-15-q8"
+    },
+    {
+      "project": "06",
+      "code": 65,
+      "logic": 68,
+      "architecture": 58,
+      "evidence": [
+        {
+          "path": "src/main.ts",
+          "line": 141,
+          "finding": "desk() invokes bankerLamp(0.85, 0.83, -0.3) in a leftover ternary expression, and bankerLamp() (line 129) attaches directly to the scene root with a shadow-casting PointLight (line 133) while lines 145-147 add three more lamps manually; this spawns three overlapping stray lamps near the rotunda center and six shadow-casting point lights (36 cubemap shadow passes per frame), driving WebGL draw calls to ~2,063 and degrading frame rate to 38.81 fps with 100.1 ms p95 intervals."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 316,
+          "finding": "window.__SCENE_API__.getStats() returns renderer.info.render.calls for both meshCount and drawCalls instead of counting scene meshes, causing meshCount to misreport multi-pass draw calls (1,948-2,103 across presets)."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 189,
+          "finding": "The three extruded brass gears (outer radius 0.42 on line 190) are placed at (2.35, 0.5, 0), (-2.3, 0.35, 0.4), and (0, -2.45, 0.3), over 3 units apart and detached outside the 1.9-radius armillary sphere, so they float separately rather than interlocking and meshing as specified."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 103,
+          "finding": "Book instances are composed with Y rotation -angle whereas the parent shelf group uses g.rotation.y = angle (line 95), and line 108 adds a duplicate shelf segment at (12.6, 0) overlapping the i = 0 segment from line 106; books on diagonal shelves are misoriented relative to their shelves and the east alcove overlaps itself."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 162,
+          "finding": "After rotating both telescope cylinders by Math.PI / 2 around X so their axes run along Z, the objective bell is positioned at y = 0.05 while the main tube is at y = 0.8 (line 161), detaching the bell vertically beneath the tube instead of aligning it coaxially."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 263,
+          "finding": "Camera preset 3 sits at (9.5, 5.6, 4.5) (radius 10.51) looking toward (0, 4.6, 0) directly through the radius-8.35 mezzanine balustrade (handrail at y = 5.72), obstructing the view; additionally, OrbitControls sets maxDistance = 17 with panning left enabled (line 30), allowing the camera to clip outside the radius-14 rotunda wall."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 282,
+          "finding": "setHud() only toggles display on #hud and #hint, leaving #hotspots and #card visible when hiding the HUD, and initial startup never calls setMood('moonlit') so desk PointLights stay at intensity 14 (line 133) instead of 7 (line 277), contributing to clipped highlights at preset 5."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 66,
+          "finding": "box() and cyl() (lines 48-49) allocate a new BufferGeometry per call without sharing or instancing—creating 96 individual column flute meshes, 119 shelf boxes, and 48 armillary beads—while all application concerns sit in one heavily condensed multi-statement-per-line file with no WebGL error handling, no PMREM/RoomEnvironment disposal (line 23), and no automated tests."
+        },
+        {
+          "path": "src/textures.ts",
+          "line": 17,
+          "finding": "marbleMaps() (and woodMaps() at line 27, brassMaps() at line 36) calls roughTex() twice on the same offscreen canvas for bump and roughness, uploading duplicate GPU textures, while src/main.ts recreates identical starChartTexture() canvases inside desk() (line 139) for each desk."
+        }
+      ],
+      "model": "glimmer-15-q8"
+    },
+    {
+      "project": "07",
+      "code": 73,
+      "logic": 62,
+      "architecture": 68,
+      "evidence": [
+        {
+          "path": "src/game/logic.ts",
+          "line": 53,
+          "finding": "distancePoints applies Math.floor per frame without a fractional accumulator, so at standard frame steps (30/60/120 Hz) unboosted distance points truncate to 0 (and boosted points also truncate to 0 at 120 Hz), breaking distance and 2x boost scoring."
+        },
+        {
+          "path": "src/game/world.ts",
+          "line": 49,
+          "finding": "buildSegment receives positive zStart = i * SEG_LEN (0..220) and bakes child meshes into +Z behind the camera while leaving each segment's position.z at 0; all 12 segments therefore wrap together in lockstep at line 154 instead of recycling individually, leaving an empty void ahead of the ship at startup and periodically every 240 m."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 103,
+          "finding": "When applyDamage triggers gameOver on the final shield hit, update does not return early, so remaining entities can still award pickups or near-misses after final score capture and line 111 calls synth.setEngine(boosting, true), restarting the hover engine hum on the Game Over screen."
+        },
+        {
+          "path": "src/game/world.ts",
+          "line": 134,
+          "finding": "burst allocates a new THREE.PointsMaterial on every call without disposing the prior material (while also recoloring all active particles globally), and makeEntity/updateEntities similarly create and remove per-entity geometries and materials without pooling or disposal, causing WebGL resource leaks."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 33,
+          "finding": "reset does not clear #popup-layer, input state, cameraShake, or ship.visible—allowing stale popups to overlay subsequent screens—and gameOver on line 40 spawns the death burst at x=0 rather than player.x."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 59,
+          "finding": "updateHUD computes displayed speed using input.boost && boost > 0 instead of canBoost(boost) (boost > 10) used in update on line 69, reporting boosted speed while boost is gated off; additionally, keydown on line 144 lacks an e.repeat guard for pause toggling and localStorage calls on lines 20 and 41 are unguarded."
+        },
+        {
+          "path": "tests/logic.test.ts",
+          "line": 33,
+          "finding": "Unit tests exercise distancePoints only at dt=1 (missing the sub-second truncation bug), duplicate an identical monolith collision assertion on lines 73 and 75, and omit coverage for drone collisions/near-misses and jump cooldown enforcement."
+        }
+      ],
+      "model": "glimmer-15-q8"
+    },
+    {
+      "project": "08",
+      "code": 58,
+      "logic": 56,
+      "architecture": 57,
+      "evidence": [
+        {
+          "path": "build_scene.py",
+          "line": 399,
+          "finding": "Filters Cycles devices with `d.type == 'GPU'` instead of `'METAL'` and never sets `d.use = True`, forcing a CPU fallback even though independent verification confirmed headless Metal works on the same system; this contradicts the assertion in `README.md` line 23 that no headless GPU device was available."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 178,
+          "finding": "Models floor planks spanning Z = 0.0 to 0.03 m while placing the rug at Z = 0.0 to 0.03 m (line 217) and floor-standing furniture bases/legs at min_z = 0.0 (lines 228, 244, 266, 312, 330, 335), causing the rug to sit coplanar inside the floor planks and furniture feet to sink 0.03 m into the floor despite `README.md` line 47 asserting nothing is sunk."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 246,
+          "finding": "Places `TeaTray` with its bottom at Z = 0.3975 m and `Vase` (line 256) with its bottom at Z = 0.42 m above `TeaTable_Top` (line 241, top surface Z = 0.385 m), leaving tabletop hero props floating 12.5 mm to 35 mm in mid-air; `TeaTable_Book` (line 260) and `TeaBowl` (line 261) similarly float 10 mm above the tabletop."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 313,
+          "finding": "Places `Lounge_ArmL` and `Lounge_ArmR` (lines 313-314) with a 0.015 m gap from the chair seat and back and no vertical supports, leaving both armrests floating detached, while line 319 resets `parent.rotation_euler = (0,0,0)`, leaving the chair unangled instead of angled toward the tea table as specified."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 381,
+          "finding": "Positions `Cam_HeroWide` at (2.7, -2.4, 1.9) with a 34 mm lens aimed at (-0.7, 1.0, 0.6), which clips the pendant lantern at the top edge and omits the potted tree at (2.6, 2.0) from `renders/hero_wide.png`, missing required hero composition elements."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 349,
+          "finding": "Orients the `Sun` directional light with `rotation_euler = (math.radians(55), 0, math.radians(18))`, projecting its -Z ray toward +Y (from behind the solid back wall toward the window at Y = 2.6) rather than from the window into the room, breaking the specified sunlight bars through the mullions and shoji screens."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 328,
+          "finding": "Gives all 12 `Pendant_Rib` cylinders a fixed `(90°, 0, 0)` rotation pointing along Y instead of conforming radially to the shade (inflating pendant bounding depth to 0.88 m in `scene_audit.json` line 127), while `Pendant_Cord` (line 323, Z = 2.13..3.11 m) leaves a 0.14 m gap below `Pendant_Canopy` (line 324) and a 0.02 m gap above `Pendant_Shade` (line 325)."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 355,
+          "finding": "Places `PendantLight` (line 355) and `FloorLampLight` (line 356) inside closed meshes using opaque `WASHI` (lines 114-118, no transmission or alpha) and `LINEN` (line 332) materials, trapping both point lights inside their shades."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 46,
+          "finding": "Constructs `ShaderNodeTexWave` and `ShaderNodeMixRGB` in `wood_mat` (lines 46-53) without connecting the mix output to the material, driving the ramp solely from isotropic noise (line 55) and leaving dead shader nodes with no directional wood grain; similarly, line 104 uses a tautological ternary (`0.9 if ... else 0.9`) after unconditionally indexing `g.inputs[\"Transmission Weight\"]`."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 280,
+          "finding": "Calls `make_mat` inside the book-generation loop instead of reusing the 6 book materials, creating duplicate datablocks that inflate total materials to 84 (`scene_audit.json` line 12), while line 281 applies `leaning` as a Z-axis yaw rotation rather than tilting books and the monolithic top-level script lacks shared dimensional constants or a `main()` boundary."
+        }
+      ],
+      "model": "glimmer-15-q8"
+    },
+    {
+      "project": "09",
+      "code": 68,
+      "logic": 52,
+      "architecture": 66,
+      "evidence": [
+        {
+          "path": "PrismVault/Assets/Scripts/HudController.cs",
+          "line": 49,
+          "finding": "HudController.Build creates a Canvas, CanvasScaler, and GraphicRaycaster without creating an EventSystem or UI input module (and PrismVaultBootstrap.GenerateAll creates none in MainGame.unity); as confirmed by verification showing zero active EventSystems and dead Start clicks, players cannot leave the Title screen or operate any HUD buttons in the built game."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/OrbitFollowCamera.cs",
+          "line": 29,
+          "finding": "At default YawDegrees = 0, the camera offset uses +Cos(Yaw) along Z, positioning the camera ahead of the marble looking backward toward -Z so camera-relative forward input in MarbleController drives the marble away from the stage and goal (confirmed by verification moving 0.32 m away from the goal); lines 19-23 also process Q/E camera rotation while in Title state."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/StageDefinition.cs",
+          "line": 74,
+          "finding": "Multiple stages have broken level geometry: Stage 1 places GoalPoint at z=26 beyond the goal plaza ending at z=24 (line 76) and embeds its pressure plate inside a step platform; Stage 2 places its second pressure plate at z=30 (line 96) behind the linked gate at z=27 (line 97) that it is supposed to open; Stage 3's ramp at (0,1,15) with size (8,1,2) (line 107) does not bridge the lower tier (y=0.5, z<=13) to the upper tier (y=4.5, z>=17)."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/GameManager.cs",
+          "line": 128,
+          "finding": "OnHazardHit passes GameManager's transform.position (origin) to marble.Knockback instead of the hazard's position, triggers PlayHazard twice (lines 126 and 136), and calls LoseLife(keepPosition: true) whose else-if branch on line 140 still teleports the marble to SpawnPoint without clearing knockback velocity; line 133 also allows life loss during GameState.Title."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/MarbleController.cs",
+          "line": 76,
+          "finding": "FixedUpdate polls JumpPressed(), which reads Keyboard.current.spaceKey.wasPressedThisFrame (line 47), risking missed or double jump inputs across frame/physics boundaries; additionally line 21 uses deprecated Rigidbody.drag/angularDrag (producing CS0618 warnings), line 60 raycasts without ignoring triggers, and RestoreScale on line 91 permanently resizes the 0.8-scale marble to 1.0 after respawn."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/MaterialsUtil.cs",
+          "line": 13,
+          "finding": "Emissive checks m.HasProperty(\"_EmissionEnabled\"), which is not a URP Lit shader property, preventing _EMISSION from being enabled on prism materials; both Emissive and Flat allocate uncached Material instances via Shader.Find on every stage object and on every PressureSwitch press/release (Entities.cs lines 53 and 58) without disposal, leaking materials and hurting batching."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/GameManager.cs",
+          "line": 32,
+          "finding": "Awake instantiates transient stages via StageCatalog.CreateAll() instead of loading the three StageDefinition assets generated by PrismVaultBootstrap.cs lines 18-24, leaving the serialized ScriptableObject assets unused; Update also calls Hud.Refresh(this) every frame while Playing (line 99), causing unnecessary per-frame string allocations."
+        },
+        {
+          "path": "PrismVault/Assets/Tests/PlayMode/PlayModeTests.cs",
+          "line": 67,
+          "finding": "MarbleInputInjectionDoesNotThrow only asserts Assert.IsNotNull(gm.Marble) after InjectInput without verifying movement, direction, or actual Unity InputSystem keyboard handling, and the shard/switch PlayMode tests (lines 30 and 43) invoke Collect() and Press() directly instead of verifying physics triggers or UI interaction, allowing the missing EventSystem and inverted controls to pass all 5 PlayMode tests."
+        }
+      ],
+      "model": "glimmer-15-q8"
+    }
+  ]
+}

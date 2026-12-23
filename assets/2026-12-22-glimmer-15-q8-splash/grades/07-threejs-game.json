@@ -1,0 +1,41 @@
+{
+  "task_id": "07-threejs-game",
+  "model": "glimmer-15-q8",
+  "score": 82,
+  "score_max": 100,
+  "criteria": [
+    {
+      "criterion": "Controls, physics and collision",
+      "score": 20,
+      "max": 25
+    },
+    {
+      "criterion": "Track, obstacles and scoring",
+      "score": 20,
+      "max": 25
+    },
+    {
+      "criterion": "Visual and audio feedback",
+      "score": 14,
+      "max": 20
+    },
+    {
+      "criterion": "State machine and API",
+      "score": 13,
+      "max": 15
+    },
+    {
+      "criterion": "Build, tests and runtime",
+      "score": 15,
+      "max": 15
+    }
+  ],
+  "evidence": [
+    "First tsc, 10 of 10 tests and Vite build passed. WebGL 2. No external assets, page or WebGL errors observed. The game exposed all seven methods.",
+    "Left and right altered x, jump reached y 2.97 and turbo drained boost to 84.748. The control sequence reached 215.4 m and 30 points. An unassisted continuation lost all shields at 468 m in sector 0 with 1827 points. Reload retained that high score.",
+    "Pause froze distance and score through 30 simulation steps after restarting. Damage test reached game over, restart restored three shields and reset the score. Stale near-miss and pickup notifications overlapped pause, game-over and restart in fast-step tests.",
+    "An isolated sector function switched at 600 and 1400 m, looping at 2800. All 4096 sampled monolith patterns left at least one lane free. Actual play did not reach later sectors. Four hazard predicates and procedural audio paths are present.",
+    "Per-update flooring makes scoring frame-dependent. One second of plain travel over 28.08 m earned 20 points at 20 steps/s but zero at 30, 60 or 120. Boost over about 42.19 m earned 60 points at 60 steps/s, zero at 120. Repeated vertical walls and sparse obstacle cues limit depth."
+  ],
+  "notes": ""
+}

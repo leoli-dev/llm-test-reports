@@ -1,0 +1,41 @@
+{
+  "task_id": "08-blender-interior",
+  "model": "glimmer-15-q8",
+  "score": 68,
+  "score_max": 100,
+  "criteria": [
+    {
+      "criterion": "Envelope and proportions",
+      "score": 20,
+      "max": 25
+    },
+    {
+      "criterion": "Furniture and props",
+      "score": 20,
+      "max": 30
+    },
+    {
+      "criterion": "Lighting, materials and composition",
+      "score": 16,
+      "max": 25
+    },
+    {
+      "criterion": "Floor contact and clipping",
+      "score": 3,
+      "max": 10
+    },
+    {
+      "criterion": "Reproducibility and deliverables",
+      "score": 9,
+      "max": 10
+    }
+  ],
+  "evidence": [
+    "All requested files present. Independent Blender 5.1.2 load found 297 objects, 289 meshes, 10884 base polygons, 84 materials, four lights and three named cameras. All three original images are nonblank and at the requested resolutions. Seed, empty factory startup, guarded PREETHAM and denoising are present.",
+    "Room envelope, 56 individual planks, four beams, baseboards and two shoji panels read clearly. The coffer is a dropped solid panel, the shelving spans half the side wall and the windows lack crisp bars of light on the rug.",
+    "All furniture groups are represented, but the chair faces straight ahead, the cups are capped solids, the foliage uses small floating ellipsoids and the pendant has horizontal rods. The tea close-up has readable depth of field. The main view loses most of the sofa, hides the tree and cuts off the pendant. The cutaway shows the layout and black seams around the rug. Surfaces lack photographic detail.",
+    "The ten submitted group bounds match the saved geometry within 0.03 mm. Plank tops are at 30 mm while furniture feet begin at zero. The tray and vase float 12.5 and 35 mm above the tabletop. Both chair arms are at least 15 mm from the nearest other chair part. The cord ends 130 mm below the coffer. Measured with evaluated bounding boxes.",
+    "Submitted CPU Cycles took 64.55, 30.06 and 13.85 s at 128, 128 and 64 samples. The GPU check tests for GPU instead of METAL. Eight independent Metal views at 32 samples verified the existing scene under a temporary camera. The saved file hash did not change."
+  ],
+  "notes": ""
+}

@@ -1,0 +1,41 @@
+{
+  "task_id": "05-web-2d-animation",
+  "model": "glimmer-15-q8",
+  "score": 70,
+  "score_max": 100,
+  "criteria": [
+    {
+      "criterion": "Composition and lighting",
+      "score": 21,
+      "max": 30
+    },
+    {
+      "criterion": "Tram choreography",
+      "score": 19,
+      "max": 25
+    },
+    {
+      "criterion": "Weather and reflections",
+      "score": 14,
+      "max": 20
+    },
+    {
+      "criterion": "HUD, API, motion and audio",
+      "score": 10,
+      "max": 15
+    },
+    {
+      "criterion": "Runtime, assets and code",
+      "score": 6,
+      "max": 10
+    }
+  ],
+  "evidence": [
+    "Offline Canvas, 2880 by 1800 backing surface at DPR 2, no external resources. Twilight palette, lanterns and train silhouette read clearly. Repeated flat fronts and sparse foreground detail weaken depth.",
+    "Warning, approach, crossing, clearing and idle all observed. The open gate extends below its pivot into the pavement. Passenger windows, wiper, spotlight and crossing lamps are implemented. The pedestrian is difficult to see during the first crossing.",
+    "Three rain arrays, puddle ripples, petals and vertical glow strips. Train reflection is a small rectangle. Scenery does not form a convincing inverted wet-street reflection.",
+    "All seven API entries, collapsing controls and offline rain and bell synthesis in source. Playback quality was not judged. step(3) stayed in warning. 52 further 0.05s steps were needed to enter approach. Pausing does not freeze randomized rain drawing.",
+    "The first live load raised a Canvas IndexSizeError for a negative ellipse radius. A separate live check reproduced it. The stepped capture load had no captured errors. Two animation-frame measurements were 52.11 and 33.76 callbacks/s, both with long gaps around 100 ms. The in-page indicator reported 20 in each window."
+  ],
+  "notes": ""
+}

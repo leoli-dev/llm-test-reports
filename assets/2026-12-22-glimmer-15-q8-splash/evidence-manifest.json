@@ -1,0 +1,830 @@
+{
+  "id": "CAP-GLIMMER-15-Q8",
+  "independent_audit": {
+    "files": 154,
+    "statistics_reconciled": 954,
+    "missing_samples_by_field": {
+      "05-web-2d-animation/metal_current_bytes": 1,
+      "05-web-2d-animation/metal_peak_bytes": 1,
+      "08-blender-interior/metal_current_bytes": 5,
+      "08-blender-interior/metal_peak_bytes": 5
+    },
+    "score": 701,
+    "seconds": 4219,
+    "requests": 363,
+    "samples": 3780,
+    "input": 8896172,
+    "cached": 8656384,
+    "output": 257463,
+    "prefill": 536.46,
+    "cold": 950.17,
+    "generation": 58.5,
+    "ttft": 1700.3
+  },
+  "baseline": "CAP-QWEN4-FLASH-NEXT",
+  "recorded": {
+    "seconds": 4219,
+    "samples": 3780,
+    "requests": 363,
+    "input": 8896172,
+    "cached": 8656384,
+    "output": 257463,
+    "prefill": 536.46,
+    "cold": 950.17,
+    "generation": 58.5,
+    "ttft": 1700.3,
+    "longest_input": 63214,
+    "pct_cached": 97.30459348133107,
+    "score": 701,
+    "nonmath": 639,
+    "start": "2026-12-22 22:13:44",
+    "end": "2026-12-23 04:00:50",
+    "ttft_cold": 5924.1849999999995,
+    "min_median": 1.11,
+    "max_median": 1.12,
+    "max_gap": 2.77,
+    "host": 93.76,
+    "metal": 47.94,
+    "swap": 8815.38,
+    "start_swap": 8815.38,
+    "end_swap": 8735.38
+  },
+  "filter_check": {
+    "seconds": 4219,
+    "samples": 3780,
+    "requests": 363,
+    "input": 8896172,
+    "cached": 8656384,
+    "output": 257463,
+    "prefill": 536.46,
+    "cold": 950.17,
+    "generation": 58.5,
+    "ttft": 1700.3
+  },
+  "images": [
+    {
+      "task": "03",
+      "path": "captures/03-spa-tools/app-1-cron-workbench/desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 155050,
+      "sha256": "eed09db9e829206010844374ddc50d7eaf6d4b7f20879156a7b30721cc1b3808",
+      "title": "Cron · Desktop",
+      "title_cn": "Cron · 桌面"
+    },
+    {
+      "task": "03",
+      "path": "captures/03-spa-tools/app-1-cron-workbench/desktop-interaction.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 144728,
+      "sha256": "d9cc7f60693cf47c2f3df2988d0a2a3c9151e47387ebfb06f5cd7ba45728e8a8",
+      "title": "Cron · Schedule and collisions",
+      "title_cn": "Cron · 调度与碰撞"
+    },
+    {
+      "task": "03",
+      "path": "captures/03-spa-tools/app-1-cron-workbench/desktop-alternate-theme.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 140972,
+      "sha256": "8fdeb15fe2de63c52ecfa9e034688f668d90ad25a6c5f60ce89274d7c02065c1",
+      "title": "Cron · Alternate theme",
+      "title_cn": "Cron · 另一主题"
+    },
+    {
+      "task": "03",
+      "path": "captures/03-spa-tools/app-1-cron-workbench/mobile.png",
+      "width": 432,
+      "height": 936,
+      "bytes": 77179,
+      "sha256": "6c0c3a99c77e7b3a41bc52e8d1273c6352da4ccbc380cc469631a2f6d09ea6ba",
+      "title": "Cron · Mobile at 390 px",
+      "title_cn": "Cron · 390 像素移动端"
+    },
+    {
+      "task": "03",
+      "path": "captures/03-spa-tools/app-2-json-schema-diff/desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 96551,
+      "sha256": "a0620aff07b2b5bb986da34d7a7c35ff49651c7783e18bf42b34a69359cc9f92",
+      "title": "JSON / YAML · Desktop",
+      "title_cn": "JSON / YAML · 桌面"
+    },
+    {
+      "task": "03",
+      "path": "captures/03-spa-tools/app-2-json-schema-diff/desktop-interaction.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 88208,
+      "sha256": "c805c3390593cd65735f809ecea3505952f538f5f8f54c34de9fcb806de37681",
+      "title": "JSON / YAML · Diff and JSONPath",
+      "title_cn": "JSON / YAML · 结构比较与查询"
+    },
+    {
+      "task": "03",
+      "path": "captures/03-spa-tools/app-2-json-schema-diff/desktop-alternate-theme.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 85160,
+      "sha256": "8ed267c1562f9db522f4a8f0e07cda0ba93f028fb8c46da1d2437c4ece0ee6a8",
+      "title": "JSON / YAML · Alternate theme",
+      "title_cn": "JSON / YAML · 另一主题"
+    },
+    {
+      "task": "03",
+      "path": "captures/03-spa-tools/app-2-json-schema-diff/mobile.png",
+      "width": 534,
+      "height": 1157,
+      "bytes": 69730,
+      "sha256": "c99e35c893c7c7553a92c7604d99981de5c41de6cd30bc4ec88f35fcac342aed",
+      "title": "JSON / YAML · Mobile at 390 px",
+      "title_cn": "JSON / YAML · 390 像素移动端"
+    },
+    {
+      "task": "03",
+      "path": "captures/03-spa-tools/app-3-regex-railroad/desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 112531,
+      "sha256": "9274328d99743a175eb6d569d77458e00b2c61327609eb77596c868edcbfa3c0",
+      "title": "Regex · Desktop",
+      "title_cn": "Regex · 桌面"
+    },
+    {
+      "task": "03",
+      "path": "captures/03-spa-tools/app-3-regex-railroad/desktop-interaction.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 127093,
+      "sha256": "e8cddf6bf89ecbe9585c0aafb795080a39d747189c509b49a7689525ee0161fa",
+      "title": "Regex · Groups, replacement and diagram",
+      "title_cn": "Regex · 捕获组、替换和语法图"
+    },
+    {
+      "task": "03",
+      "path": "captures/03-spa-tools/app-3-regex-railroad/desktop-alternate-theme.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 124089,
+      "sha256": "84a1b43beef4fa0dab7b028060c0d5ae1523a286d2aaaa7e01f5f0ca0b908f71",
+      "title": "Regex · Alternate theme",
+      "title_cn": "Regex · 另一主题"
+    },
+    {
+      "task": "03",
+      "path": "captures/03-spa-tools/app-3-regex-railroad/mobile.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 48031,
+      "sha256": "8bcf80b0cfce154d7aacf0f20e33c2e4c338f4abd9df809befec47d10e25a4af",
+      "title": "Regex · Mobile at 390 px",
+      "title_cn": "Regex · 390 像素移动端"
+    },
+    {
+      "task": "04",
+      "path": "captures/04-complex-web-orchestrated/map-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 218228,
+      "sha256": "a0278778a1b12ecefc12d5923a935523cf1fad368853418b710bb5c2cf13f905",
+      "title": "Network map · Desktop",
+      "title_cn": "线路图 · 桌面"
+    },
+    {
+      "task": "04",
+      "path": "captures/04-complex-web-orchestrated/stations-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 166657,
+      "sha256": "b52b2fe4ac0e3a9a779d43125188b6910dbeca5306583dc727eeb6348b46f921",
+      "title": "Station directory · Desktop",
+      "title_cn": "车站 · 桌面"
+    },
+    {
+      "task": "04",
+      "path": "captures/04-complex-web-orchestrated/planner-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 50013,
+      "sha256": "61dd0b87a44e3d9a100e30617d3957932d15792e7bd956a3a52965a9a2fd3392",
+      "title": "Journey planner · Desktop",
+      "title_cn": "行程规划 · 桌面"
+    },
+    {
+      "task": "04",
+      "path": "captures/04-complex-web-orchestrated/ops-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 95685,
+      "sha256": "9ec7f17518dbfc33a53438c7b3e4f5fb3b71653ece3f2eee7e4a8e26f2e04a1e",
+      "title": "Operations · Desktop",
+      "title_cn": "运营 · 桌面"
+    },
+    {
+      "task": "04",
+      "path": "captures/04-complex-web-orchestrated/map-mobile.png",
+      "width": 780,
+      "height": 1688,
+      "bytes": 152635,
+      "sha256": "4c6cc460ce0a85883a443ca1f7a00aa8c0ee17514e57091bb4fe7c549b8821d8",
+      "title": "Network map · Mobile",
+      "title_cn": "线路图 · 移动"
+    },
+    {
+      "task": "04",
+      "path": "captures/04-complex-web-orchestrated/stations-mobile.png",
+      "width": 780,
+      "height": 1688,
+      "bytes": 116575,
+      "sha256": "e1067b8c938d52df117622ff23a5766dc5b4baa64e2c0138030bc3af2a5fb809",
+      "title": "Station directory · Mobile",
+      "title_cn": "车站 · 移动"
+    },
+    {
+      "task": "04",
+      "path": "captures/04-complex-web-orchestrated/planner-mobile.png",
+      "width": 780,
+      "height": 1688,
+      "bytes": 96862,
+      "sha256": "d27125d498d0b5ccaffcc25858aec121a593ccc48fc11cbaf18440ddb3ef1e25",
+      "title": "Journey planner · Mobile",
+      "title_cn": "行程规划 · 移动"
+    },
+    {
+      "task": "04",
+      "path": "captures/04-complex-web-orchestrated/ops-mobile.png",
+      "width": 780,
+      "height": 1688,
+      "bytes": 121419,
+      "sha256": "5ee7fc5a7e427678ba7dcb7acd10a55bc621d0dd50d1d1575eb1791619bc9434",
+      "title": "Operations · Mobile",
+      "title_cn": "运营 · 移动"
+    },
+    {
+      "task": "04",
+      "path": "captures/04-complex-web-orchestrated/stations-alternate-theme.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 109424,
+      "sha256": "1685722ecb6abb72bbd3e2944c798418411a081422625285ced4a9cea47de084",
+      "title": "Stations in the alternate theme",
+      "title_cn": "车站切换主题"
+    },
+    {
+      "task": "04",
+      "path": "captures/04-complex-web-orchestrated/planner-before-incident.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 106995,
+      "sha256": "8085e60315ef72d8bb75fdc4ee8fabc171ee38ef8f9a2baec532aeae2a053d88",
+      "title": "Route before the incident",
+      "title_cn": "加入事件前的规划"
+    },
+    {
+      "task": "04",
+      "path": "captures/04-complex-web-orchestrated/ops-incident.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 111887,
+      "sha256": "a08d6e2abd632145f2553dd21d40cc49b30f7b06bad51c270d78e1c00d07fe34",
+      "title": "Incident in operations",
+      "title_cn": "运营面板中的突发事件"
+    },
+    {
+      "task": "04",
+      "path": "captures/04-complex-web-orchestrated/map-incident.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 238041,
+      "sha256": "8557508144721ca92c828e7b1b5a4ff53adcc1d780760231a1f15ef3da58436e",
+      "title": "Map after injection",
+      "title_cn": "事件加入后的地图"
+    },
+    {
+      "task": "04",
+      "path": "captures/04-complex-web-orchestrated/planner-after-incident.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 116512,
+      "sha256": "4151d48125a17a212f9128e4c5b9f13168745c77095faa093ab87078180ef97a",
+      "title": "Route after injection",
+      "title_cn": "事件加入后的规划"
+    },
+    {
+      "task": "05",
+      "path": "captures/05-web-2d-animation/golden-hour.png",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 1214621,
+      "sha256": "568b542d11e1256f749192f62b5895a02bb0e242fa3ed21e7f109a107a0ed75a",
+      "title": "Golden hour, light rain",
+      "title_cn": "日落小雨"
+    },
+    {
+      "task": "05",
+      "path": "captures/05-web-2d-animation/blue-hour-tram.png",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 1375951,
+      "sha256": "654bd181acbb86016e29d82f184cc67cdcbd3703b3f5b0a87827faf3cd6d532d",
+      "title": "Blue hour, tram crossing",
+      "title_cn": "蓝调时刻，电车经过"
+    },
+    {
+      "task": "05",
+      "path": "captures/05-web-2d-animation/midnight.png",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 1335815,
+      "sha256": "bc147735ad22109761e8da44161d721a6c9a00cd728619707349ecd01d931eb7",
+      "title": "Midnight downpour",
+      "title_cn": "午夜大雨"
+    },
+    {
+      "task": "05",
+      "path": "captures/05-web-2d-animation/midnight-hud-collapsed.png",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 1339938,
+      "sha256": "b18a33ce6406911b21a52403a6a91c0385fe817892755196c439bb772c1af111",
+      "title": "Midnight with controls collapsed",
+      "title_cn": "午夜，收起控制面板"
+    },
+    {
+      "task": "06",
+      "path": "captures/06-web-3d-scene/preset-1.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1003988,
+      "sha256": "455748621ee6b25459c651766ae94e216476914ec540e33ae60b1a281eb3e0de",
+      "title": "Rotunda",
+      "title_cn": "建筑全景"
+    },
+    {
+      "task": "06",
+      "path": "captures/06-web-3d-scene/preset-2.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1132630,
+      "sha256": "012e4e39ccf93e6d4f27ea6e8b701da86aa4a8b8309255779d54400e658bffcc",
+      "title": "Armillary sphere",
+      "title_cn": "天体仪近景"
+    },
+    {
+      "task": "06",
+      "path": "captures/06-web-3d-scene/preset-3.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1019930,
+      "sha256": "de9bfba565c586e1f5dd865b22bc8f1953e63e15e77f37eb39c409e5f9d010a3",
+      "title": "Mezzanine",
+      "title_cn": "夹层阳台"
+    },
+    {
+      "task": "06",
+      "path": "captures/06-web-3d-scene/preset-4.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 540197,
+      "sha256": "68670953d2db4e78b1c47e1ed8ccceb32e6302b68f3916dcd4408698ff89421d",
+      "title": "Dome and stars",
+      "title_cn": "穹顶和星空"
+    },
+    {
+      "task": "06",
+      "path": "captures/06-web-3d-scene/preset-5.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1112280,
+      "sha256": "bd2376c5203b0bd4899faf297b0ac1517849251edcaa491d0cd34f1ec35a5fb6",
+      "title": "Desk and telescope",
+      "title_cn": "书桌和望远镜"
+    },
+    {
+      "task": "06",
+      "path": "captures/06-web-3d-scene/warm-lighting.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1021890,
+      "sha256": "29565a7df07f31aaa13172f6be3357e17bbfe0cb7895e6ec0f43901772fb24fd",
+      "title": "Warm lighting",
+      "title_cn": "暖色灯光"
+    },
+    {
+      "task": "06",
+      "path": "captures/06-web-3d-scene/solar-lighting.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1020424,
+      "sha256": "473f872beee35702a2514e60561b0c5fb0dfcf885d66aba47ecb81e514fbb07b",
+      "title": "Solar flare lighting",
+      "title_cn": "太阳耀斑灯光"
+    },
+    {
+      "task": "07",
+      "path": "captures/07-threejs-game/title.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 412270,
+      "sha256": "2c7853ebca4e33d300c5eaaeff86bfb85f15b24e1e5653de1ab46e853203d8a3",
+      "title": "Title",
+      "title_cn": "标题"
+    },
+    {
+      "task": "07",
+      "path": "captures/07-threejs-game/gameplay.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 449726,
+      "sha256": "9e5485ff5ebebfc3de60e72239a2ca08b50a03af9a3813202335622e9affbcce",
+      "title": "Driving",
+      "title_cn": "驾驶中"
+    },
+    {
+      "task": "07",
+      "path": "captures/07-threejs-game/paused.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 342129,
+      "sha256": "24275ee86512db06e59517aec16073f528d2ba47b0a216399a46006371bc23b2",
+      "title": "Paused",
+      "title_cn": "暂停"
+    },
+    {
+      "task": "07",
+      "path": "captures/07-threejs-game/game-over.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 344751,
+      "sha256": "4fda8437d374bea7abba7687a8758dee3b35192360dc9f5da4985139cd592a2b",
+      "title": "Game over",
+      "title_cn": "游戏结束"
+    },
+    {
+      "task": "07",
+      "path": "captures/07-threejs-game/restart.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 482996,
+      "sha256": "64ae17c621f3559ce01854dc91b627eb8aca31a2c35ad7d0629ff5bf9a262481",
+      "title": "Restart",
+      "title_cn": "重新开始"
+    },
+    {
+      "task": "08",
+      "path": "captures/08-blender-interior/wide.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1999868,
+      "sha256": "641c4fcc6d27821207a92643a36af36539635347e2a1eb8ba7c95d449ee5ecb9",
+      "title": "Wide angle from the southwest",
+      "title_cn": "西南角广角"
+    },
+    {
+      "task": "08",
+      "path": "captures/08-blender-interior/from-window.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1962408,
+      "sha256": "76f848102aa4f286fe5f3eb794ff59eb3d90775c22a23f5a7a87fe8f06ff5dbd",
+      "title": "From the windows to the sofa",
+      "title_cn": "从窗边回看沙发"
+    },
+    {
+      "task": "08",
+      "path": "captures/08-blender-interior/southeast.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2055511,
+      "sha256": "ce70d2c89df727c94e0138e3720f1b7a56312ec8f7c794a307cd99318862508c",
+      "title": "Sitting area from the southeast",
+      "title_cn": "东南角斜看会客区"
+    },
+    {
+      "task": "08",
+      "path": "captures/08-blender-interior/book-wall.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1825288,
+      "sha256": "5c85259864041fe23a88d4f1fafe52776e4477eb43527358dab649d0c602e48a",
+      "title": "Book wall",
+      "title_cn": "正看整面书墙"
+    },
+    {
+      "task": "08",
+      "path": "captures/08-blender-interior/from-sofa.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1984343,
+      "sha256": "410d1b774948f88dde4993dac5132628e9400a90af1f355d46daf5f5576ab2af",
+      "title": "From the sofa to the windows",
+      "title_cn": "沙发视角看向窗户"
+    },
+    {
+      "task": "08",
+      "path": "captures/08-blender-interior/tea.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1907110,
+      "sha256": "68da066a7114e54b14389b7ed5c5d77b2696d0de61d065cf1ee520f38f108f73",
+      "title": "Tea tray and utensils",
+      "title_cn": "茶盘与茶具近景"
+    },
+    {
+      "task": "08",
+      "path": "captures/08-blender-interior/overhead.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2160812,
+      "sha256": "1a9910afea42e387f8b39af08e6bda16ce6af724a592bc5ed9ea1314956e4a01",
+      "title": "Furniture from above",
+      "title_cn": "室内高位俯看家具与地面"
+    },
+    {
+      "task": "08",
+      "path": "captures/08-blender-interior/ceiling.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1889161,
+      "sha256": "61e2566742aeb77b661e21a66dc96b3a0a2b5f3bb3adfa9da85f51f7dd79ea79",
+      "title": "Pendant and ceiling from below",
+      "title_cn": "低机位仰看吊灯与天花"
+    },
+    {
+      "task": "09",
+      "path": "captures/09-unity-game/focused-title.png",
+      "width": 1440,
+      "height": 964,
+      "bytes": 490725,
+      "sha256": "f1e01040946c685e6cbf6ebce4f68b49619517eedfd3e2832f95258fd2b19b3a",
+      "title": "Native player at the title",
+      "title_cn": "成品标题页"
+    },
+    {
+      "task": "09",
+      "path": "captures/09-unity-game/focused-click.png",
+      "width": 1440,
+      "height": 964,
+      "bytes": 489245,
+      "sha256": "3d14ae452395de7eec133ab7272aac3af3815e68a267ff1c8b2e00f1ac0fe9b8",
+      "title": "After clicking Start, still at title",
+      "title_cn": "点击 Start 后仍在标题页"
+    },
+    {
+      "task": "09",
+      "path": "captures/09-unity-game/focused-rotate.png",
+      "width": 1440,
+      "height": 964,
+      "bytes": 429217,
+      "sha256": "f7bffec9f7e643a5217d9f902d942449f85286f4b868bf44f533cf2cf8d962c9",
+      "title": "E rotates the camera behind the title",
+      "title_cn": "按 E 转动标题页后的镜头"
+    },
+    {
+      "task": "09",
+      "path": "captures/09-unity-game/focused-escape.png",
+      "width": 1440,
+      "height": 964,
+      "bytes": 428708,
+      "sha256": "8005273679c933367387b5323277c5878b53033437c66bac0bc83bf523a437f6",
+      "title": "Escape leaves the title visible",
+      "title_cn": "按 Esc 后仍未进入暂停页"
+    }
+  ],
+  "supplemental_images": [
+    {
+      "task": "07",
+      "path": "supplements/natural-game-over.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 337751,
+      "sha256": "d72cc49ec6bfe7bb796dcabe63fc46c4a2936e6cca6046144cf10f7537e63acd",
+      "title": "Original unassisted finish",
+      "title_cn": "首局自然结束"
+    },
+    {
+      "task": "08",
+      "path": "supplements/hero_wide.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2441328,
+      "sha256": "df0b39577bce84921885f72be67ed5b9b96d8faaca200d53ba9b8f03e8640141",
+      "title": "Submitted wide render",
+      "title_cn": "交付原图，广角"
+    },
+    {
+      "task": "08",
+      "path": "supplements/tea_closeup.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1099218,
+      "sha256": "49e7494e1d324b2cb36a7aa98fe8c7154cebecf2bb50d9783c5ee778f1c06317",
+      "title": "Submitted tea close-up",
+      "title_cn": "交付原图，茶具近景"
+    },
+    {
+      "task": "08",
+      "path": "supplements/plan_cutaway.png",
+      "width": 1280,
+      "height": 1280,
+      "bytes": 1739116,
+      "sha256": "20e7fc8ee93f3634fd47cb092cfd51ef1818ab90c06dbf793d6c0bd94851399a",
+      "title": "Submitted cutaway",
+      "title_cn": "交付原图，俯视剖面"
+    },
+    {
+      "task": "09",
+      "path": "supplements/unity-diagnostic-stage-1.png",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 483598,
+      "sha256": "2ae31fe3d74583ace0736398348c14ac78b8ce4211d862b6889d4a4546529d83",
+      "title": "Stage 1, default camera",
+      "title_cn": "第 1 关，默认镜头"
+    },
+    {
+      "task": "09",
+      "path": "supplements/unity-diagnostic-stage-2.png",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 281645,
+      "sha256": "b4db1d93529aa32ecffdc181d1e31be57f3f92d536e51304dd9d8d4dae36dc37",
+      "title": "Stage 2, default camera",
+      "title_cn": "第 2 关，默认镜头"
+    },
+    {
+      "task": "09",
+      "path": "supplements/unity-diagnostic-stage-3.png",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 450629,
+      "sha256": "80470748dcec1c2f3dd13989b7056ce0cb7080b4626caeb5f855aa6f07398858",
+      "title": "Stage 3, default camera",
+      "title_cn": "第 3 关，默认镜头"
+    },
+    {
+      "task": "09",
+      "path": "supplements/unity-direct-stage-1.png",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 286216,
+      "sha256": "ea1c25407b457c5c60f095403e46745368f968b79a1780f05016d41fb0ec6377",
+      "title": "Stage 1, rotated camera",
+      "title_cn": "第 1 关，旋转镜头"
+    },
+    {
+      "task": "09",
+      "path": "supplements/unity-direct-stage-2.png",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 227525,
+      "sha256": "ea1cbe2d469dd707bf8fbe815403c8a76d0f268176cca1064aa543e899a50408",
+      "title": "Stage 2, rotated camera",
+      "title_cn": "第 2 关，旋转镜头"
+    },
+    {
+      "task": "09",
+      "path": "supplements/unity-direct-stage-3.png",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 276784,
+      "sha256": "c7a63cb59b3aa53c0c1ee95361a15c5f67396b3ec4a3f4d9688973298e225ef4",
+      "title": "Stage 3, rotated camera",
+      "title_cn": "第 3 关，旋转镜头"
+    }
+  ],
+  "records": [
+    {
+      "path": "comparison.csv",
+      "bytes": 24762,
+      "sha256": "b60156828bcd939c130b874ca836c036cd6f617831eb65b15c38ddabb9ef3977"
+    },
+    {
+      "path": "grades/01-math.json",
+      "bytes": 1713,
+      "sha256": "678ee35ba79747c76c3070cac7054aac380266f9ba10b87f916a3060663e502c"
+    },
+    {
+      "path": "grades/02-coding.json",
+      "bytes": 1241,
+      "sha256": "b1f19271a11858f0f08eb0073430446a5577b8eb45a8e6dd005ce0f287a76ecc"
+    },
+    {
+      "path": "grades/03-spa-tools.json",
+      "bytes": 1588,
+      "sha256": "5a3bd72809eed47974f3a5ac8335256689ee66322a8c6d0996c70691571f4566"
+    },
+    {
+      "path": "grades/04-complex-web-orchestrated.json",
+      "bytes": 2037,
+      "sha256": "6519713e42da6f2ec4e944ad3204f0a5be59d1773ed54c7b2fd092db5d40a1e8"
+    },
+    {
+      "path": "grades/05-web-2d-animation.json",
+      "bytes": 1863,
+      "sha256": "7397164542d3684671890b59f35afa710db5ed44a710479602e58a9c6994c03a"
+    },
+    {
+      "path": "grades/06-web-3d-scene.json",
+      "bytes": 1612,
+      "sha256": "dba2d704bc2d41442d97946e0d4a747bedae87f240fcd1d12c92b89d5a28b260"
+    },
+    {
+      "path": "grades/07-threejs-game.json",
+      "bytes": 1849,
+      "sha256": "101672b3d5b9441811accf8b51be3dc8979eb8f281c7a0f4c3849187f232c7ef"
+    },
+    {
+      "path": "grades/08-blender-interior.json",
+      "bytes": 2215,
+      "sha256": "86cf85fa34aa7e7a02d1619989f98bc3c244af1f868fc882a55843f55cc736e5"
+    },
+    {
+      "path": "grades/09-unity-game.json",
+      "bytes": 2792,
+      "sha256": "eb6e8f024500904d3d697301c77bd7aadf9eaa52fc260455a9c0759397dc72f0"
+    },
+    {
+      "path": "performance.zip",
+      "bytes": 607115,
+      "sha256": "6d60bc12e1df8e5509f949c6f6d0f74d931a0284887a010a8c5d5e1d3e3eef3d"
+    },
+    {
+      "path": "review/codex.json",
+      "bytes": 14564,
+      "sha256": "d4f5b825aab39c1267c877639c8acdd7f17063f50559ca7a9556b302abe09338"
+    },
+    {
+      "path": "review/neon.json",
+      "bytes": 35561,
+      "sha256": "b0022253b730a4d4fe0eb038ad8e030fee01789c72186d5e9b20632c93b1d9f6"
+    },
+    {
+      "path": "review/paired-scores.json",
+      "bytes": 19163,
+      "sha256": "ef68f651b72fe0b8ecdb5aa30ee32856d272032c783b332cd2c76fb1a616ad1e"
+    },
+    {
+      "path": "review/project-scores.csv",
+      "bytes": 3712,
+      "sha256": "9b226c9a342497da8b5b4bddfa289957bac01bbbe827727e2063a510ee66565c"
+    },
+    {
+      "path": "summaries/01-math.json",
+      "bytes": 3610,
+      "sha256": "610806aa791c44058b0f53f682c0bb52ef0951d75625f3cb14b3f328f6dcff91"
+    },
+    {
+      "path": "summaries/02-coding.json",
+      "bytes": 3630,
+      "sha256": "ac229ca99f62133204bc4461692ce0c8be5505a9c7117ea1356289926dd442a2"
+    },
+    {
+      "path": "summaries/03-spa-tools.json",
+      "bytes": 3632,
+      "sha256": "e5c14ecb57adc0398f157a4c7faa6a4130ae3fd3bac640868e07fbfe2b243f41"
+    },
+    {
+      "path": "summaries/04-complex-web-orchestrated.json",
+      "bytes": 3617,
+      "sha256": "fb834ec9fea2e43db101bbc7b988fb7b2eb788060aacf8d94414bc331f5def6f"
+    },
+    {
+      "path": "summaries/05-web-2d-animation.json",
+      "bytes": 3640,
+      "sha256": "0e6cbe85575087326a4e22d5cf06ec0be3b52b48dc36c2fe575444349f08e81e"
+    },
+    {
+      "path": "summaries/06-web-3d-scene.json",
+      "bytes": 3625,
+      "sha256": "5e652fee7d2df1a8c6ed49a0ecc2d155bbd269e8553925c341e807d3df6a41c6"
+    },
+    {
+      "path": "summaries/07-threejs-game.json",
+      "bytes": 3641,
+      "sha256": "1503b7df52daee8d8f4b4177c9d53382608390c3c9b03f86222dbad4ae276678"
+    },
+    {
+      "path": "summaries/08-blender-interior.json",
+      "bytes": 3619,
+      "sha256": "2ab8c0becfd7f129e4bd8415afb386d7167acd66a7b43a7058dc621ee7587bec"
+    },
+    {
+      "path": "summaries/09-unity-game.json",
+      "bytes": 3637,
+      "sha256": "a6dd9e093358f0c88e8178ea632efee6f8853a6ce6b61220672390ceba8732a6"
+    },
+    {
+      "path": "traces.svg",
+      "bytes": 169255,
+      "sha256": "b2602a0b70f9e5701a8153c61c41d0450b91813eddfd6c6a0693109b9ab9271c"
+    },
+    {
+      "path": "traces_CN.svg",
+      "bytes": 169315,
+      "sha256": "961165ba804043ff2215ff317c09a9262914eab4ae59eaae670ff6014efa2b2e"
+    }
+  ]
+}

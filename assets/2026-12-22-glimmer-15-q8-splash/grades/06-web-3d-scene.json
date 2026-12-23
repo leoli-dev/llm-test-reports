@@ -1,0 +1,40 @@
+{
+  "task_id": "06-web-3d-scene",
+  "model": "glimmer-15-q8",
+  "score": 76,
+  "score_max": 100,
+  "criteria": [
+    {
+      "criterion": "Rotunda and architecture",
+      "score": 20,
+      "max": 25
+    },
+    {
+      "criterion": "Orrery",
+      "score": 22,
+      "max": 25
+    },
+    {
+      "criterion": "Lighting, sky, textures and bloom",
+      "score": 16,
+      "max": 25
+    },
+    {
+      "criterion": "Cameras, controls and API",
+      "score": 12,
+      "max": 15
+    },
+    {
+      "criterion": "Efficiency, errors and assets",
+      "score": 6,
+      "max": 10
+    }
+  ],
+  "evidence": [
+    "First independent tsc and production build succeeded. Vite warned about the 652.85 kB bundle. No external assets, uncaught page errors or WebGL errors observed.",
+    "Five camera presets and all three lighting modes worked. The close-up frames the brass rings and gears, but preset 3 is behind the railing, preset 4 crops the orrery and preset 5 clips highlights across the desk. Sparse wall panels and repeated shelves. Solar bloom washes out the center.",
+    "The moving orrery at 3x changed the recorded frames. Dragging reprojected markers. Seven callouts, a clickable detail panel, keyboard preset 4, hotspot and bloom toggles worked. Hiding the HUD left callout marks.",
+    "Reported 1948 to 2103 draws and 1074706 to 1111532 triangles across five views. meshCount duplicates drawCalls. Independent WebGL interception on a fresh load observed 2063 draws and 85 instanced draws per sampled frame. Uninstrumented preset 1 averaged 38.81 frame callbacks/s, p95 gap 100.1 ms."
+  ],
+  "notes": ""
+}

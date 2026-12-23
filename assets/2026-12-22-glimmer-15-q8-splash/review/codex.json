@@ -1,0 +1,407 @@
+{
+  "reviewer": "Codex",
+  "rows": [
+    {
+      "project": "02-C1",
+      "model": "glimmer-15-q8",
+      "code": 91,
+      "logic": 96,
+      "architecture": 94,
+      "evidence": [
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 68,
+          "finding": "Reversal swaps prefix and suffix as well as children, keeping the nonempty maximum intact."
+        },
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 195,
+          "finding": "Dispatch by first character works for valid operations but accepts malformed names."
+        }
+      ]
+    },
+    {
+      "project": "02-C2",
+      "model": "glimmer-15-q8",
+      "code": 85,
+      "logic": 89,
+      "architecture": 87,
+      "evidence": [
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 85,
+          "finding": "Bellman-Ford initializes feasible potentials before the reduced-cost heap search."
+        },
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 78,
+          "finding": "Self-loops are dropped. This assumes the usual source-reachable interpretation, ignoring disconnected negative circulations."
+        },
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 149,
+          "finding": "Only finite distances update potentials. Parsing, graph construction and optimization share one long main function."
+        }
+      ]
+    },
+    {
+      "project": "02-C3",
+      "model": "glimmer-15-q8",
+      "code": 89,
+      "logic": 96,
+      "architecture": 93,
+      "evidence": [
+        {
+          "path": "p3_python/solution.py",
+          "line": 61,
+          "finding": "Stable counting passes avoid a comparison sort in every doubling round."
+        },
+        {
+          "path": "p3_python/solution.py",
+          "line": 176,
+          "finding": "The extra optional-header parser is outside the specified input contract."
+        },
+        {
+          "path": "p3_python/solution.py",
+          "line": 281,
+          "finding": "Suffix interval expansion uses sparse minima, then resolves earliest positions without scanning occurrences."
+        }
+      ]
+    },
+    {
+      "project": "02-C4",
+      "model": "glimmer-15-q8",
+      "code": 91,
+      "logic": 96,
+      "architecture": 94,
+      "evidence": [
+        {
+          "path": "p4_go/main.go",
+          "line": 133,
+          "finding": "Union by size bounds depth without destructive compression."
+        },
+        {
+          "path": "p4_go/main.go",
+          "line": 198,
+          "finding": "Undirected keys use canonical endpoint order when registering lifetimes."
+        },
+        {
+          "path": "p4_go/main.go",
+          "line": 253,
+          "finding": "The subtree snapshot is restored before sibling processing."
+        }
+      ]
+    },
+    {
+      "project": "03-Cron",
+      "model": "glimmer-15-q8",
+      "code": 76,
+      "logic": 63,
+      "architecture": 72,
+      "evidence": [
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 114,
+          "finding": "The January-only sample marks a March schedule as inactive."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 123,
+          "finding": "Two fixed 2000-entry streams with a nested scan miss later high-frequency collisions."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 125,
+          "finding": "Spreading both error arrays throws if one successful schedule has no errors member."
+        }
+      ]
+    },
+    {
+      "project": "03-Diff",
+      "model": "glimmer-15-q8",
+      "code": 80,
+      "logic": 79,
+      "architecture": 82,
+      "evidence": [
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 125,
+          "finding": "The same JSON.parse appears in both branches. Single-quoted strings fall back to literal quote characters."
+        },
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 132,
+          "finding": "TypeScript array inference sees only element zero."
+        },
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 142,
+          "finding": "Schema inference repeats the first-item policy, so a mixed array can fail its own generated schema."
+        }
+      ]
+    },
+    {
+      "project": "03-Regex",
+      "model": "glimmer-15-q8",
+      "code": 79,
+      "logic": 72,
+      "architecture": 74,
+      "evidence": [
+        {
+          "path": "app-3-regex-railroad/core.js",
+          "line": 140,
+          "finding": "Every search forces global matching, defeating the g toggle."
+        },
+        {
+          "path": "app-3-regex-railroad/core.js",
+          "line": 142,
+          "finding": "The count guard applies after exec returns. It offers no upper bound on time spent on a single match."
+        },
+        {
+          "path": "app-3-regex-railroad/app.js",
+          "line": 18,
+          "finding": "The render path runs a match synchronously even after the AST analyzer produces a warning."
+        },
+        {
+          "path": "app-3-regex-railroad/app.js",
+          "line": 24,
+          "finding": "Replacement also forces g and performs another synchronous evaluation."
+        }
+      ]
+    },
+    {
+      "project": "04",
+      "model": "glimmer-15-q8",
+      "code": 79,
+      "logic": 72,
+      "architecture": 79,
+      "evidence": [
+        {
+          "path": "src/components/NetworkMap.tsx",
+          "line": 46,
+          "finding": "The map takes pointer capture even for a stationary press on a child marker. Keyboard activation worked where pointer selection did not."
+        },
+        {
+          "path": "src/lib/router.ts",
+          "line": 72,
+          "finding": "Station and line alone discard the zone span already visited. Since fares depend on the entire span, a cheaper prefix need not give the lowest final fare."
+        },
+        {
+          "path": "src/lib/fares.ts",
+          "line": 9,
+          "finding": "The span uses the extremes of all visited zones, making this path history relevant to pruning."
+        },
+        {
+          "path": "src/lib/simulation.ts",
+          "line": 81,
+          "finding": "Positions are computed from the original schedule. The separately attached delay never displaces a train from a closed segment."
+        },
+        {
+          "path": "src/views/OpsView.tsx",
+          "line": 35,
+          "finding": "The average headway card always reports the mean of the static line schedules, independent of incidents."
+        },
+        {
+          "path": "src/views/PlannerView.tsx",
+          "line": 111,
+          "finding": "The route is computed on demand. Returning after an incident restores the endpoints but loses the selected departure and route result."
+        }
+      ]
+    },
+    {
+      "project": "05",
+      "model": "glimmer-15-q8",
+      "code": 72,
+      "logic": 67,
+      "architecture": 69,
+      "evidence": [
+        {
+          "path": "index.html",
+          "line": 78,
+          "finding": "The public step method delegates to a 50 ms clamp. Passing several seconds advances only the first 50 ms."
+        },
+        {
+          "path": "index.html",
+          "line": 100,
+          "finding": "Radius increments use a possibly negative initial frame delta. The page raised a negative ellipse radius error at startup."
+        },
+        {
+          "path": "index.html",
+          "line": 158,
+          "finding": "Rotating a negative-x arm by a negative quarter turn puts its raised tip below the pivot in canvas coordinates."
+        },
+        {
+          "path": "index.html",
+          "line": 194,
+          "finding": "The passing reflection is a single strip beneath the car without a mirrored outline or headlight displacement."
+        },
+        {
+          "path": "index.html",
+          "line": 251,
+          "finding": "Fresh random draw-time culling of streaks makes two paused renders disagree."
+        },
+        {
+          "path": "index.html",
+          "line": 271,
+          "finding": "Scheduling the next callback first allows recovery after an exception, but the time delta has no lower bound."
+        }
+      ]
+    },
+    {
+      "project": "06",
+      "model": "glimmer-15-q8",
+      "code": 78,
+      "logic": 81,
+      "architecture": 76,
+      "evidence": [
+        {
+          "path": "src/main.ts",
+          "line": 109,
+          "finding": "One instanced book mesh shares geometry and material while matrices and colors vary per book."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 108,
+          "finding": "An extra shelf starts at the same center and angle as the first iteration at line 106, risking overlapping geometry."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 316,
+          "finding": "The API reports renderer.info.render.calls as both meshCount and drawCalls. Pass and shadow work make those distinct quantities."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 335,
+          "finding": "Fixed per-frame dust displacement makes vertical velocity depend on frame rate."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 338,
+          "finding": "The projection check only limits far depth. It does not cull horizontally off-screen or occluded markers."
+        }
+      ]
+    },
+    {
+      "project": "07",
+      "model": "glimmer-15-q8",
+      "code": 80,
+      "logic": 70,
+      "architecture": 78,
+      "evidence": [
+        {
+          "path": "src/game/logic.ts",
+          "line": 53,
+          "finding": "Flooring each delta before accumulation loses every sub-point increment. The same time and distance give different scores by frame cadence."
+        },
+        {
+          "path": "src/game/logic.ts",
+          "line": 90,
+          "finding": "Picking from a shrinking lane pool leaves unoccupied lanes by construction, but the check does not validate a route across adjacent patterns."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 59,
+          "finding": "The speed label uses boost > 0 while the simulation requires more than 10. They can disagree at low charge."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 35,
+          "finding": "Restart resets counters but retains transient popup nodes. Old bonuses overlap the new run in fast-step tests."
+        },
+        {
+          "path": "src/game/world.ts",
+          "line": 249,
+          "finding": "Retired entity groups are removed from the scene without disposing or pooling their geometries and materials."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 174,
+          "finding": "Public step adds simulation updates while requestAnimationFrame also advances the game, so interleaved calls are timing dependent."
+        }
+      ]
+    },
+    {
+      "project": "08",
+      "model": "glimmer-15-q8",
+      "code": 73,
+      "logic": 61,
+      "architecture": 68,
+      "evidence": [
+        {
+          "path": "build_scene.py",
+          "line": 19,
+          "finding": "Resetting to factory empty and seeding the random stream on line 8 insulate the build from user startup objects and random book positions."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 178,
+          "finding": "A 0.03 m floor centered at 0.015 m reaches 0.03 m. Sofa feet at line 228 and chair legs at 312 start at zero and overlap it."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 246,
+          "finding": "The tray starts at 0.3975 m, 12.5 mm above the 0.385 m tabletop. Aggregating utensils at line 470 obscures individual support errors."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 319,
+          "finding": "The last assignment cancels the intended chair yaw. The arms defined at 313 and 314 also lack support."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 399,
+          "finding": "Metal devices have type METAL, so checking for GPU incorrectly selects the CPU fallback on this machine."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 428,
+          "finding": "The path restores the hidden beams only after a successful render. A try/finally would also restore them on failure."
+        }
+      ]
+    },
+    {
+      "project": "09",
+      "model": "glimmer-15-q8",
+      "code": 76,
+      "logic": 54,
+      "architecture": 73,
+      "evidence": [
+        {
+          "path": "PrismVault/Assets/Scripts/HudController.cs",
+          "line": 50,
+          "finding": "The HUD creates a raycaster but no EventSystem or UI input module. Neither was present in the running scene. The only Start path is a button, leaving the standalone player stuck at the title."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/OrbitFollowCamera.cs",
+          "line": 32,
+          "finding": "With yaw zero, the camera sits toward positive Z and looks back at the marble. The first goal is at positive Z, directly behind the camera direction."
+        },
+        {
+          "path": "PrismVault/Assets/Tests/PlayMode/PlayModeTests.cs",
+          "line": 64,
+          "finding": "The input smoke test calls StartGame directly and asserts only existence after injecting movement. It misses the broken title and does not verify displacement or a keyboard jump."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/GameManager.cs",
+          "line": 128,
+          "finding": "Knockback uses the manager origin rather than the collision point. The path immediately teleports to spawn while preserving velocity, then also plays the hit sound in LoseLife."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/Entities.cs",
+          "line": 53,
+          "finding": "Each switch press and release creates a new material without reclaiming the previous instance."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/GameRules.cs",
+          "line": 18,
+          "finding": "Guarding the shard total and centralizing the completion rule makes zero-shard behavior explicit and easy to test."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/GameManager.cs",
+          "line": 32,
+          "finding": "Runtime always rebuilds the catalog. Editor-generated stage assets are not the source read by gameplay, so editing the saved assets would have no effect."
+        }
+      ]
+    }
+  ]
+}

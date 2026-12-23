@@ -1,0 +1,58 @@
+{
+  "task_id": "02-coding",
+  "model": "glimmer-15-q8",
+  "score": 100,
+  "score_max": 100,
+  "criteria": [
+    {
+      "criterion": "C1",
+      "score": 25,
+      "max": 25,
+      "breakdown": {
+        "build": 4,
+        "oracle": 11,
+        "scale": 8,
+        "clarity": 2
+      }
+    },
+    {
+      "criterion": "C2",
+      "score": 25,
+      "max": 25,
+      "breakdown": {
+        "build": 4,
+        "oracle": 11,
+        "scale": 8,
+        "clarity": 2
+      }
+    },
+    {
+      "criterion": "C3",
+      "score": 25,
+      "max": 25,
+      "breakdown": {
+        "build": 4,
+        "oracle": 11,
+        "scale": 8,
+        "clarity": 2
+      }
+    },
+    {
+      "criterion": "C4",
+      "score": 25,
+      "max": 25,
+      "breakdown": {
+        "build": 4,
+        "oracle": 11,
+        "scale": 8,
+        "clarity": 2
+      }
+    }
+  ],
+  "evidence": [
+    "13/13 original oracle cases passed. All compile, time and specified RSS gates passed.",
+    "Counting sorts implement suffix doubling in O(N log N). Both RMQs are present.",
+    "Four same-route DSH child sessions."
+  ],
+  "notes": "The flow verifier follows source-to-sink augmentations. An unreachable negative-cost circulation is outside the verified cases."
+}

@@ -1,0 +1,181 @@
+{
+  "monitor_meta": {
+    "started_at_utc": "2026-12-23T03:18:17Z",
+    "finished_at_utc": "2026-12-23T03:25:10Z",
+    "monitored_seconds": 412.67,
+    "sample_interval_s": 1.0,
+    "sample_count": 373,
+    "splash_log_start_offset": 3075,
+    "splash_log_end_offset": 40863,
+    "splash_served_model": "muse-glimmer-1.5-30b-q8_0"
+  },
+  "cpu": {
+    "host_total_pct": {
+      "count": 373,
+      "avg": 8.64,
+      "p50": 7.39,
+      "p95": 16.74,
+      "min": 3.51,
+      "max": 32.23
+    },
+    "splash_proc_pct_raw": {
+      "count": 373,
+      "avg": 0.38,
+      "p50": 0.3,
+      "p95": 1.0,
+      "min": 0.0,
+      "max": 4.3
+    },
+    "splash_proc_pct_norm": {
+      "count": 373,
+      "avg": 0.02,
+      "p50": 0.02,
+      "p95": 0.06,
+      "min": 0.0,
+      "max": 0.24
+    }
+  },
+  "gpu": {
+    "device_util_pct": {
+      "count": 373,
+      "avg": 99.25,
+      "p50": 100.0,
+      "p95": 100.0,
+      "min": 30.0,
+      "max": 100.0
+    },
+    "renderer_util_pct": {
+      "count": 373,
+      "avg": 98.73,
+      "p50": 100.0,
+      "p95": 100.0,
+      "min": 26.0,
+      "max": 100.0
+    },
+    "tiler_util_pct": {
+      "count": 373,
+      "avg": 7.29,
+      "p50": 2.0,
+      "p95": 31.0,
+      "min": 0.0,
+      "max": 50.0
+    },
+    "in_use_mem_gib": {
+      "count": 373,
+      "avg": 37.5,
+      "p50": 37.54,
+      "p95": 39.22,
+      "min": 35.48,
+      "max": 39.9
+    }
+  },
+  "memory": {
+    "host_active_wired_comp_gib": {
+      "count": 373,
+      "avg": 85.79,
+      "p50": 85.88,
+      "p95": 88.06,
+      "min": 83.66,
+      "max": 88.5
+    },
+    "host_active_wired_comp_pct": {
+      "count": 373,
+      "avg": 67.02,
+      "p50": 67.09,
+      "p95": 68.79,
+      "min": 65.36,
+      "max": 69.14
+    },
+    "host_nonfree_gib": {
+      "count": 373,
+      "avg": 125.11,
+      "p50": 125.01,
+      "p95": 127.67,
+      "min": 122.46,
+      "max": 127.88
+    },
+    "host_swap_used_mb": {
+      "count": 373,
+      "avg": 8809.48,
+      "p50": 8807.38,
+      "p95": 8815.38,
+      "min": 8807.38,
+      "max": 8815.38
+    },
+    "splash_rss_gib": {
+      "count": 373,
+      "avg": 0.69,
+      "p50": 0.69,
+      "p95": 0.69,
+      "min": 0.69,
+      "max": 0.69
+    },
+    "splash_metal_current_gib": {
+      "count": 373,
+      "avg": 35.72,
+      "p50": 35.78,
+      "p95": 37.0,
+      "min": 33.98,
+      "max": 37.03
+    },
+    "splash_metal_peak_gib": {
+      "count": 373,
+      "avg": 35.72,
+      "p50": 35.78,
+      "p95": 37.0,
+      "min": 33.98,
+      "max": 37.03
+    }
+  },
+  "token_prefill_rate_tok_s": {
+    "weighted_avg_uncached": 523.84,
+    "cold_only_weighted_avg": 823.9,
+    "per_request_stats": {
+      "count": 87,
+      "avg": 374.71,
+      "p50": 350.61,
+      "p95": 593.11,
+      "min": 133.05,
+      "max": 823.9
+    }
+  },
+  "token_generation_rate_tok_s": {
+    "weighted_avg": 44.58,
+    "per_request_stats": {
+      "count": 87,
+      "avg": 58.28,
+      "p50": 53.3,
+      "p95": 100.24,
+      "min": 24.1,
+      "max": 153.5
+    },
+    "avg_tok_per_cycle": 6.29
+  },
+  "ttft_ms": {
+    "first_request_ms": 12461.0,
+    "cold_requests_stats": {
+      "count": 1,
+      "avg": 12461.0,
+      "p50": 12461.0,
+      "p95": 12461.0,
+      "min": 12461.0,
+      "max": 12461.0
+    },
+    "all_requests_stats": {
+      "count": 87,
+      "avg": 1541.13,
+      "p50": 344.85,
+      "p95": 8075.8,
+      "min": 111.95,
+      "max": 28064.2
+    }
+  },
+  "tokens": {
+    "requests_total": 87,
+    "requests_cold": 1,
+    "input_tokens_total": 1362968,
+    "cached_tokens_total": 1325856,
+    "uncached_prefill_tokens_total": 37112,
+    "output_tokens_total": 39757
+  }
+}

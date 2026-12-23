@@ -1,0 +1,47 @@
+{
+  "task_id": "04-complex-web-orchestrated",
+  "model": "glimmer-15-q8",
+  "score": 84,
+  "score_max": 100,
+  "criteria": [
+    {
+      "criterion": "Orchestration",
+      "score": 20,
+      "max": 20
+    },
+    {
+      "criterion": "Build and tests",
+      "score": 15,
+      "max": 15
+    },
+    {
+      "criterion": "Map and trains",
+      "score": 14,
+      "max": 20
+    },
+    {
+      "criterion": "Routing",
+      "score": 11,
+      "max": 15
+    },
+    {
+      "criterion": "Operations",
+      "score": 11,
+      "max": 15
+    },
+    {
+      "criterion": "Directory, translation and design",
+      "score": 13,
+      "max": 15
+    }
+  ],
+  "evidence": [
+    "4 verified same-provider, same-model, medium-effort subagents, no override. Strict TypeScript, 24 of 24 Vitest tests and a production build succeeded on first independent verification.",
+    "4 lines, 37 unique stations, 6 transfer hubs. Desktop and touch layouts on all four views had no horizontal overflow or uncaught errors. Chinese, dark theme, station detail and hub filtering (37 to 6 to 1 via Chinese search) worked.",
+    "Pan, wheel, zoom, line visibility, simulation speed and keyboard detail activation worked. Direct pointer selection failed for the station and train probed. A toolbar intercepted the search result. Mobile map controls overlap.",
+    "All three criteria produced itineraries. At 08:00, 10 of 1332 ordered station pairs had a mode dominated by another displayed alternative. For Garden to Coral Bay the cheapest returned 5.20 instead of the 4.80 already offered by fastest.",
+    "Pinecrest to Lakemont suspension changed OTP from 100 to 95 percent, 13500 affected, one map overlay, and Westgate to Mangrove from 25 min to 41 min at the same 08:00 departure on manual replan. Headway stayed 6.5 min. Removing the incident restored KPIs.",
+    "A separate closure test on the first Kuroshio segment changed delay labels but not coordinates. Of 360 one-minute train observations, 24 still lay on the suspended segment."
+  ],
+  "notes": ""
+}
