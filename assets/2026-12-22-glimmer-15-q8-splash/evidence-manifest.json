@@ -819,12 +819,16 @@
     {
       "path": "traces.svg",
       "bytes": 169255,
-      "sha256": "b2602a0b70f9e5701a8153c61c41d0450b91813eddfd6c6a0693109b9ab9271c"
+      "sha256": "b2602a0b70f9e5701a8153c61c41d0450b91813eddfd6c6a0693109b9ab9271c",
+      "width": 1280,
+      "height": 986
     },
     {
       "path": "traces_CN.svg",
       "bytes": 169315,
-      "sha256": "961165ba804043ff2215ff317c09a9262914eab4ae59eaae670ff6014efa2b2e"
+      "sha256": "961165ba804043ff2215ff317c09a9262914eab4ae59eaae670ff6014efa2b2e",
+      "width": 1280,
+      "height": 986
     }
   ]
 }

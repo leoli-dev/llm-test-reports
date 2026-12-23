@@ -5,6 +5,26 @@ import sanitizeHtml from 'sanitize-html';
 const root=path.resolve(import.meta.dirname,'..');
 const catalogs=await Promise.all(['catalog.json','catalog_CN.json'].map(async file=>({file,...JSON.parse(await fs.readFile(path.join(root,'data',file),'utf8'))})));
 const documents=new Map(catalogs.flatMap(c=>c.documents.map(d=>[d.path,{id:d.id,locale:c.locale}])));
+// Reserve the measured aspect ratio before lazy images load. Otherwise a long
+// jump from the contents menu can land several sections before the target.
+const imageSizes=new Map();
+for(const dir of await fs.readdir(path.join(root,'assets'),{withFileTypes:true})){
+ if(!dir.isDirectory())continue;
+ const file=path.join(root,'assets',dir.name,'evidence-manifest.json');
+ const raw=await fs.readFile(file,'utf8').catch(error=>{
+  if(error.code!=='ENOENT')throw error;
+ });
+ if(!raw)continue;
+ const manifest=JSON.parse(raw);
+ for(const entries of [manifest.images,manifest.supplemental_images,manifest.records]){
+  if(!Array.isArray(entries))continue;
+  for(const {path:src,width,height} of entries){
+   if(typeof src==='string'&&[width,height].every(n=>Number.isSafeInteger(n)&&n>0)){
+    imageSizes.set('assets/'+dir.name+'/'+src,{width:String(width),height:String(height)});
+   }
+  }
+ }
+}
 export function renderMarkdown(markdown,sourcePath='reports/originals/report.md'){
  const locale=sourcePath.endsWith('_CN.md')?'cn':'en';
  const body=markdown.replace(/^---\n[\s\S]*?\n---\n/,'');
@@ -23,7 +43,11 @@ export function renderMarkdown(markdown,sourcePath='reports/originals/report.md'
   allowedSchemes:['http','https','mailto'],allowProtocolRelative:false,
   transformTags:{
    a:(name,attrs)=>({tagName:name,attribs:{...attrs,href:relocate(attrs.href),...(/^https?:/.test(attrs.href||'')?{rel:'noreferrer'}:{})}}),
-   img:(name,attrs)=>({tagName:name,attribs:{...attrs,src:relocate(attrs.src),loading:'lazy'}}),
+   img:(name,attrs)=>{
+    const src=relocate(attrs.src);
+    const size='width' in attrs||'height' in attrs?undefined:imageSizes.get(src);
+    return {tagName:name,attribs:{...size,...attrs,src,loading:'lazy'}};
+   },
    input:(name,attrs)=>({tagName:'input',attribs:{type:'checkbox',disabled:'disabled',...('checked' in attrs?{checked:'checked'}:{})}})
   }
  });
