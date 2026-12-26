@@ -1,0 +1,683 @@
+{
+  "rows": [
+    {
+      "project": "02-C1",
+      "code": 91,
+      "logic": 94,
+      "architecture": 92,
+      "evidence": [
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 54,
+          "finding": "The crossing subarray always includes the current node's value, preserving non-empty semantics even for entirely negative ranges. The independent all-negative test passed."
+        },
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 66,
+          "finding": "Lazy reversal swaps prefix and suffix aggregates immediately, preserving correct maximum-subarray information before propagation."
+        },
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 30,
+          "finding": "The fixed priority seed makes treap structure predictable. Recursive split and merge provide expected logarithmic performance but lack a worst-case logarithmic guarantee under adversarial reversals."
+        },
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 133,
+          "finding": "Preallocated node storage provides stable addresses and linear space. Independent scale verification measured 0.4227 seconds and 9.55 MB RSS."
+        },
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 142,
+          "finding": "All three public operations repeat the range isolation and reconstruction sequence, increasing maintenance duplication. No self-test implementation or README was supplied for review."
+        }
+      ]
+    },
+    {
+      "project": "02-C2",
+      "code": 92,
+      "logic": 82,
+      "architecture": 92,
+      "evidence": [
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 14,
+          "finding": "Self-loops receive explicitly paired reverse indices within the same adjacency list, preventing residual edge corruption."
+        },
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 53,
+          "finding": "Bellman-Ford considers only source-reachable vertices. The specification permits negative-cost cycles elsewhere, whose feasible circulations can reduce the total cost of a maximum flow."
+        },
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 122,
+          "finding": "Termination when the sink becomes unreachable leaves disconnected negative-cost circulations unused. For example, a unit zero-cost source-to-sink edge and an isolated unit-capacity negative self-loop yield a lower feasible cost than this implementation returns. The supplied verifier cases do not establish correctness for this case."
+        },
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 108,
+          "finding": "Johnson reduced costs and the subsequent reachable-vertex potential updates support heap-based shortest paths with negative original edge costs. All four independent correctness cases passed."
+        },
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 158,
+          "finding": "Cost multiplication and accumulation use i128, providing ample arithmetic safety. Independent scale verification measured 0.0106 seconds and 2.8 MB RSS."
+        },
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 166,
+          "finding": "Input reading and parsing rely on unwrap, so malformed or incomplete input causes a panic. No self-test implementation or README was supplied for review."
+        }
+      ]
+    },
+    {
+      "project": "02-C3",
+      "code": 90,
+      "logic": 98,
+      "architecture": 93,
+      "evidence": [
+        {
+          "path": "p3_python/solution.py",
+          "line": 56,
+          "finding": "Two stable counting sorts per doubling round order suffix rank pairs in linear time per round, meeting the required O(N log N) suffix-array construction bound."
+        },
+        {
+          "path": "p3_python/solution.py",
+          "line": 129,
+          "finding": "Subtracting each suffix's preceding LCP from its length counts exactly its newly introduced distinct substrings."
+        },
+        {
+          "path": "p3_python/solution.py",
+          "line": 153,
+          "finding": "Binary search over cumulative contributions identifies the correct suffix row and substring length without materializing the substring."
+        },
+        {
+          "path": "p3_python/solution.py",
+          "line": 158,
+          "finding": "The left boundary search is redundant because the selected length necessarily exceeds lcp[row]. It adds avoidable logarithmic work while preserving correctness and the required complexity."
+        },
+        {
+          "path": "p3_python/solution.py",
+          "line": 188,
+          "finding": "The suffix-array range minimum retrieves the earliest occurrence across matching suffixes. Independent verification passed all correctness cases and measured 0.6387 seconds on the 100000-character repetitive input."
+        },
+        {
+          "path": "p3_python/solution.py",
+          "line": 114,
+          "finding": "The main function combines preprocessing coordination, query resolution, repeated inline RMQ calculations and output formatting, limiting independent testability. No self-test implementation or README was supplied for review."
+        }
+      ]
+    },
+    {
+      "project": "02-C4",
+      "code": 91,
+      "logic": 99,
+      "architecture": 96,
+      "evidence": [
+        {
+          "path": "p4_go/main.go",
+          "line": 61,
+          "finding": "Find performs no path compression, and union uses component sizes, preserving rollback compatibility and logarithmic tree depth."
+        },
+        {
+          "path": "p4_go/main.go",
+          "line": 77,
+          "finding": "Only successful unions record history. Rollback restores parent links, previous root sizes and component counts, including when redundant edges occur."
+        },
+        {
+          "path": "p4_go/main.go",
+          "line": 171,
+          "finding": "Endpoint normalization makes reversed removal arguments equivalent, and closing intervals at i-1 correctly excludes the removal operation."
+        },
+        {
+          "path": "p4_go/main.go",
+          "line": 205,
+          "finding": "Two-pass interval placement uses contiguous edge storage with per-node offsets, reducing allocation overhead. Independent scale verification measured 0.0385 seconds and 28.05 MB RSS."
+        },
+        {
+          "path": "p4_go/main.go",
+          "line": 227,
+          "finding": "Each traversal node snapshots DSU history before applying its edges and restores it after processing descendants, preventing state leakage between time intervals. Both independent correctness cases passed."
+        },
+        {
+          "path": "p4_go/main.go",
+          "line": 134,
+          "finding": "The large solve function combines parsing, interval construction, storage allocation and traversal. The separate DSU remains well encapsulated, but no self-test implementation or README was supplied for review."
+        }
+      ]
+    },
+    {
+      "project": "03-Cron",
+      "code": 86,
+      "logic": 73,
+      "architecture": 76,
+      "evidence": [
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 195,
+          "finding": "Timezone resolution samples multiple UTC offsets and validates each candidate against its local calendar fields, accommodating daylight-saving gaps and repeated wall times."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 41,
+          "finding": "Sunday 7 is normalized to 0 before range validation, causing valid weekday ranges such as 1-7 to be rejected as descending."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 252,
+          "finding": "The scheduling loop stops at the emission limit or a 140-year horizon but never stops when the requested interval ends. Sparse seven-day collision checks can therefore perform decades of unnecessary synchronous calculations."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 402,
+          "finding": "Collision detection defaults to 1,200 runs per schedule. Independent verification confirmed truncation at 1,200 for an every-minute schedule, leaving most of the seven-day interval unchecked."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 420,
+          "finding": "Advancing both pointers after every tolerance match discards additional qualifying pairs when several executions fall within the same tolerance window."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 345,
+          "finding": "The description omits the seconds component when all 60 seconds are selected, so an every-second expression is described as running every minute."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 434,
+          "finding": "The quarterly preset advertises January, April, July and October but its expression omits April. The preset test checks syntactic validity without checking advertised scheduling behavior."
+        },
+        {
+          "path": "app-1-cron-workbench/core.test.js",
+          "line": 49,
+          "finding": "The timezone test checks concrete UTC timestamps for Shanghai and New York. Independent verification reports all nine tests passing and confirms 25 displayed executions."
+        }
+      ]
+    },
+    {
+      "project": "03-Diff",
+      "code": 85,
+      "logic": 74,
+      "architecture": 81,
+      "evidence": [
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 22,
+          "finding": "JSON validation converts source offsets into structured line and column errors, allowing the editor to identify malformed input precisely."
+        },
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 418,
+          "finding": "Keyed array matching converts identifiers to strings and stores one item per identifier. Duplicate identifiers overwrite earlier entries, and numeric 1 collides with string \"1\", potentially concealing structural changes."
+        },
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 423,
+          "finding": "Keyed diff paths serialize every identifier as a string. The verified numeric identifier produced a quoted string predicate, which cannot match that numeric identifier under the query engine's strict equality comparison."
+        },
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 614,
+          "finding": "Wildcard traversal constructs array paths through the object-property formatter, producing quoted numeric selectors such as $[\"0\"]. The query engine excludes arrays from property selection, so these copied paths cannot retrieve their original matches."
+        },
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 666,
+          "finding": "Array inference appends brackets to an unparenthesized union. Independent verification confirmed that a mixed array generated number | string | boolean[], which excludes the supplied array itself."
+        },
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 703,
+          "finding": "Schema merging treats an existing array of types as a single set member. Independent verification confirmed a nested type array for three heterogeneous elements, producing invalid Draft 2020-12 schema."
+        },
+        {
+          "path": "app-2-json-schema-diff/app.js",
+          "line": 213,
+          "finding": "Every debounced document edit reparses both documents and recomputes the diff, query and generated contract synchronously, repeating work for unchanged inputs and outputs."
+        },
+        {
+          "path": "app-2-json-schema-diff/core.test.js",
+          "line": 62,
+          "finding": "The JSONPath tests exercise the required selector families but assert returned values without checking whether returned paths are reusable. Independent verification reports all eight tests passing."
+        }
+      ]
+    },
+    {
+      "project": "03-Regex",
+      "code": 87,
+      "logic": 80,
+      "architecture": 89,
+      "evidence": [
+        {
+          "path": "app-3-regex-railroad/app.js",
+          "line": 157,
+          "finding": "Matching runs in a dedicated worker with an enforceable 1,800-millisecond termination timeout, keeping native regex execution separate from the UI thread."
+        },
+        {
+          "path": "app-3-regex-railroad/railroad.js",
+          "line": 132,
+          "finding": "SVG generation separates AST conversion, recursive layout and serialization. Independent browser verification confirmed an SVG was rendered, and the supplied tests separately exercise model construction and SVG output."
+        },
+        {
+          "path": "app-3-regex-railroad/core.js",
+          "line": 214,
+          "finding": "Loop metadata is enabled only for unbounded quantifiers. Bounded repetitions such as {2,4} receive a label but no repeat track, leaving the diagram incomplete for supported repetition syntax."
+        },
+        {
+          "path": "app-3-regex-railroad/core.js",
+          "line": 126,
+          "finding": "A closing bracket is recognized only after the first class item. This rejects valid JavaScript empty and negated-empty character classes, including [^], before the matcher can execute them."
+        },
+        {
+          "path": "app-3-regex-railroad/worker.js",
+          "line": 14,
+          "finding": "Capture names are inferred by finding the first named capture with an identical span. Nested captures sharing a span can receive the same name, and unmatched named captures lose their names."
+        },
+        {
+          "path": "app-3-regex-railroad/worker.js",
+          "line": 33,
+          "finding": "Global matching silently stops collecting results at 500 while replacement processes the entire string. The displayed count and highlights can therefore disagree with the replacement preview."
+        },
+        {
+          "path": "app-3-regex-railroad/app.js",
+          "line": 131,
+          "finding": "A legitimate empty replacement result is treated as missing output, so removing every matched character displays a placeholder instead of the actual empty preview."
+        },
+        {
+          "path": "app-3-regex-railroad/core.test.js",
+          "line": 21,
+          "finding": "The bounded-quantifier test explicitly accepts a quantified end anchor, which JavaScript RegExp rejects. All eight supplied tests passed, but this assertion demonstrates a mismatch between parser validation and native execution."
+        },
+        {
+          "path": "app-3-regex-railroad/worker.js",
+          "line": 38,
+          "finding": "Non-global execution collects only the first match. Independent browser verification confirmed one match with global mode disabled, two with it enabled, and corresponding replacement previews."
+        }
+      ]
+    },
+    {
+      "project": "04",
+      "code": 84,
+      "logic": 74,
+      "architecture": 78,
+      "evidence": [
+        {
+          "path": "src/domain/routing.ts",
+          "line": 440,
+          "finding": "The planner uses a binary heap and station-line search states with explicit transfer edges. Independent browser evidence confirms that a closure changes a 29-minute direct journey into a 59-minute alternative."
+        },
+        {
+          "path": "src/domain/routing.ts",
+          "line": 225,
+          "finding": "Lowest Fare compares unrounded fare scores and prioritizes transfer count before travel time. This violates the required time tie-break for equal payable fares."
+        },
+        {
+          "path": "src/domain/routing.test.ts",
+          "line": 103,
+          "finding": "The optimization test uses one station pair and non-strict comparisons, allowing identical results across all three modes to pass. Independent verification confirms all 25 tests passed, but this test does not establish distinct optimization behavior."
+        },
+        {
+          "path": "src/domain/simulation.ts",
+          "line": 340,
+          "finding": "System metrics calculate train snapshots at 05:00 regardless of the simulation clock, so the active-train KPI can disagree with the live map."
+        },
+        {
+          "path": "src/domain/simulation.ts",
+          "line": 351,
+          "finding": "Average headway is calculated exclusively from scheduled line intervals. The independent incident probe confirms it remained at 6.5 minutes after a closure."
+        },
+        {
+          "path": "src/domain/simulation.ts",
+          "line": 309,
+          "finding": "Every station and direction uses the same line-wide departure calculation without station travel-time offsets, producing schedules inconsistent with train movement."
+        },
+        {
+          "path": "src/views/MapView.tsx",
+          "line": 133,
+          "finding": "Route highlighting invokes a separate topology-only search using endpoints. It ignores the planner's optimization criterion, departure time and incidents, so highlighted tracks can include a suspended segment."
+        },
+        {
+          "path": "src/views/StationsView.tsx",
+          "line": 188,
+          "finding": "Timetable previews use a fixed 08:32 baseline and twice the scheduled headway, independently of the shared clock and incident state. Browser evidence shows different departures for Kuroshio West in the directory and map."
+        },
+        {
+          "path": "src/views/MapView.tsx",
+          "line": 627,
+          "finding": "The playback button remains English regardless of language selection. Other map controls and inspector labels are similarly hardcoded, leaving bilingual switching incomplete."
+        },
+        {
+          "path": "src/views/OpsView.tsx",
+          "line": 18,
+          "finding": "The passenger heatmap samples nine two-hour intervals rather than the required hourly loads."
+        },
+        {
+          "path": "src/state/AppState.tsx",
+          "line": 69,
+          "finding": "A single context combines the frequently changing simulation clock with preferences, incidents and selections. Every clock tick invalidates all context consumers, including views that do not use simulation time."
+        },
+        {
+          "path": "src/domain/simulation.ts",
+          "line": 215,
+          "finding": "Each train snapshot replays movement from service opening through the current clock time, repeatedly looking up segments. Computation grows throughout the service day and is repeated by the map and operations views."
+        },
+        {
+          "path": "src/views/OpsView.tsx",
+          "line": 189,
+          "finding": "The entire incident list, localized content, status badges and action handlers occupy one long JSX line, making review, debugging and maintenance unnecessarily difficult."
+        },
+        {
+          "path": "src/domain/network.test.ts",
+          "line": 43,
+          "finding": "Dataset tests validate segment-array alignment, positive travel times and distances, station membership and line colors, providing meaningful protection against inconsistent network data."
+        }
+      ]
+    },
+    {
+      "project": "05",
+      "code": 83,
+      "logic": 78,
+      "architecture": 75,
+      "evidence": [
+        {
+          "path": "src/scene.js",
+          "line": 335,
+          "finding": "The phase controller carries excess elapsed time across state transitions. Independent probes confirmed the warning, tram crossing, gate raising, pedestrian and calm sequence."
+        },
+        {
+          "path": "src/scene.js",
+          "line": 413,
+          "finding": "Public stepping validates elapsed time and advances in bounded 50-millisecond slices, supporting reproducible simulation advancement from a given state."
+        },
+        {
+          "path": "src/scene.js",
+          "line": 1244,
+          "finding": "Rain rendering selects a prefix of particles grouped by depth at line 212. At the default intensity of 0.58, only 289 particles render, excluding the entire nearest depth plane. Zero intensity also removes drizzle completely."
+        },
+        {
+          "path": "src/scene.js",
+          "line": 849,
+          "finding": "The red reflection selects x=1208 when blink is zero, while the corresponding illuminated signal at lines 1163–1164 is the left lamp near x=1167. The reflection alternates opposite to its source."
+        },
+        {
+          "path": "src/scene.js",
+          "line": 1101,
+          "finding": "The pedestrian follows a nearly horizontal path around y=833, remaining on the foreground side of both rails throughout the crossing phase. The verified phase transition therefore does not establish that the pedestrian actually crosses the tracks."
+        },
+        {
+          "path": "style.css",
+          "line": 128,
+          "finding": "Collapsing the HUD leaves the Studio toggle visible at 45% opacity, preventing the requested completely frameless artwork despite the verified aria-expanded change."
+        },
+        {
+          "path": "src/main.js",
+          "line": 167,
+          "finding": "The animation loop redraws the entire scene on every callback, including while paused. Independent measurement recorded approximately 33.76 callbacks per second at 2880×1800 backing resolution, below the requested 60 FPS."
+        },
+        {
+          "path": "src/scene.js",
+          "line": 453,
+          "finding": "The explicit rendering order makes layer composition easy to inspect, but every frame reconstructs the buildings, mountains, tracks and other largely static geometry. Simulation, world construction and rendering also share a single 1,289-line class."
+        },
+        {
+          "path": "src/audio.js",
+          "line": 20,
+          "finding": "Audio graph construction occurs outside the exception handler surrounding resume(), so initialization failures can reject the toggle operation without restoring consistent UI state. The supplied probe establishes only that audio starts muted."
+        },
+        {
+          "path": "package.json",
+          "line": 6,
+          "finding": "The submitted scripts cover development, building and preview, with no automated test command. Independent installation and build checks succeeded, but the supplied inventory contains neither project tests nor the required README.md."
+        }
+      ]
+    },
+    {
+      "project": "06",
+      "code": 86,
+      "logic": 76,
+      "architecture": 83,
+      "evidence": [
+        {
+          "path": "src/main.ts",
+          "line": 282,
+          "finding": "The verification API exposes all five required methods. Independent probes confirmed all five preset indices, keyboard navigation, annotation cards and HUD hiding, with no reported WebGL errors or external requests."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 341,
+          "finding": "The transition interpolates camera position, target and field of view, but controls.update() runs only outside the transition branch. Camera orientation therefore remains unchanged during the interpolation and can snap when controls resume."
+        },
+        {
+          "path": "src/orrery.ts",
+          "line": 121,
+          "finding": "The first two gears have centers approximately 1.51 units apart and combined outer radii of only 1.26 units. Their teeth cannot mesh, despite the annotation describing a working gear train."
+        },
+        {
+          "path": "src/architecture.ts",
+          "line": 158,
+          "finding": "The 44 staircase treads follow a radius of 11.9 over 2.35π radians, leaving approximately 2.04 units between successive centers. Each tread spans only 1.35 units tangentially, producing substantial gaps along the staircase."
+        },
+        {
+          "path": "src/architecture.ts",
+          "line": 311,
+          "finding": "Books across both gallery levels share one InstancedMesh with individual transforms and colors, efficiently representing the extensive collection."
+        },
+        {
+          "path": "src/architecture.ts",
+          "line": 26,
+          "finding": "Every box creates a separate geometry and mesh, including repeated shelf components and staircase details. Independent probes recorded 1,168 to 1,720 draw calls across presets, indicating substantial remaining rendering overhead."
+        },
+        {
+          "path": "src/materials.ts",
+          "line": 34,
+          "finding": "The floor uses a single dark marble texture. Cream marble is assigned separately to stone objects, and the material library supplies no bump or normal maps, limiting the requested floor pattern and surface detail."
+        },
+        {
+          "path": "src/orrery.ts",
+          "line": 210,
+          "finding": "Accumulating speed-scaled elapsed increments preserves planetary and gear phase when changing speed and permits a genuine mechanical pause."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 354,
+          "finding": "The main animation loop overwrites the solar emissive intensity calculated by the orrery on every frame, eliminating its programmed emissive pulse and splitting responsibility for the same material property."
+        },
+        {
+          "path": "src/textures.ts",
+          "line": 16,
+          "finding": "The shared canvas factory explicitly checks Canvas2D availability and raises a descriptive error, while seeded texture generators make procedural assets reproducible."
+        },
+        {
+          "path": "package.json",
+          "line": 8,
+          "finding": "The build script includes TypeScript checking, and independent verification confirmed successful compilation and production build. The supplied project contains no automated test suite or required README.md."
+        }
+      ]
+    },
+    {
+      "project": "07",
+      "code": 82,
+      "logic": 72,
+      "architecture": 80,
+      "evidence": [
+        {
+          "path": "src/game/config.ts",
+          "line": 60,
+          "finding": "The sector formula returns indices 3 and 4 starting at 2800m, although only three palettes exist. This breaks the required endless biome loop."
+        },
+        {
+          "path": "src/game/visuals.ts",
+          "line": 560,
+          "finding": "Chunk construction directly dereferences SECTORS[sector].floor. Streaming a chunk with an invalid sector index will throw before the player reaches that sector. The browser probe ended at 356m and did not exercise this failure."
+        },
+        {
+          "path": "src/game/visuals.ts",
+          "line": 453,
+          "finding": "Monolith geometry assumes obstacle.phase is defined. Secondary rocks generated at src/game/track.ts line 100 omit this property, producing NaN vertex coordinates while their collision bounds remain active."
+        },
+        {
+          "path": "src/game/track.test.ts",
+          "line": 18,
+          "finding": "Fairness tests establish that individual rows have an unoccupied nominal lane. They do not establish that consecutive safe lanes are reachable under the ship's acceleration and speed limits or account for moving drones."
+        },
+        {
+          "path": "src/game/Game.ts",
+          "line": 387,
+          "finding": "Hover-hop checks grounded state and queued input but implements no independent cooldown. Another jump is immediately available upon landing."
+        },
+        {
+          "path": "src/game/Game.ts",
+          "line": 368,
+          "finding": "Holding boost after depletion alternates recharge and boosted frames because any positive energy immediately enables turbo again, producing inconsistent speed and scoring at an empty energy bar."
+        },
+        {
+          "path": "src/game/Game.ts",
+          "line": 445,
+          "finding": "Near-miss detection checks the current collision state at the obstacle center crossing without remembering earlier contact. A player who already struck an obstacle can subsequently receive its near-miss bonus."
+        },
+        {
+          "path": "src/game/world.ts",
+          "line": 67,
+          "finding": "Recycling disposes each departing chunk and constructs an entirely new visual hierarchy. The rolling window bounds active scene size, but repeated geometry and material allocation undermines the requested pooling strategy."
+        },
+        {
+          "path": "src/game/Game.ts",
+          "line": 437,
+          "finding": "Runtime collision calculations duplicate lateral and vertical bounds logic instead of using the collision helpers exercised by unit tests, reducing confidence that those tests protect actual gameplay."
+        },
+        {
+          "path": "src/game/visuals.ts",
+          "line": 251,
+          "finding": "The particle system uses fixed-capacity typed arrays and a circular allocation cursor, providing bounded memory use for repeated explosions and pickup effects."
+        },
+        {
+          "path": "src/game/audio.ts",
+          "line": 15,
+          "finding": "Audio initialization is deferred until unlock, checks browser API availability and handles rejected resume attempts. Oscillators and generated noise provide procedural effects without downloaded samples."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 27,
+          "finding": "The complete automation API delegates to Game. Independent browser evidence confirms movement, hopping, boost consumption, pause stability, natural game over and restart, with no reported external requests or browser errors."
+        },
+        {
+          "path": "package.json",
+          "line": 8,
+          "finding": "Build and test commands are clearly organized. Independent verification confirms successful type checking, production build and all 11 unit tests. The supplied file inventory contains no required README.md."
+        }
+      ]
+    },
+    {
+      "project": "08",
+      "code": 89,
+      "logic": 87,
+      "architecture": 86,
+      "evidence": [
+        {
+          "path": "build_scene.py",
+          "line": 142,
+          "finding": "The reusable lathe helper supports custom profiles, fluting, caps and normal recalculation, providing a consistent geometry implementation for ceramics, lighting and the planter."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 448,
+          "finding": "The west baseboard occupies X coordinates from -3.1955 to -3.1605, entirely inside the room beyond the wall face at -3.2. Despite its name, it projects into the room instead of being recessed."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 596,
+          "finding": "The tea table center is X=-0.95 while the rug center at line 539 is X=-1.15, leaving a 20 cm offset from the specified centered placement."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 608,
+          "finding": "The stretcher extends only 0.425 m along either side of its Y center, while the nearest leg faces are 0.4825 m away. This leaves a 57.5 mm gap, making the stretcher physically disconnected from all four legs."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 1010,
+          "finding": "The close-up uses a 22 mm lens aimed at Z=1.20, substantially above the tea set. Independent visual inspection confirms that the sofa and shelving occupy considerable space and the tea set receives limited emphasis."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 1082,
+          "finding": "The bounds calculation silently skips objects when evaluation fails. Combined with the missing-group skip at line 1105, this can produce an incomplete audit without reporting the underlying failure."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 1113,
+          "finding": "The furniture contact test compares only the minimum height of each entire group against its expected support. Independent checks confirm the submitted group heights, but this algorithm cannot detect individual unsupported components such as the disconnected stretcher."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 1165,
+          "finding": "The centralized view specifications define all three required output resolutions. Independent verification confirms readable, correctly sized, visually distinct images and the required camera types."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 1192,
+          "finding": "The rendering loop retries GPU failures on CPU and propagates CPU failures, complementing the guarded Metal initialization and improving headless reproducibility."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 1174,
+          "finding": "Cutaway visibility and world lighting are managed through temporary global mutations and manually restored at lines 1208–1212. The verified plan is unobstructed, although the implementation couples camera-specific behavior to render-loop ordering and successful completion."
+        }
+      ]
+    },
+    {
+      "project": "09",
+      "code": 82,
+      "logic": 55,
+      "architecture": 80,
+      "evidence": [
+        {
+          "path": "PrismVault/Assets/Scripts/HudController.cs",
+          "line": 110,
+          "finding": "The HUD creates a GraphicRaycaster but neither the HUD nor the empty-scene bootstrap creates an EventSystem or input module. The generated scene therefore lacks the event dispatch required to click Start and the other interactive buttons."
+        },
+        {
+          "path": "PrismVault/Assets/Tests/PlayMode/PrismVaultPlayModeTests.cs",
+          "line": 26,
+          "finding": "The initialization test calls StartGame directly, bypassing the title button. All five PlayMode tests passed independently, but they do not establish that a player can start the game through its UI."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/OrbitFollowCamera.cs",
+          "line": 52,
+          "finding": "SmoothDamp receives followSpeed as its smoothTime argument. The default value of 9 therefore produces a nine-second smoothing time, causing substantial camera lag during movement and respawns."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/StageDefinition.cs",
+          "line": 143,
+          "finding": "The first causeway platform ends at z=6 and the middle platform begins at z=4. No continuous alternative route is defined, making the gap crossing mandatory despite the specification describing an optional shortcut."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/StageDefinition.cs",
+          "line": 163,
+          "finding": "The final ramp uses a negative X rotation, raising its positive-Z end toward the lower platform and lowering its negative-Z end toward the upper platform. Its slope runs opposite to the intended ascent between tiers."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/StageBuilder.cs",
+          "line": 84,
+          "finding": "The portal's local trigger size of 3 by 4 by 3 is multiplied by the object's scale of 2.8 by 3.5 by 2.8, producing an 8.4 by 14 by 8.4 trigger that extends well beyond the visible portal and can activate across nearby gates."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/GameManager.cs",
+          "line": 61,
+          "finding": "The manager refreshes the entire HUD every frame, repeatedly formatting strings and updating panel and button visibility even when only the timer changes."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/GameRules.cs",
+          "line": 12,
+          "finding": "Shard completion, gate requirements, scoring and timer formatting are isolated in pure functions shared by runtime code and meaningful EditMode tests, improving readability and testability."
+        },
+        {
+          "path": "PrismVault/Assets/Editor/PrismVaultBootstrap.cs",
+          "line": 159,
+          "finding": "The build method inspects the BuildReport and throws on failure. Independent verification confirmed successful bootstrap, four passing EditMode tests, five passing PlayMode tests and an arm64 macOS executable with zero compiler errors, although compiler warnings remained."
+        }
+      ]
+    }
+  ]
+}

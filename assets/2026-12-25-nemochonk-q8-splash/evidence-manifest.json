@@ -1,0 +1,450 @@
+{
+  "01-math/acceptance/grade.json": {
+    "bytes": 921,
+    "sha256": "74de444d62a5f40047427b95b6c8b8b26f94148c9e5ef3d389a68c4e57f47777"
+  },
+  "01-math/perf-summary.json": {
+    "bytes": 3642,
+    "sha256": "052ff8c8574379fb7f788f88a95a4bda7d7c68d18e3e5b6250695b1e2dd70151"
+  },
+  "01-math/perf-timeseries.jsonl": {
+    "bytes": 214088,
+    "sha256": "b32f7f3ffb446059117275cf7407b6534ffcf3b9831b526927c83817a9839872"
+  },
+  "01-math/run-metadata.json": {
+    "bytes": 524,
+    "sha256": "d7369b0149a31a3c4f59fa16ec0fc878d4e2d0921d1ffabc5ad51cb6ee85173e"
+  },
+  "01-math/runtime.json": {
+    "bytes": 500,
+    "sha256": "e3f7b002c91b2ddbad3347d49c0c9c820f1ca8c2b3281ad00f53afa14ca22442"
+  },
+  "01-math/sensor-coverage.json": {
+    "bytes": 142,
+    "sha256": "d8be419635ba1713c512b34d9ae6ebe14e1b83b4625f317ba717c03a2b3baad8"
+  },
+  "01-math/splash-requests.jsonl": {
+    "bytes": 532,
+    "sha256": "8a2bb77099d56e273096be42b71979828c9eb1f9cffdc354ad3fe970725cccaf"
+  },
+  "01-math/verification.json": {
+    "bytes": 472,
+    "sha256": "76a20dc30e9f8a14330f9b8215598ec812ce356938dea00322a481e4e8c5c96a"
+  },
+  "02-coding/acceptance/algorithm-tests.json": {
+    "bytes": 3737,
+    "sha256": "ffb24e8eb45e8693ebec15c958ddcba0c6f099ae7db118d51275c28cf9aa7670"
+  },
+  "02-coding/acceptance/grade.json": {
+    "bytes": 1611,
+    "sha256": "27b25704de530b4e769bb28704036c04263d96db3ec14a30dd1cf400587d61fd"
+  },
+  "02-coding/perf-summary.json": {
+    "bytes": 3692,
+    "sha256": "bd43b9b54ba1b4a0216704a8eddaf60da5c281c666d7990d3a808f11c3c18951"
+  },
+  "02-coding/perf-timeseries.jsonl": {
+    "bytes": 736151,
+    "sha256": "feb2a29dc8a021a5c602cc4f8b3d4989a05a796922509b3ccaf130f338e20746"
+  },
+  "02-coding/run-metadata.json": {
+    "bytes": 534,
+    "sha256": "574d23c6f686c601c635750dda463302e7b187345f817ceb3ab601131104dfcf"
+  },
+  "02-coding/runtime.json": {
+    "bytes": 500,
+    "sha256": "e3f7b002c91b2ddbad3347d49c0c9c820f1ca8c2b3281ad00f53afa14ca22442"
+  },
+  "02-coding/sensor-coverage.json": {
+    "bytes": 146,
+    "sha256": "a2c6c2e46a99bd12d7d63fea15d0777f400fadcb0e81242afbe2f2295cf16ec5"
+  },
+  "02-coding/splash-requests.jsonl": {
+    "bytes": 73249,
+    "sha256": "0103a46262adaf5cfe312b99bd19bd4ba1df2166f09f7544160d5918f25e08f9"
+  },
+  "03-spa-tools/acceptance/grade.json": {
+    "bytes": 2749,
+    "sha256": "f4d7ff7234dd5a7e429bd4664da099e44b87886a8604c789e5d1664784675a80"
+  },
+  "03-spa-tools/acceptance/verification.json": {
+    "bytes": 6029,
+    "sha256": "93e5eb8a3fa542d77fab84224b85255531e8cdb39ff7fe444784f748d166fc9d"
+  },
+  "03-spa-tools/perf-summary.json": {
+    "bytes": 3713,
+    "sha256": "79fa89d296eb85a8c57418713fe6d96f1fb902cb484c0f806e724786b918c119"
+  },
+  "03-spa-tools/perf-timeseries.jsonl": {
+    "bytes": 966112,
+    "sha256": "f9f61fb2db26e8d2b0ed63d6ecbb3b6984a14851042fdecd7696688c5beb36d2"
+  },
+  "03-spa-tools/run-metadata.json": {
+    "bytes": 531,
+    "sha256": "d44c42da7f89625e197ddef5bafcbd95c2793a0d174e12ddd575f38bcaabeeb7"
+  },
+  "03-spa-tools/runtime.json": {
+    "bytes": 500,
+    "sha256": "e3f7b002c91b2ddbad3347d49c0c9c820f1ca8c2b3281ad00f53afa14ca22442"
+  },
+  "03-spa-tools/sensor-coverage.json": {
+    "bytes": 146,
+    "sha256": "0581a41b53d548503ae3e995ee6dfa3e43e93c2dcc2f7c7a6d235d81a65d3a74"
+  },
+  "03-spa-tools/splash-requests.jsonl": {
+    "bytes": 61364,
+    "sha256": "180cf8f4126a94ab20e4771eba2730d943ade94721df7bfd4f5330bbbee85be0"
+  },
+  "04-background-observation.json": {
+    "bytes": 2789,
+    "sha256": "e4833960d4c707dfef82ec06c3ada8382f5bd2ff793efd46e51c977a37d9c603"
+  },
+  "04-complex-web-orchestrated/acceptance/grade.json": {
+    "bytes": 3072,
+    "sha256": "fae286803fd431e0efb269eb377d864175b1dd94be484930e1d2ea07c76ecca0"
+  },
+  "04-complex-web-orchestrated/acceptance/verification.json": {
+    "bytes": 8896,
+    "sha256": "b69c04e6df009f7549e7b32fc95dd4920514eb945b0687f3a4c501a2e17c1896"
+  },
+  "04-complex-web-orchestrated/orchestration-audit.json": {
+    "bytes": 1881,
+    "sha256": "13fe6cec5406859d3e3a54477830f2f822c462f8468f7a99e18a0d306a4b699c"
+  },
+  "04-complex-web-orchestrated/perf-summary.json": {
+    "bytes": 3712,
+    "sha256": "c85c432b6226866fbe43fce7fc60d70c3ce732075a7c386629abd266cc834925"
+  },
+  "04-complex-web-orchestrated/perf-timeseries.jsonl": {
+    "bytes": 2240587,
+    "sha256": "9bdc1995b7735b94edabd75aaf5b7c8bf35bdc22ef755cd21baa32afbe5d47df"
+  },
+  "04-complex-web-orchestrated/run-metadata.json": {
+    "bytes": 551,
+    "sha256": "f941154f16bdfd6fef6d8ffd169d5c98ec2ccdb8a1234c03de0af65c551685f1"
+  },
+  "04-complex-web-orchestrated/runtime.json": {
+    "bytes": 500,
+    "sha256": "e3f7b002c91b2ddbad3347d49c0c9c820f1ca8c2b3281ad00f53afa14ca22442"
+  },
+  "04-complex-web-orchestrated/sensor-coverage.json": {
+    "bytes": 146,
+    "sha256": "c52bd3cc7bb089f5682da30a6e936321cb29450ff2cb52a32f0870442acfb73c"
+  },
+  "04-complex-web-orchestrated/splash-requests.jsonl": {
+    "bytes": 221857,
+    "sha256": "dbe8af976d6035d850b1d0f09a4c07a8f6b2ba1779b1f4dd09166ea35b1d369e"
+  },
+  "05-web-2d-animation/acceptance/grade.json": {
+    "bytes": 2391,
+    "sha256": "6867e59c04fc4e0da0c8b06140ae8f0bc66e330d92b5d3feab7eb4957d43592a"
+  },
+  "05-web-2d-animation/acceptance/verification.json": {
+    "bytes": 3539,
+    "sha256": "244bb54128faf27d5355666a5d3bfe1c999a240d1c854926453cf1341cb68e65"
+  },
+  "05-web-2d-animation/perf-summary.json": {
+    "bytes": 3694,
+    "sha256": "85f095484bdefb1aad91915b26f17b662caba26780d0d8a7334f6f341761ca21"
+  },
+  "05-web-2d-animation/perf-timeseries.jsonl": {
+    "bytes": 656663,
+    "sha256": "77d002347fc37e32f899354739576b102d7d469dd003fd68ecf61661e54541fb"
+  },
+  "05-web-2d-animation/run-metadata.json": {
+    "bytes": 537,
+    "sha256": "2154ca8338856f435d98a112675d7d14ed1aeeb26a8b7f504f9ae8be08b62722"
+  },
+  "05-web-2d-animation/runtime.json": {
+    "bytes": 500,
+    "sha256": "e3f7b002c91b2ddbad3347d49c0c9c820f1ca8c2b3281ad00f53afa14ca22442"
+  },
+  "05-web-2d-animation/sensor-coverage.json": {
+    "bytes": 144,
+    "sha256": "09a7ebbdeec95233fd1090f6050c6961531d4917191cf00e2a4fdf75e8c8b8cf"
+  },
+  "05-web-2d-animation/splash-requests.jsonl": {
+    "bytes": 26433,
+    "sha256": "5f3ee0a171ea5f75358ce2e2ecfa56c11674c20f795d16da5881c5a01f2c88c7"
+  },
+  "06-background-observation.json": {
+    "bytes": 3700,
+    "sha256": "21b71852dd58d13b53b9f067dfaa5f26437249e9b7eedf9a99a22dce2a8a2d1c"
+  },
+  "06-web-3d-scene/acceptance/grade.json": {
+    "bytes": 2428,
+    "sha256": "13e88e13dfe2bd899e2abd74cc3a0702510c0d3a77b7cd4a33c64e8442174836"
+  },
+  "06-web-3d-scene/acceptance/verification.json": {
+    "bytes": 7512,
+    "sha256": "4467cd56555aae2ee5877b4116ef686eaf3892062e7a768e7c41079e45180d4a"
+  },
+  "06-web-3d-scene/perf-summary.json": {
+    "bytes": 3711,
+    "sha256": "c233e71e9f98078bb6d1c884a27f1eecf41aa9d27012613aafe02e8a4b48e994"
+  },
+  "06-web-3d-scene/perf-timeseries.jsonl": {
+    "bytes": 894593,
+    "sha256": "6d6400729ecf31e24af761559e17e2097fc72f67d0d451747f4d11d94178e911"
+  },
+  "06-web-3d-scene/run-metadata.json": {
+    "bytes": 540,
+    "sha256": "7429ea67c5ed4b2b608d338fc1b5aaa3ce6c21c59407500621901352ebe8ca11"
+  },
+  "06-web-3d-scene/runtime.json": {
+    "bytes": 500,
+    "sha256": "e3f7b002c91b2ddbad3347d49c0c9c820f1ca8c2b3281ad00f53afa14ca22442"
+  },
+  "06-web-3d-scene/sensor-coverage.json": {
+    "bytes": 144,
+    "sha256": "49f71f02294fe500c6e91e953aea52e65cd8b5ef633df9d1a9b2789242fcfcbc"
+  },
+  "06-web-3d-scene/splash-requests.jsonl": {
+    "bytes": 42057,
+    "sha256": "2e28a283acea334706a30124a33944b06e06f3507da05235bf3cd3a9f6a795d1"
+  },
+  "07-threejs-game/acceptance/grade.json": {
+    "bytes": 3052,
+    "sha256": "cd2251355da280b2ba341b33fc5e81ddab22479ffa88f3980bada5baa46c64e3"
+  },
+  "07-threejs-game/acceptance/logic-probes.json": {
+    "bytes": 1924,
+    "sha256": "5d8ddbc8f6b9f9e3fdb9815356eecaf2fa45d2873eeebb533a00185fee717339"
+  },
+  "07-threejs-game/acceptance/verification.json": {
+    "bytes": 6239,
+    "sha256": "98267512302e1449d04fee2b21215c74dbc734661c3826f49633ebc6cd13537c"
+  },
+  "07-threejs-game/perf-summary.json": {
+    "bytes": 3693,
+    "sha256": "6436f87f8f5a34c5101060d8a7eadc4b99c82ba3900708dff6cddfa6e05dafce"
+  },
+  "07-threejs-game/perf-timeseries.jsonl": {
+    "bytes": 645018,
+    "sha256": "1bed12b46a7b3ccec01d23e515368fa9b54aca4b4ed28169dda4a9bac1f14503"
+  },
+  "07-threejs-game/run-metadata.json": {
+    "bytes": 533,
+    "sha256": "00d71d24426fdb948b31fd6dda503004682de9f5a54da3d632b2a92cb78fccdc"
+  },
+  "07-threejs-game/runtime.json": {
+    "bytes": 500,
+    "sha256": "e3f7b002c91b2ddbad3347d49c0c9c820f1ca8c2b3281ad00f53afa14ca22442"
+  },
+  "07-threejs-game/sensor-coverage.json": {
+    "bytes": 144,
+    "sha256": "7779977885fde0fdaaa6d38f4d109e5a3a6c4b9f864ea053b2ed0cf9cbe24d42"
+  },
+  "07-threejs-game/splash-requests.jsonl": {
+    "bytes": 39843,
+    "sha256": "1cff326d03e2a8a7c0419664f4134fb6bd85dd43352635d92ac3b4cbaf4b7910"
+  },
+  "08-09-toolchain-precheck.json": {
+    "bytes": 410,
+    "sha256": "cb913f11610604ebe53d0f426ad5e9ad4883b21e95cc7bc8999931aae317a447"
+  },
+  "08-blender-interior/acceptance/geometry-audit.json": {
+    "bytes": 344259,
+    "sha256": "c9f483930180166602f3f745d0851c899a8ea20dbca54878da29a0c84fadcefd"
+  },
+  "08-blender-interior/acceptance/grade.json": {
+    "bytes": 2316,
+    "sha256": "86e7785e973b0bb3b83a15e2b4ca2600246e67810e3229832d26625767342a8f"
+  },
+  "08-blender-interior/acceptance/verification.json": {
+    "bytes": 4712,
+    "sha256": "8783d9bf94853ece78c79a04fd7996ca4302880479c7bfeeb6d53b3b660e87c0"
+  },
+  "08-blender-interior/orchestration-audit.json": {
+    "bytes": 919,
+    "sha256": "e1e7945199ae384a2598948d08ab4afbc2fa464e3c01b84d699b616a571ac50a"
+  },
+  "08-blender-interior/perf-summary.json": {
+    "bytes": 3687,
+    "sha256": "b3cf1e88986c26b64663a70ae2d7ca9578c286e8a9b46a80449990e22e0652f1"
+  },
+  "08-blender-interior/perf-timeseries.jsonl": {
+    "bytes": 857998,
+    "sha256": "27819f1d388966555245dc51afdfd2a05e915be8274070079eb245f2a1b3c21a"
+  },
+  "08-blender-interior/run-metadata.json": {
+    "bytes": 544,
+    "sha256": "6c2abf15e881cdb5294b10b5627142fb26e0aa7c1ed2983b09affec302fe43d7"
+  },
+  "08-blender-interior/runtime.json": {
+    "bytes": 500,
+    "sha256": "e3f7b002c91b2ddbad3347d49c0c9c820f1ca8c2b3281ad00f53afa14ca22442"
+  },
+  "08-blender-interior/sensor-coverage.json": {
+    "bytes": 144,
+    "sha256": "e6f5134978f1c2e697b708c2bf1dafea4f03871ec4db452916fa50344e78ebbd"
+  },
+  "08-blender-interior/splash-requests.jsonl": {
+    "bytes": 40433,
+    "sha256": "69e927691ee6ece76a89410fe5fe91a9593a2766f590fece1b35a7c6b26b4ff5"
+  },
+  "08-blender-interior/submitted-render-settings.json": {
+    "bytes": 222,
+    "sha256": "b7cc981c042cf26bb51f1940ed0a5d7e4adcfb5616aa96f8d8b3ce9bbcf3bd8e"
+  },
+  "09-unity-game/acceptance/grade.json": {
+    "bytes": 2717,
+    "sha256": "54369923d1c40e7dfbbe4b4a4a4a13a9ca3df3b6b863cbb33243311585366f14"
+  },
+  "09-unity-game/acceptance/independent-stage-probe.cs": {
+    "bytes": 2754,
+    "sha256": "d3e9bcd3470fe94ded0409273d3429f2ad7ca146acbc11d4a556f02588634f74"
+  },
+  "09-unity-game/acceptance/verification.json": {
+    "bytes": 10743,
+    "sha256": "078c03a2f66b40f6922d8fcd0145e0e562edfb6377170f5c28cb3d059152df83"
+  },
+  "09-unity-game/perf-summary.json": {
+    "bytes": 3706,
+    "sha256": "688b2dabf0144519d2dfdfa3b846bec550befc334342948861971baacb5d97c6"
+  },
+  "09-unity-game/perf-timeseries.jsonl": {
+    "bytes": 1088529,
+    "sha256": "6da0124bbb861cc1069d8f897cd49c4648218282d7bdff852d71085d4d7581ff"
+  },
+  "09-unity-game/run-metadata.json": {
+    "bytes": 532,
+    "sha256": "3c77db725c6006e989bfa09139a766a267f232f28ba2fead89dfd9efe0721481"
+  },
+  "09-unity-game/runtime.json": {
+    "bytes": 500,
+    "sha256": "e3f7b002c91b2ddbad3347d49c0c9c820f1ca8c2b3281ad00f53afa14ca22442"
+  },
+  "09-unity-game/sensor-coverage.json": {
+    "bytes": 144,
+    "sha256": "73874f6b01c7d263598a627ebce0313b67aecf1b620e752d18277d61306cb006"
+  },
+  "09-unity-game/splash-requests.jsonl": {
+    "bytes": 35597,
+    "sha256": "f6ffde23c392f2eecc578256d60a6f3a30cd89d5c2492147db102c358b44d9f2"
+  },
+  "SHA256SUMS": {
+    "bytes": 11241,
+    "sha256": "e8912722d06ffed3dfc36d1be48a5d635b0d51197f13000a9eaa0de4a69af2ea"
+  },
+  "background-request-sensitivity.json": {
+    "bytes": 381,
+    "sha256": "512b357ec8b179dd39ef43af0fc78aa193e4c9654adafe35be5043565aa6d508"
+  },
+  "capture-checksums.json": {
+    "bytes": 6659,
+    "sha256": "f7a825bb6b12e6ad3c8cd3770874c505f5a0f75511c96007452fff381c11a7a7"
+  },
+  "client-config-verification.json": {
+    "bytes": 239,
+    "sha256": "5b935cbc907d69a44ec1ff0dcbc0ca1c9e70548a7f97c8e49bb3acd15aec2654"
+  },
+  "comparison.csv": {
+    "bytes": 32168,
+    "sha256": "271711a1d9e328af96c478faac49d401fa1308c4e0a30c0f2597e9b2cfedd8d0"
+  },
+  "environment.txt": {
+    "bytes": 494,
+    "sha256": "4b509e8a2cf0419d23b50a0222685a424e52bc6a255f914ef0ffe65f563c3cd6"
+  },
+  "interrupted-attempts/03-spa-tools-user-pause.json": {
+    "bytes": 262,
+    "sha256": "994f048c140c263fae80cb0bf37df8e8b6444bb8c7803afafee54fb5a21778fe"
+  },
+  "interrupted-attempts/03-spa-tools.json": {
+    "bytes": 326,
+    "sha256": "b3eca631678fc28359eb7c19b2bd86c9ed9a59c52b7047a7c635f2f9e14a4b7a"
+  },
+  "model-artifacts.json": {
+    "bytes": 430,
+    "sha256": "f389f59b4a69ca355e89c06b23fbd9c43f16c42ca434e97f0cb48b677939fe61"
+  },
+  "per-task-environment.json": {
+    "bytes": 1154,
+    "sha256": "33d5b298d20d91d9803d957f8b9e3b0fb2c5f6ed9c2a3194da23d9143fcbc7f6"
+  },
+  "protocol.json": {
+    "bytes": 1954,
+    "sha256": "071063b69c4e2ee4152c309a726219928ff4db27cd62f4ca22ce7b8a83adeb2f"
+  },
+  "protocol/RUBRIC.md": {
+    "bytes": 10933,
+    "sha256": "ce63323536f918188c437c2c712db9356cdd30de5b6faf72a8382218eef9fc26"
+  },
+  "protocol/browser-only.diff": {
+    "bytes": 2920,
+    "sha256": "5bc813ad13d7d156a711f4a0e567eab63adea8984d8de265cea544efc517bfad"
+  },
+  "protocol/review-instructions.md": {
+    "bytes": 1289,
+    "sha256": "f17c7ebd3d9c44951a91e4d5bf6bfe90da4a0717874ffa524615e56073dd0489"
+  },
+  "protocol/served-prompts/01-math.md": {
+    "bytes": 3717,
+    "sha256": "4736e8085385409dce4e690e8370c4b90a29831585a1313d60a1806943a54f2a"
+  },
+  "protocol/served-prompts/02-coding.md": {
+    "bytes": 6394,
+    "sha256": "71cb3e0d585021a10a718e04d57f7c4241f076e13e9f8bdf8be3a23835ed233a"
+  },
+  "protocol/served-prompts/03-spa-tools.md": {
+    "bytes": 5815,
+    "sha256": "2b9803ab9c518b8095cce58323697656a4b5dc31d5b44cd482d82a70096776dc"
+  },
+  "protocol/served-prompts/04-complex-web-orchestrated.md": {
+    "bytes": 7409,
+    "sha256": "693d92f44f2135a4cef0732638f3453abbea7f22c2e67ec28bff256fb554fd4a"
+  },
+  "protocol/served-prompts/05-web-2d-animation.md": {
+    "bytes": 4946,
+    "sha256": "fca1e2e106930e0e140809034a1e60199f0de5c84eb9ffaaeca788790b20f66d"
+  },
+  "protocol/served-prompts/06-web-3d-scene.md": {
+    "bytes": 5459,
+    "sha256": "dc6e1c93aac0e3cd6bbc31eb3b3f7b2eaa2a76ed7588d1443fde5e3c5da80469"
+  },
+  "protocol/served-prompts/07-threejs-game.md": {
+    "bytes": 5216,
+    "sha256": "105474a111e3afacedf4f01fdc699662e8bf0e2a69af54ac7dea5e074de040a0"
+  },
+  "protocol/served-prompts/08-blender-interior.md": {
+    "bytes": 6542,
+    "sha256": "db5d2ed67ecfa0d989106fda5b0c85d06a8c89bc0495f01f688b6d251dce6df4"
+  },
+  "protocol/served-prompts/09-unity-game.md": {
+    "bytes": 6938,
+    "sha256": "606a6591017cee1abd8f1409185ba77c626cc270833705cf2da3f7a958836ba2"
+  },
+  "review/codex.json": {
+    "bytes": 36509,
+    "sha256": "b8dec068911202a4fce55d45fd9ed34412aaadb95bc9d6a4244bea8bf6c8938c"
+  },
+  "review/neon.json": {
+    "bytes": 35924,
+    "sha256": "63b23e4b0790d1c5d058a591cd225317b94d78d3a3f67e313213f6ad5b81475a"
+  },
+  "review/paired-scores.json": {
+    "bytes": 3717,
+    "sha256": "27990b80fe3e9ace8d8c389701bb951a5d8227cda0f7b1f23b870947ed4f803f"
+  },
+  "review/project-scores.csv": {
+    "bytes": 1395,
+    "sha256": "7e6e31330cb8cee0418248824318a80d8c1244445d76c79e9d3243c0f15a08b7"
+  },
+  "review/shared-inputs.json": {
+    "bytes": 1284,
+    "sha256": "28d6a99f7e16b1edfb84f309d2e2182b6d5600177f531120feeb014810018b41"
+  },
+  "summary.json": {
+    "bytes": 233,
+    "sha256": "bedebb005fa6e5ac82875b43b94df9f932559db304b579e0abd9064f0905dc0c"
+  },
+  "traces.svg": {
+    "bytes": 600470,
+    "sha256": "33fd6c31e9c46732d2b2648592970b5317d3db507f903c8514a5c536c2f78586"
+  },
+  "traces_CN.svg": {
+    "bytes": 600466,
+    "sha256": "99e437aace10d5d97a23c4af23ed6b92f4a3887bfa0c44cdcb4b40f11fd06673"
+  }
+}

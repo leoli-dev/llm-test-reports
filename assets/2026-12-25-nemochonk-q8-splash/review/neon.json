@@ -1,0 +1,498 @@
+{
+  "rows": [
+    {
+      "project": "02-C1",
+      "code": 88,
+      "logic": 97,
+      "architecture": 93,
+      "evidence": [
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 36,
+          "finding": "pull() maintains size, sum, prefix, suffix, and best using the NEG sentinel (lines 11-12) so non-empty max subarray sums work accurately even on all-negative ranges, corroborated by the verifier's passing all_negative_edge and random tests."
+        },
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 78,
+          "finding": "push() calls pull(node) after swapping children and toggling their reverse flags, which is redundant work because toggleReverse() (line 66) already swaps prefix/suffix and size, sum, and best are reversal-invariant."
+        },
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 133,
+          "finding": "ImplicitTreap pre-allocates a contiguous std::vector<Node> arena sized to n (with O(N log N) initialization in lines 135-140), avoiding per-node heap allocations and achieving 0.4227s and 9.55 MB RSS at N=100000, Q=100000; however makeNode() (line 82) increments storage[used++] without a bounds guard."
+        },
+        {
+          "path": "p1_cpp/solution.cpp",
+          "line": 142,
+          "finding": "setValue(), reverseRange(), and maximumSubarray() duplicate the three-way split/merge sequence, and main() (lines 192-217) omits stream error checks and unknown-command validation after reading n and q, with no unit tests supplied."
+        }
+      ]
+    },
+    {
+      "project": "02-C2",
+      "code": 87,
+      "logic": 97,
+      "architecture": 92,
+      "evidence": [
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 14,
+          "finding": "add_edge() special-cases self-loops (u == v) by assigning distinct forward/reverse indices (i + 1 and i) within graph[u], preventing residual index corruption alongside parallel edges and zero-capacity edges."
+        },
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 47,
+          "finding": "initial_potentials() computes Bellman-Ford potentials in i128 with early exit (line 74), and min_cost_max_flow() (lines 84-162) runs Johnson-reweighted BinaryHeap Dijkstra with debug_assert!(reduced_cost >= 0) (line 111) and i128 cost accumulation, verified at 0.0106s and 2.8 MB RSS for V=400, E=3000 with pure std dependencies (p2_rust/Cargo.toml line 10)."
+        },
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 92,
+          "finding": "dist, parent_vertex, parent_edge, and BinaryHeap are newly allocated inside the outer augmentation loop on every shortest-path iteration instead of reusing pre-allocated buffers across iterations."
+        },
+        {
+          "path": "p2_rust/src/main.rs",
+          "line": 166,
+          "finding": "main() uses unchecked .unwrap() calls on stdin reading, token iteration, and integer parsing (lines 166-181) without input validation or #[cfg(test)] coverage, so empty or malformed inputs trigger panics."
+        }
+      ]
+    },
+    {
+      "project": "02-C3",
+      "code": 86,
+      "logic": 94,
+      "architecture": 90,
+      "evidence": [
+        {
+          "path": "p3_python/solution.py",
+          "line": 23,
+          "finding": "build_suffix_array() (prefix doubling with stable counting_sort), build_lcp() (Kasai, line 74), and build_sparse_table() (line 97) implement O(N log N) preprocessing and O(log N) query handling using Python stdlib only, verified at 0.5735s-0.6387s for N=100000, Q=100000."
+        },
+        {
+          "path": "p3_python/solution.py",
+          "line": 158,
+          "finding": "The left binary search over [0, row] is mathematically redundant: because length = lcp[row] + k - pref[row] is strictly greater than lcp[row] (line 154), min(lcp[mid+1..row]) >= length is always false for mid < row and left always equals row, adding unnecessary O(log N) RMQ work to every type-2 query."
+        },
+        {
+          "path": "p3_python/solution.py",
+          "line": 143,
+          "finding": "Query dispatch only tests query_type == b\"1\" and unconditionally parses data[index] as k for any other token without validating b\"2\" or checking token bounds, and main() combines I/O, preprocessing, and repeated inline RMQ lookups without tests."
+        },
+        {
+          "path": "p3_python/solution.py",
+          "line": 195,
+          "finding": "sys.stdout.write(\"\\n\".join(output)) omits a trailing newline after the final line of output, creating a minor stdout formatting discrepancy with line-terminated output conventions."
+        }
+      ]
+    },
+    {
+      "project": "02-C4",
+      "code": 88,
+      "logic": 96,
+      "architecture": 95,
+      "evidence": [
+        {
+          "path": "p4_go/main.go",
+          "line": 61,
+          "finding": "rollbackDSU implements union-by-size without path compression in find() and exact stack-based rollback() (lines 83-92), preserving O(log N) worst-case operation time required for offline dynamic connectivity."
+        },
+        {
+          "path": "p4_go/main.go",
+          "line": 195,
+          "finding": "The segment tree over time uses a two-pass flat CSR layout (starts, flat via countInterval/fillInterval, lines 95-132) over a power-of-two base matching dfs(1, 0, base-1) (line 255) and releases temporary slices/maps before DFS (lines 219-221), delivering 0.0385s and 28.05 MB RSS at N=100000, Q=200000 with pure stdlib (p4_go/go.mod lines 1-3)."
+        },
+        {
+          "path": "p4_go/main.go",
+          "line": 163,
+          "finding": "The custom byte parser in solve() assumes well-formed input: truncated input panics at input[pos] (line 163), unrecognized command bytes are ignored in switch kind (lines 165-187) leaving len(ops) < q and risking an index panic at ops[l] (line 233), and '-' reads active[key] without an existence check (line 178)."
+        },
+        {
+          "path": "p4_go/main.go",
+          "line": 261,
+          "finding": "While solve([]byte) []byte (line 134) cleanly isolates core logic for testability, no Go test files are included and main() silently exits 0 on io.ReadAll failure (lines 261-262) while ignoring os.Stdout.Write errors (line 265)."
+        }
+      ]
+    },
+    {
+      "project": "03-Cron",
+      "code": 82,
+      "logic": 74,
+      "architecture": 82,
+      "evidence": [
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 58,
+          "finding": "parseField splits the entire field token on '/' before splitting on ',', so valid UNIX cron list items with steps (such as 0-30/5,45 or 1-10/2,20-30/5) fail validation instead of applying steps per list entry."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 104,
+          "finding": "Because parseValue normalizes dayOfWeek 7 to 0 at line 41 before range validation, valid Sunday-ending ranges such as 5-7 fail with a descending range error (0 < 5)."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 255,
+          "finding": "runsGenerator materializes every matching hours * minutes * seconds candidate for an entire calendar day via zonedCandidates before checking emitted >= limit, triggering up to 86,400 timezone evaluations and thrashing partsCache (which clears at 10,000 entries at line 173) for 6-field non-UTC schedules."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 378,
+          "finding": "densityGrid only scans a rolling 28-day window from the current date and counts active days rather than hourly firing volume, causing schedules restricted to other months to render an empty heatmap (confirmed by probe marchHeat: 0)."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 418,
+          "finding": "findCollisions advances both i and j after any match within tolerance, which skips valid overlapping collision pairs when toleranceMinutes > 0, and caps each schedule at limit = 1200 runs (line 402), truncating per-minute 7-day comparisons after roughly 20 hours (confirmed by probe minute7days: 1200, truncated: true)."
+        },
+        {
+          "path": "app-1-cron-workbench/core.js",
+          "line": 434,
+          "finding": "The 'Quarterly · Jan/Apr/Jul/Oct' preset omits APR from its expression ('0 0 1 JAN,JUL,OCT *'), and describeCron at line 343 prefixes fixed-time Chinese descriptions with '每天' even when restricted to specific weekdays, days, or months."
+        },
+        {
+          "path": "app-1-cron-workbench/app.js",
+          "line": 243,
+          "finding": "Switching between 5-field and 6-field modes never adapts state.secondary or #secondary-cron.value when entering 6-field mode (causing collision checks to fail with a field-count mismatch) and fails to sync the DOM input when resetting state.secondary in 5-field mode."
+        }
+      ]
+    },
+    {
+      "project": "03-Diff",
+      "code": 82,
+      "logic": 73,
+      "architecture": 83,
+      "evidence": [
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 703,
+          "finding": "mergeSchema puts a.type and b.type into an array without flattening existing type arrays, producing invalid JSON Schema Draft 2020-12 output with nested type arrays ([\"integer\",\"string\"] inside type) for three or more mixed primitive types (confirmed by the mixedArray browser probe), and drops object properties when merging an object with a primitive or null."
+        },
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 666,
+          "finding": "generateTypeScript concatenates union element types without parentheses before '[]', emitting 'number | string | boolean[]' instead of '(number | string | boolean)[]' (confirmed by the mixedArray probe), while line 683 infers each object-array property type from only the first element that owns the key."
+        },
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 581,
+          "finding": "queryJSONPath uses childPath (propertyPath) rather than indexedPath when traversing array elements in recursive descent (line 581) and wildcards (lines 608 and 614), outputting paths such as $.users[\"0\"].name that fail if queried back because line 595 rejects property lookups on arrays."
+        },
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 418,
+          "finding": "Keyed array diffing stores items in a Map keyed by String(item[matchKey]), silently overwriting duplicate keys and emitting string-quoted filter paths like $.items[?(@.id == \"1\")] at line 423 even for numeric IDs, which do not match under strict === in compareFilter."
+        },
+        {
+          "path": "app-2-json-schema-diff/core.js",
+          "line": 694,
+          "finding": "mergeSchema relies on repeated full JSON.stringify comparisons during recursive schema merging, and core.js concentrates five distinct subsystems (JSON validator, YAML subset parser/serializer, diff engine, JSONPath, and TS/Schema generators) into one 727-line module."
+        }
+      ]
+    },
+    {
+      "project": "03-Regex",
+      "code": 80,
+      "logic": 74,
+      "architecture": 85,
+      "evidence": [
+        {
+          "path": "app-3-regex-railroad/core.js",
+          "line": 268,
+          "finding": "analyzePattern flags any quantifier whose target contains another quantifier as high-severity catastrophic backtracking without checking whether either quantifier is unbounded or repeats more than once, causing false-positive high-risk warnings on safe optional '?' and fixed '{3}' wrappers including its own SemVer (line 286), IPv4 (line 287), and URL parser (line 289) presets."
+        },
+        {
+          "path": "app-3-regex-railroad/core.js",
+          "line": 242,
+          "finding": "firstTokens collapses every dot, character class, and shorthand escape into the same literal '*' sentinel and overlappingAlternatives (line 255) checks exact token equality, causing false positives on disjoint branches like (\\d|\\s)+ and false negatives on overlapping literal-vs-shorthand branches like (a|\\w)+."
+        },
+        {
+          "path": "app-3-regex-railroad/core.js",
+          "line": 214,
+          "finding": "buildRailroadModel sets loop: node.max === null, so bounded multi-repetitions such as {2,4} or {3} receive loop: false and lose loop-back metadata in the railroad model."
+        },
+        {
+          "path": "app-3-regex-railroad/core.js",
+          "line": 126,
+          "finding": "characterClass requires !first before closing on ']', rejecting valid JavaScript empty and negated-empty classes [] and [^] as unclosed; additionally, escape inside character classes at lines 113-116 consumes a second digit on [\\12] and discards it, and analyzePattern (line 261) ignores active regex flags such as u."
+        },
+        {
+          "path": "app-3-regex-railroad/core.js",
+          "line": 288,
+          "finding": "The Markdown link preset replacement references named group '$<url>' although its pattern defines only numbered capture groups, and the SemVer preset at line 286 uses ^...$ on multiline sample text with flags: [] so it matches neither line."
+        },
+        {
+          "path": "app-3-regex-railroad/app.js",
+          "line": 157,
+          "finding": "Running matches in a Web Worker with an 1800ms timeout (lines 158-164) effectively isolates catastrophic backtracking from the UI thread, though spawning and terminating a fresh Worker on every debounced edit adds churn compared to reusing an idle worker; additionally, line 131 treats a valid empty-string replacement as 'No replacement output yet.' and index.html line 21 leaves $<name> unescaped in the label HTML."
+        }
+      ]
+    },
+    {
+      "project": "04",
+      "code": 85,
+      "logic": 78,
+      "architecture": 77,
+      "evidence": [
+        {
+          "path": "src/domain/simulation.ts",
+          "line": 340,
+          "finding": "getSystemMetrics evaluates every train snapshot at the hardcoded SERVICE_START_MINUTES (05:00) instead of the current simulation clock, and line 351 computes averageHeadway as a static mean of scheduled line headways; as confirmed by the browser cascade probe where closing Harbor Central—Kuro Library leaves ACTIVE TRAINS at 8/8 and AVG HEADWAY at 6.5min, closures on non-initial segments fail to update active train counts, train-delay OTP penalties, or headway telemetry."
+        },
+        {
+          "path": "src/state/AppState.tsx",
+          "line": 49,
+          "finding": "The simulation clock advances via a 1000ms setInterval with an inline formula rather than calling advanceSimulation from src/domain/simulation.ts or driving frame-smooth updates; consequently live train positions jump once per second (by a full simulated minute per tick at 60x speed) and clock math is duplicated outside the tested domain layer."
+        },
+        {
+          "path": "src/map/mapUtils.ts",
+          "line": 187,
+          "finding": "findRoute implements a separate unweighted BFS pathfinder over RailLine stations outside src/domain/routing.ts without considering travel times, transfers, fares, or active incidents/closures; this duplicates routing responsibility across modules and risks highlighting hop-shortest paths that diverge from incident-aware planned journeys."
+        },
+        {
+          "path": "src/domain/network.ts",
+          "line": 269,
+          "finding": "Line colors defined in the domain dataset (#e45b4f, #2878b5, #4b8b5a, #9a6bc2 at lines 269, 286, 303, 320) disagree with the line CSS variables in src/styles.css (lines 30-33), while src/map/map.css (lines 2-23) defines a separate cool teal/white Inter palette instead of consuming the shared warm-paper editorial tokens; this creates inconsistent line color coding and visual theme drift between /map and the other views."
+        },
+        {
+          "path": "src/domain/routing.ts",
+          "line": 225,
+          "finding": "In compareLabels for the lowest-fare criterion, ties in unrounded fareScore are broken by transfers before total time and fareScore omits the 10-yen rounding applied in fareForDistance (line 140), which can break ties contrary to the specification's requirement to minimize fare and break ties by total time."
+        },
+        {
+          "path": "src/components/ui/Charts.tsx",
+          "line": 75,
+          "finding": "PassengerLoadHeatmap indexes the hardcoded 9-slot two-hour array hours[columnIndex] without bounds checks against hub.loads.length and both charts rely only on native SVG title elements; extra buckets produce undefined labels in attributes/tooltips and the charts lack custom interactive hover tooltips and hourly granularity."
+        },
+        {
+          "path": "src/components/ui/StationPicker.tsx",
+          "line": 77,
+          "finding": "onKeyDown only handles Escape and Enter (always selecting matches[0]) with aria-activedescendant pinned to matches[0] (line 64) and no ArrowUp/ArrowDown navigation, and onBlur (line 76) does not restore the selected station label after unmatched input; keyboard users cannot step through filtered stations and displayed input text can drift from the selected station ID."
+        },
+        {
+          "path": "src/domain/routing.test.ts",
+          "line": 103,
+          "finding": "The multi-criteria routing test only asserts non-strict inequalities (<=) on one origin-destination pair without verifying a scenario where fastest, fewest-transfers, and lowest-fare criteria yield distinct routes, and simulation.test.ts (line 129) only tests getSystemMetrics on segment 0 where a train starts at 05:00, leaving the hardcoded-05:00 metrics bug undetected by the 25 passing tests."
+        }
+      ]
+    },
+    {
+      "project": "05",
+      "code": 77,
+      "logic": 76,
+      "architecture": 68,
+      "evidence": [
+        {
+          "path": "src/scene.js",
+          "line": 906,
+          "finding": "_drawTracks rotates the context by -0.025 around (800, 730) and also subtracts (x - 800) * 0.025 from sleeper and rail Y coordinates (lines 912, 919-926), doubling the track slope to about -0.05 rad, whereas _drawTram (lines 951-952) translates horizontally at fixed y = 505 with -0.025 rotation, causing the tram wheels to drift vertically off the rails across the crossing."
+        },
+        {
+          "path": "src/scene.js",
+          "line": 1255,
+          "finding": "_drawRain strokes each raindrop downward to (x - slant, y + len) where slant increases with positive wind (line 1250), opposing update() (line 315) where positive wind moves drops right (+x); the same loop also issues up to 460 unbatched beginPath/stroke calls per frame instead of batching by depth plane."
+        },
+        {
+          "path": "src/scene.js",
+          "line": 861,
+          "finding": "_wetReflection allocates a new CanvasGradient on every segment of its 13-step loop across ~19 reflection calls per frame (~247 gradients/frame plus repeated color parsing), compounded by uncached per-frame shadowBlur on buildings and signs (lines 634, 671) and 420 soft-light grain fillRect calls (lines 1276-1280); this directly aligns with the verification probe showing callbackHz 33.76 and fps 15 at 2880x1800 HiDPI instead of smooth 60 FPS."
+        },
+        {
+          "path": "src/scene.js",
+          "line": 1096,
+          "finding": "_drawPedestrian resets opacity via smooth(0, 0.2, this.phaseTime) when entering the pedestrian phase even though the waiting pedestrian already has alpha 1 during gatesUp, causing a visible disappearance flicker on transition; additionally, the pedestrian walks horizontally at y around 833 (lines 386, 1101) in front of the tracks rather than crossing them, and the 340px barriers (lines 1143-1144, 1190) stop at x = 520 and x = 1110, leaving the x = 580-1030 crossing gap unblocked."
+        },
+        {
+          "path": "src/main.js",
+          "line": 167,
+          "finding": "The requestAnimationFrame loop calls scene.render() unconditionally every frame even when scene.paused is true, wasting rendering work while paused, and line 165 computes 1 / rawDelta without a minimum delta floor, distorting early FPS averages (seen as 108-117 in initial probes)."
+        },
+        {
+          "path": "src/audio.js",
+          "line": 22,
+          "finding": "ProceduralAudio.setEnabled sets this.enabled before awaiting context.resume() and then unconditionally ramps master.gain to 0.42, creating an async race if muted while resuming; _createGraph() (line 36) also lacks error handling around new AudioContext(), and update() (lines 78-88) keeps rain noise playing when scene.paused is true."
+        }
+      ]
+    },
+    {
+      "project": "06",
+      "code": 79,
+      "logic": 66,
+      "architecture": 70,
+      "evidence": [
+        {
+          "path": "src/main.ts",
+          "line": 338,
+          "finding": "During non-instant camera preset transitions, animate() interpolates camera.position, controls.target, and camera.fov but skips controls.update() (line 350) and never calls camera.lookAt(controls.target), causing the camera orientation to remain frozen for the entire 1.35s glide and then snap abruptly once the transition completes."
+        },
+        {
+          "path": "src/architecture.ts",
+          "line": 158,
+          "finding": "In createStaircase(), the helical stair wraps 2.35*PI radians around radius 11.9 with treads sized [1.35, 0.15, 0.64] (leaving ~0.65-unit tangential gaps), while the brass nosings (r=12.48, line 160), inner stringer (r=11.15, line 164), and balusters/handrail (r=12.95, line 162) are radially detached from the treads (r=11.58..12.22); the handrail at r=12.95 clips through all eight colonnade columns centered at r=13.35 (line 100), and the stair terminates against an unbroken mezzanine ring (line 286) and closed 360-degree balustrade (line 118)."
+        },
+        {
+          "path": "src/orrery.ts",
+          "line": 120,
+          "finding": "Paired gears in gearSpecs do not physically mesh: gears 0 and 1 (radii 0.72 and 0.54) sit ~1.51 units apart versus a 1.26 combined radius, and gears 2 and 3 (radii 0.80 and 0.47) sit ~1.56 units apart versus a 1.27 combined radius while their angular speeds (-0.3 and 0.62) do not match their 20:12 tooth ratio."
+        },
+        {
+          "path": "src/orrery.ts",
+          "line": 225,
+          "finding": "orrery.update() sets a sinusoidal solar pulse on solarMaterial.emissiveIntensity, but src/main.ts line 354 immediately overwrites solarMaterial.emissiveIntensity with a constant mood value every frame, rendering the pulse animation dead code and breaking module encapsulation."
+        },
+        {
+          "path": "src/architecture.ts",
+          "line": 26,
+          "finding": "box() allocates a new THREE.BoxGeometry on every call and addMesh() enables castShadow=true globally (line 19), creating hundreds of unshared, uninstanced shadow-casting meshes across 32 shelf bays, 8 columns, and 44 stair steps; probes.json confirms 1,088 meshes and 1,168 to 1,720 draw calls per frame with frame intervals degrading to 100ms during the FPS probe."
+        },
+        {
+          "path": "src/sky.ts",
+          "line": 209,
+          "finding": "createMoonShafts() constructs CylinderGeometry(0.18, 1.25, length, ...) with the narrow end at +Y and aligns +Y along end-start (pointing downward from dome y~20 to floor y=0.2, line 211), inverting the volumetric moonlight shafts so they are widest at the dome and narrow to a point at the floor."
+        },
+        {
+          "path": "src/geometry.ts",
+          "line": 105,
+          "finding": "createCrescentGeometry() sweeps both the outer circle and the offset inner circle across the same angular range (0.28*PI to 1.72*PI) instead of their actual intersection angles, causing mismatched endpoints and self-intersecting loops at both crescent horns."
+        },
+        {
+          "path": "src/materials.ts",
+          "line": 33,
+          "finding": "Only the brass material binds a procedural roughnessMap (line 42), while floor marble, stone, walnut, leather, book, and paper materials use only albedo maps without procedural bump/normal or roughness maps, leaving surfaces short of the full procedural PBR map brief."
+        },
+        {
+          "path": "src/architecture.ts",
+          "line": 307,
+          "finding": "Bookshelf bays are positioned at y=0.25 and MEZZANINE_Y+0.35 (lines 307-308) with lowest local geometry at -0.075 so all 32 shelves float above their floors, horizontal folios at x=1.75 (lines 86-90) interpenetrate standing books spanning -2.52..2.45, and column capitals end at y=5.75 (line 109) leaving a 0.17-unit gap below the mezzanine underside at y=5.92 (line 288)."
+        },
+        {
+          "path": "src/main.ts",
+          "line": 76,
+          "finding": "The temporary RoomEnvironment created for PMREM baking is never disposed (only pmrem.dispose() is called at line 79), WebGL2 creation and webglcontextlost have no error handling (line 47), and the required README.md deliverable is absent from the submission."
+        }
+      ]
+    },
+    {
+      "project": "07",
+      "code": 79,
+      "logic": 74,
+      "architecture": 80,
+      "evidence": [
+        {
+          "path": "src/game/config.ts",
+          "line": 60,
+          "finding": "sectorForDistance computes 2 + (Math.floor((distance - 1400) / 1400) % 3), returning out-of-bounds indices 3 and 4 at distances >= 2800m even though SECTORS only defines 3 entries (0..2). Because src/game/visuals.ts:560 (via src/game/world.ts:56) and src/game/Game.ts:424 index SECTORS[sector] directly without wrapping or fallback, runs crash with a TypeError once chunk streaming reaches 2800m."
+        },
+        {
+          "path": "src/game/visuals.ts",
+          "line": 453,
+          "finding": "createMonolith uses a non-null assertion (obstacle.phase!) inside Math.sin(y * 2.7 + obstacle.phase!), but src/game/track.ts:100 spawns secondary monoliths alongside drones at difficulty > 7 without setting phase. When phase is undefined, factor evaluates to NaN and corrupts all vertex X/Z coordinates and normals, making those monoliths invisible while keeping their collision AABB active."
+        },
+        {
+          "path": "src/game/Game.ts",
+          "line": 435,
+          "finding": "checkObstacles only imports sweptZOverlap from ./collision and re-implements X/Y AABB checks inline (lines 435-439), leaving playerBounds, obstacleBounds, aabbOverlap, isLowLaserClear, and isLowArchClear in src/game/collision.ts unused at runtime. Furthermore, isLowLaserClear (src/game/collision.ts:52) checks a hardcoded 0.12 offset rather than the 0.09 laser half-height from src/game/track.ts:23, so src/game/collision.test.ts largely validates dead, divergent helpers instead of live collision logic."
+        },
+        {
+          "path": "src/game/world.ts",
+          "line": 63,
+          "finding": "CanyonWorld.recycle removes and disposes the entire chunk group and allocates a brand-new chunk hierarchy via createChunkVisual (with unshared geometries and materials per wall, rib, arch, obstacle, and pickup) rather than pooling or reusing meshes, and update() runs linear Array.find lookups per obstacle and pickup visual every frame (lines 81 and 90), creating avoidable GC and GPU upload overhead."
+        },
+        {
+          "path": "src/game/Game.ts",
+          "line": 387,
+          "finding": "Hover-Hop only checks this.jumpQueued && this.grounded (lines 387-408) without implementing the specified hop cooldown, and applySector (lines 619-626) uses a frame-rate-dependent 0.08 blend factor while allocating seven THREE.Color instances on every simulation step."
+        }
+      ]
+    },
+    {
+      "project": "08",
+      "code": 76,
+      "logic": 72,
+      "architecture": 74,
+      "evidence": [
+        {
+          "path": "build_scene.py",
+          "line": 588,
+          "finding": "Sofa armrests are placed at z=0.48 with height 0.31 (bottom at z=0.325), floating 6.5–7.5 cm above the slatted base (top z=0.260, line 568) and oak rails (top z=0.250, lines 570–573) with no vertical supports; the aggregate floor_contact_audit on line 1095 masks this because it only evaluates the combined min_z of sofa_objects."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 608,
+          "finding": "The tea table stretcher has Y dimension 0.85 (spanning table_cy ± 0.425) while the four legs sit at table_cy ± 0.52 with depth 0.075 (inner faces at table_cy ± 0.4825, lines 602–605), leaving a 5.75 cm horizontal gap so the stretcher floats disconnected beneath the tabletop."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 730,
+          "finding": "Upright shelf books are centered at y=2.235 with depth 0.19–0.25 (and horizontal art books at y=2.24 with depth 0.23, line 735), whereas the open walnut shelves (line 704) are centered at y=2.42 with depth 0.36 (front edge at y=2.24), causing roughly half of every book's depth to overhang off the front edge into mid-air."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 96,
+          "finding": "cube() attaches BEVEL (harden_normals=True) and WEIGHTED_NORMAL modifiers (lines 60–73) without enabling smooth shading (use_smooth=True) on mesh polygons, and several parts specify bevel widths exceeding half their thickness (e.g., 0.075 bevel on the 0.10 m tea slab at line 607), directly producing the faceted upholstery and small-object edges observed in tea_closeup.png."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 1010,
+          "finding": "Cam_TeaCloseup is placed ~3.05 m from the tea table with a wide 22 mm lens aimed at z=1.20 (0.72 m above the 0.48 m tabletop) and f/4.5 DOF (line 1017), producing minimal shallow-DOF separation and leaving the tea set small in frame alongside large portions of the sofa and shelving; similarly, Cam_HeroWide (line 1009, 18 mm lens at z=2.60) crops part of the foreground sofa."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 278,
+          "finding": "wood_mat() hardcodes Generated coordinates with wave.bands_direction='Y' for all wood materials, including WALNUT ('vertical cabinet grain', line 307) on credenza doors whose thin dimension is Y (0.035 m, line 690), preventing vertical grain across front door faces and misaligning grain on Y-oriented ceiling beams (line 524)."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 907,
+          "finding": "The tree foliage loop instantiates 378 individual leaf objects each with its own unique mesh datablock (contributing to 966 objects and 858 distinct meshes alongside 114 separate floor planks at lines 423–436) inside a monolithic 1230-line top-level script with no main() or modular builder boundaries and repeated global variable shadowing (e.g., pot_profile at lines 630 and 864)."
+        },
+        {
+          "path": "build_scene.py",
+          "line": 1172,
+          "finding": "The plan_cutaway render mutates object hide_render flags and unlinks the world Sky node without a try/finally restore block, and the GPU-to-CPU fallback (lines 1192–1206) fails to reset the start timer before retrying on CPU, skewing render_times_seconds; multiple except Exception: pass blocks (e.g., lines 72, 1082, 1200) also suppress errors silently."
+        }
+      ]
+    },
+    {
+      "project": "09",
+      "code": 78,
+      "logic": 62,
+      "architecture": 76,
+      "evidence": [
+        {
+          "path": "PrismVault/Assets/Editor/PrismVaultBootstrap.cs",
+          "line": 31,
+          "finding": "GenerateAllInternal creates MainGame.unity from NewSceneSetup.EmptyScene and builds the Canvas HUD via HudController.BuildLayout without ever creating a Unity EventSystem or UI input module, and GameManager.Update (lines 57-62) provides no keyboard shortcut to start from Title; consequently, none of the uGUI buttons (Start, Resume, Restart Stage, Next Stage, Play Again) can receive clicks at runtime, blocking players on the Title screen in the standalone build."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/OrbitFollowCamera.cs",
+          "line": 52,
+          "finding": "LateUpdate passes followSpeed (serialized as 9f on line 11) as the smoothTime parameter of Vector3.SmoothDamp, causing roughly 9 seconds of positional camera lag instead of responsive spring damping (inconsistent with line 54 using followSpeed as an exponential rate); additionally, Awake (lines 23-27) skips resolving marble when target is already assigned by PrismVaultBootstrap (line 62), leaving the ownMarble raycast self-hit guard on line 47 inactive."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/StageDefinition.cs",
+          "line": 163,
+          "finding": "Stage 3 (Twin-Tier Vault) places the lower platform at z=5 (top y=0) and upper platform at z=-6 (top y=3) with a connecting ramp at (0, 1.5, 0) rotated by (-27, 0, 0); in Unity's left-handed coordinates negative X rotation pitches +Z upward over the lower tier and -Z downward beneath the upper tier, inverting the ramp. In addition, Stage 1 (line 125) and Stage 3 (line 154) place width-12 gates on width-24 and width-22 platforms without flanking walls, allowing the marble to roll around locked gates."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/HudController.cs",
+          "line": 127,
+          "finding": "restartButton is positioned at x=-190 with width 340 (spanning x=-360 to -20) while resumeButton (line 126) and playAgainButton (line 129) sit at x=0 with width 340 (spanning x=-170 to +170); Refresh activates restartButton alongside resumeButton in Paused (lines 92-93) and alongside playAgainButton in GameOver (lines 93, 95), causing a 150-unit button overlap in both overlays."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/GoalPortal.cs",
+          "line": 24,
+          "finding": "SetUnlocked mutates portalRenderer.material during StageBuilder.Build (StageBuilder.cs line 85), which PrismVaultBootstrap.GenerateAll invokes in EditMode, leaking a material instance into the generated scene. Similarly, PrismGate.requiredSwitches (PrismGate.cs line 10) and configured flags in PatrolHazard (line 12) and MovingBarrier (line 11) are non-serialized private fields, so reusing the scene-saved StageRoot via LoadStage(0, false) (GameManager.cs lines 42, 153-166) loses switch bindings and movement state unless rebuilt."
+        },
+        {
+          "path": "PrismVault/Assets/Scripts/GameManager.cs",
+          "line": 61,
+          "finding": "Update calls hud.Refresh() unconditionally every frame, allocating formatted HUD strings and toggling SetActive on seven UI objects even when idle or paused; alongside deprecated Unity 6 APIs (FindObjectOfType on lines 82-85, hiding Component.audio on line 12, and Rigidbody.drag/angularDrag in MarbleController.cs lines 42-43), this yields 18-30 C# compiler warnings in the verified bootstrap and build logs."
+        },
+        {
+          "path": "PrismVault/Assets/Tests/PlayMode/PrismVaultPlayModeTests.cs",
+          "line": 43,
+          "finding": "Although all 4 EditMode and 5 PlayMode tests pass in both the submission and independent rerun (verifying scene registration, pure rules, legacy input safety, and kill-plane respawn), PlayMode tests invoke StartGame, shards[0].Collect() (line 43), and plates[0].Activate() (line 60) directly instead of testing physics triggers, UI button clicks, or stages 2-3, missing the missing-EventSystem blocker and stage geometry bugs."
+        }
+      ]
+    }
+  ]
+}
