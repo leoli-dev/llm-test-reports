@@ -6,6 +6,8 @@
 
 Official telemetry covers **9/9** tasks. The three comparison models use their archived results.
 
+**The Unity game failed playability acceptance and is incomplete.** Players cannot start the game from the title screen.
+
 [CSV](../../assets/2026-12-25-nemochonk-q8-splash/comparison.csv) · [ZIP](../../assets/2026-12-25-nemochonk-q8-splash/performance.zip) · [SHA-256](../../assets/2026-12-25-nemochonk-q8-splash/evidence-manifest.json) · [Glimmer](2026-12-22-glimmer-15-q8-splash.md) · [Qwen4 / Flash Next](2026-12-06-qwen4-flash-next-splash.md)
 
 ## Test-time OS and method
@@ -178,9 +180,9 @@ Four verified child sessions inherited NemoChonk. The offline dependency check l
 
 ### 05-web-2d-animation · 86/100
 
-Four live captures show the specified weather, the moving tram, and the fully collapsed HUD. The crossing progressed through warning, tram crossing, raised gates, pedestrians and calm. The browser reported zero errors and no external resources. Atmospheric layers read clearly, while road reflections are subdued. A 4.51 s sample at 1440×900 CSS pixels and DPR 2 measured 34.1 browser animation callbacks/s. Audio was off during the capture. [Golden](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/golden-hour.png) · [Blue](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/blue-hour-tram.png) · [Midnight](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/midnight.png) · [HUD collapsed](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/midnight-hud-collapsed.png)
+Four live captures show the specified weather, the vehicle in motion, and the fully collapsed HUD. The crossing progressed through warning, vehicle crossing, raised gates, pedestrians and calm. The browser reported zero errors and no external resources. Atmospheric layers read clearly, while road reflections are subdued. A 4.51 s sample at 1440×900 CSS pixels and DPR 2 measured 34.1 browser animation callbacks/s. Audio was off during the capture. [Golden](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/golden-hour.png) · [Blue](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/blue-hour-tram.png) · [Midnight](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/midnight.png) · [HUD collapsed](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/midnight-hud-collapsed.png)
 
-![Tram crossing](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/blue-hour-tram.png)
+![Vehicle crossing](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/blue-hour-tram.png)
 
 ### 06-web-3d-scene · 84/100
 
@@ -200,11 +202,21 @@ The scene reopened in Blender 5.1.2 with 966 objects, all three named cameras an
 
 ![Blender interior](../../assets/2026-12-25-nemochonk-q8-splash/captures/08-blender-interior/hero_wide.png)
 
-### 09-unity-game · 84/100
+### 09-unity-game · 84/100 under the original rubric · Failed playability
 
 The frozen project rebuilt independently in Unity 6000.6.12f1, produced an arm64 app with zero C# errors, and passed 4 EditMode and 5 PlayMode tests. The model’s earlier PlayMode run passed 2 of 4. The native app stayed on the title screen when Start was clicked, while the keyboard could orbit the camera. The active scene had zero EventSystems. The startup test calls StartGame directly and bypasses the button. Gameplay includes the same 10-point title blocker deduction as Glimmer. A scratch-project test used direct calls to unlock one gate on each stage, collect 4, 4 and 5 shards, and reach Victory. This establishes the internal state transitions. Camera lag, basic geometry and obsolete API warnings affected the remaining assessment. [Title](../../assets/2026-12-25-nemochonk-q8-splash/captures/09-unity-game/title.png) · [After Start](../../assets/2026-12-25-nemochonk-q8-splash/captures/09-unity-game/after-start.png) · [Orbit and Esc](../../assets/2026-12-25-nemochonk-q8-splash/captures/09-unity-game/after-orbit-escape.png)
 
 ![Unity title after clicking Start](../../assets/2026-12-25-nemochonk-q8-splash/captures/09-unity-game/after-start.png)
+
+## User playtest notes (2026-12-25)
+
+These are the user's observations on the delivered projects, including their acceptance verdict for Unity.
+
+- **05 Kyoto tram animation.** The vehicle looks like a bus, and the scene has no tram. The road slopes diagonally across the frame, while the vehicle travels horizontally, so its path does not follow the road.
+- **06 Celestial clockwork.** The camera preset buttons are unreliable. The camera jumps during transitions and can land in the wrong position.
+- **07 Three.js canyon racer.** Of the four model versions the user tried, NemoChonk's felt the most complete. The visuals, obstacles, and gameplay worked most consistently in their playtest. Independent acceptance also recorded a palette index error in later track segments.
+- **08 Blender interior.** The detail work felt underdeveloped and the scene looked somewhat rough.
+- **09 Unity marble game.** Mouse clicks did not activate the game's buttons, including Start, so the user could not enter the first stage. **A game that cannot be started through normal controls fails playability acceptance and counts as incomplete.** The table retains the historical 84/100 under the original rubric for comparison across the four models.
 
 ## Independent reviews
 

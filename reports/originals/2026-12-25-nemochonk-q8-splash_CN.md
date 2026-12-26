@@ -6,6 +6,8 @@
 
 正式遥测已收录 **9/9** 题。三组对照使用各自的历史记录。
 
+**Unity 游戏成品验收不及格，未完成。** 玩家无法从标题页开始游戏。
+
 [CSV](../../assets/2026-12-25-nemochonk-q8-splash/comparison.csv) · [ZIP](../../assets/2026-12-25-nemochonk-q8-splash/performance.zip) · [SHA-256](../../assets/2026-12-25-nemochonk-q8-splash/evidence-manifest.json) · [Glimmer](2026-12-22-glimmer-15-q8-splash_CN.md) · [Qwen4 / Flash Next](2026-12-06-qwen4-flash-next-splash_CN.md)
 
 ## 实验时系统与方法
@@ -178,9 +180,9 @@ Glimmer 归档验收脚本的 13 个正确性样例和四项规模目标全部�
 
 ### 05-web-2d-animation · 86/100
 
-四张实测截图记录指定天气、行进中的电车和完全收起的 HUD。道口依次进入警示、电车通过、抬杆、行人和恢复状态。浏览器记录零错误、零外部资源请求。层次和光照清晰，路面倒影偏弱。1440×900 CSS 像素、DPR 2 下 4.51 秒采样实测约 34.1 次动画回调／秒。截图时音频关闭。 [Golden](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/golden-hour.png) · [Blue](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/blue-hour-tram.png) · [Midnight](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/midnight.png) · [HUD collapsed](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/midnight-hud-collapsed.png)
+四张实测截图记录指定天气、行进中的车辆和完全收起的 HUD。道口依次进入警示、车辆通过、抬杆、行人和恢复状态。浏览器记录零错误、零外部资源请求。层次和光照清晰，路面倒影偏弱。1440×900 CSS 像素、DPR 2 下 4.51 秒采样实测约 34.1 次动画回调／秒。截图时音频关闭。 [Golden](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/golden-hour.png) · [Blue](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/blue-hour-tram.png) · [Midnight](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/midnight.png) · [HUD collapsed](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/midnight-hud-collapsed.png)
 
-![电车通过道口](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/blue-hour-tram.png)
+![车辆通过道口](../../assets/2026-12-25-nemochonk-q8-splash/captures/05-web-2d-animation/blue-hour-tram.png)
 
 ### 06-web-3d-scene · 84/100
 
@@ -200,11 +202,21 @@ Glimmer 归档验收脚本的 13 个正确性样例和四项规模目标全部�
 
 ![Blender 室内全景](../../assets/2026-12-25-nemochonk-q8-splash/captures/08-blender-interior/hero_wide.png)
 
-### 09-unity-game · 84/100
+### 09-unity-game · 原规则 84/100 · 可玩性不及格
 
 冻结交付用 Unity 6000.6.12f1 独立重建，生成 arm64 应用，C# 错误为零，4 项 EditMode 和 5 项 PlayMode 全部通过。模型更早一轮的 4 项 PlayMode 仅通过 2 项。点击原生应用的 Start 后仍停在标题页，键盘可以旋转镜头。活动场景中没有 EventSystem，启动测试直接调用 StartGame，绕过按钮。按 Glimmer 同一口径，标题页阻断在玩法项扣 10 分。独立副本直接调用内部方法，各关均开启一道门，分别收集 4、4、5 颗碎片，最终进入胜利状态。镜头跟随迟缓、几何较简单及弃用 API 警告也影响了评分。 [Title](../../assets/2026-12-25-nemochonk-q8-splash/captures/09-unity-game/title.png) · [After Start](../../assets/2026-12-25-nemochonk-q8-splash/captures/09-unity-game/after-start.png) · [Orbit and Esc](../../assets/2026-12-25-nemochonk-q8-splash/captures/09-unity-game/after-orbit-escape.png)
 
 ![Unity 点击 Start 后的标题页](../../assets/2026-12-25-nemochonk-q8-splash/captures/09-unity-game/after-start.png)
+
+## 用户实测体验（2026-12-25）
+
+以下是用户对本轮交付的体验，并补充了 Unity 的成品验收结论。
+
+- **05 京都电车动画。** 场景里的车做成了巴士，没有做出电车。画面中的路面是斜的，车辆却沿水平方向开，行驶轨迹和路面方向对不上。
+- **06 天文钟。** UI 的机位按钮有问题，切换机位时镜头会在移动过程中跳转，最后的位置也会错位。
+- **07 Three.js 峡谷驾驶。** 在已试玩的四个模型版本里，用户认为 NemoChonk 的成品最完整，画面、障碍设计和运行逻辑都最正常。这是用户的试玩比较。独立验收另记录了后段赛道的色板越界问题。
+- **08 Blender 室内场景。** 细节完成度不足，整体观感有些粗糙。
+- **09 Unity 弹珠游戏。** 游戏内按钮的鼠标点击无效，连 Start 都无法触发，无法进入第一关。**无法通过正常操作开始的游戏，成品验收判为不及格，交付未完成。** 表中的 84/100 仍是原评分规则的历史成绩，供四模型同口径对照。
 
 ## 独立评审
 
